@@ -1,0 +1,124 @@
+@JSPPenrose.spacetime_penrose : ∀ {M : Type u_1} [inst : TopologicalSpace M] [inst_1 : T2Space M] [ConnectedSpace M]
+  [inst_3 : ChartedSpace (EuclideanHalfSpace 3) M] [inst_4 : IsManifold (modelWithCornersEuclideanHalfSpace 3) (↑⊤) M]
+  (d : JSPPenrose.SmoothInitialData M) (e : JSPPenrose.AsymptoticEnd M),
+  JSPPenrose.HasOneEnd M →
+    d.IsComplete →
+      e.HasRequiredDecay d →
+        d.HasIntegrableConstraints →
+          d.SatisfiesDominantEnergyCondition →
+            d.HasMarginalBoundary →
+              d.HasOutermostBoundary →
+                Nonempty (JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)) ∧
+                  ∀ (q : JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)),
+                    ‖q.momentum‖ ≤ q.energy ∧
+                      √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) ≤ q.mass ∧
+                        (q.mass = √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) →
+                          JSPPenrose.FixedProfileJet.ExhaustionData.SchwarzschildRealization d q.mass)
+'JSPPenrose.spacetime_penrose' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JSPPenrose.spacetime_penrose_global_sign : ∀ {M : Type u_1} [inst : TopologicalSpace M] [inst_1 : T2Space M]
+  [ConnectedSpace M] [inst_3 : ChartedSpace (EuclideanHalfSpace 3) M]
+  [inst_4 : IsManifold (modelWithCornersEuclideanHalfSpace 3) (↑⊤) M] (d : JSPPenrose.SmoothInitialData M)
+  (e : JSPPenrose.AsymptoticEnd M),
+  JSPPenrose.HasOneEnd M →
+    d.IsComplete →
+      e.HasRequiredDecay d →
+        d.HasIntegrableConstraints →
+          d.SatisfiesDominantEnergyCondition →
+            d.HasMarginalBoundary →
+              d.HasUniformOutermostBoundary →
+                Nonempty (JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)) ∧
+                  ∀ (q : JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)),
+                    ‖q.momentum‖ ≤ q.energy ∧
+                      √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) ≤ q.mass ∧
+                        (q.mass = √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) →
+                          JSPPenrose.FixedProfileJet.ExhaustionData.SchwarzschildRealization d q.mass)
+'JSPPenrose.spacetime_penrose_global_sign' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JSPPenrose.spacetime_penrose_with_horizon : ∀ {M : Type u_1} [inst : TopologicalSpace M] [inst_1 : T2Space M]
+  [ConnectedSpace M] [inst_3 : ChartedSpace (EuclideanHalfSpace 3) M]
+  [inst_4 : IsManifold (modelWithCornersEuclideanHalfSpace 3) (↑⊤) M] (d : JSPPenrose.SmoothInitialData M)
+  (e : JSPPenrose.AsymptoticEnd M),
+  (ModelWithCorners.boundary M).Nonempty →
+    d.IsComplete →
+      e.HasRequiredDecay d →
+        d.HasIntegrableConstraints →
+          d.SatisfiesDominantEnergyCondition →
+            d.HasMarginalBoundary →
+              d.HasUniformOutermostBoundary →
+                Nonempty (JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)) ∧
+                  ∀ (q : JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)),
+                    ‖q.momentum‖ < q.energy ∧
+                      √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) ≤ q.mass ∧
+                        (q.mass = √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) →
+                          ∃ A, JSPPenrose.FixedProfileJet.ExhaustionData.Robinson.Patch.Realizes d q.mass A)
+'JSPPenrose.spacetime_penrose_with_horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+@JSPPenrose.spacetime_penrose_marginal : ∀ {X : Type u_1} [inst : TopologicalSpace X] [inst_1 : T2Space X]
+  [ConnectedSpace X] [inst_3 : ChartedSpace (EuclideanHalfSpace 3) X]
+  [inst_4 : IsManifold (modelWithCornersEuclideanHalfSpace 3) (↑⊤) X] (d : JSPPenrose.SmoothInitialData X)
+  (e : JSPPenrose.AsymptoticEnd X),
+  JSPPenrose.HasOneEnd X →
+    d.IsComplete →
+      e.HasRequiredDecay d →
+        d.HasIntegrableConstraints →
+          d.SatisfiesDominantEnergyCondition →
+            d.HasMarginalBoundary →
+              Nonempty (JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)) ∧
+                ∀ (q : JSPPenrose.ADMCharges (e.metricInCoordinates d) (e.tensorInCoordinates d)),
+                  ‖q.momentum‖ ≤ q.energy ∧
+                    √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) ≤ q.mass ∧
+                      (q.mass = √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) →
+                        ¬JSPPenrose.FixedProfileJet.ExhaustionData.Robinson.Cuts.DoubleEnclosure d e →
+                          (q.mass = 0 ∧ ∃ A, JSPPenrose.FixedProfileJet.ExhaustionData.Minkowski.Realizes d A) ∨
+                            ∃ A,
+                              JSPPenrose.FixedProfileJet.ExhaustionData.Robinson.Patch.Realizes d q.mass A ∧
+                                JSPPenrose.RoundHorizon d q.mass A)
+'JSPPenrose.spacetime_penrose_marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSPPenrose.spacetime_penrose_sharp : ∃ X x,
+  ∃ (x_1 : T2Space X) (_ : ConnectedSpace X),
+    ∃ x_3,
+      ∃ (x_4 : IsManifold (modelWithCornersEuclideanHalfSpace 3) (↑⊤) X),
+        ∃ d e q,
+          JSPPenrose.HasOneEnd X ∧
+            (ModelWithCorners.boundary X).Nonempty ∧
+              d.IsComplete ∧
+                e.HasRequiredDecay d ∧
+                  d.HasIntegrableConstraints ∧
+                    d.SatisfiesDominantEnergyCondition ∧
+                      d.HasMarginalBoundary ∧
+                        d.HasOutermostBoundary ∧
+                          d.HasUniformOutermostBoundary ∧
+                            (∀ (p : X), d.secondFundamentalForm p = 0) ∧
+                              (∀ (p : X), d.intrinsicEnergyDensity p = 0 ∧ d.intrinsicMomentumNorm p = 0) ∧
+                                q.energy = 2 ∧
+                                  q.momentum = 0 ∧
+                                    q.mass = 2 ∧
+                                      d.minimumSmoothEnclosingArea = 64 * Real.pi ∧
+                                        q.mass = √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) ∧
+                                          ∃ A,
+                                            JSPPenrose.FixedProfileJet.ExhaustionData.Robinson.Patch.Realizes d q.mass A
+'JSPPenrose.spacetime_penrose_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+JSPPenrose.spacetime_penrose_disconnected : ∃ X x,
+  ∃ (x_1 : T2Space X),
+    ∃ x_2,
+      ∃ (x_3 : IsManifold (modelWithCornersEuclideanHalfSpace 3) (↑⊤) X),
+        ∃ d e q,
+          JSPPenrose.HasOneEnd X ∧
+            (ModelWithCorners.boundary X).Nonempty ∧
+              d.IsComplete ∧
+                e.HasRequiredDecay d ∧
+                  d.HasIntegrableConstraints ∧
+                    d.SatisfiesDominantEnergyCondition ∧
+                      d.HasMarginalBoundary ∧
+                        d.HasOutermostBoundary ∧
+                          d.HasUniformOutermostBoundary ∧
+                            (∀ (p : X), d.secondFundamentalForm p = 0) ∧
+                              (∀ (p : X), d.intrinsicEnergyDensity p = 0 ∧ d.intrinsicMomentumNorm p = 0) ∧
+                                q.energy = 2 ∧
+                                  q.momentum = 0 ∧
+                                    q.mass = 2 ∧
+                                      d.minimumSmoothEnclosingArea = 64 * Real.pi ∧
+                                        q.mass = √(d.minimumSmoothEnclosingArea / (16 * Real.pi)) ∧
+                                          ¬ConnectedSpace X ∧
+                                            ¬JSPPenrose.FixedProfileJet.ExhaustionData.SchwarzschildRealization d
+                                                  q.mass ∧
+                                              ¬JSPPenrose.AdmitsSpacelikeDoubleNullMap X
+'JSPPenrose.spacetime_penrose_disconnected' depends on axioms: [propext, Classical.choice, Quot.sound]

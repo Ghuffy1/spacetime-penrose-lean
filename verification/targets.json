@@ -1,0 +1,233 @@
+{
+  "commit": "d39e85b975dc80da6053871289b00781d0e7ae39",
+  "tree": "8b9502cd8dddf2baebef92e1b8871be094afe256",
+  "allowed_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "targets": [
+    {
+      "id": "main",
+      "module": "Penrose",
+      "source": "Proof/Penrose.lean",
+      "declaration": "JSPPenrose.spacetime_penrose"
+    },
+    {
+      "id": "one-sign",
+      "module": "Penrose",
+      "source": "Proof/Penrose.lean",
+      "declaration": "JSPPenrose.spacetime_penrose_global_sign"
+    },
+    {
+      "id": "nonempty",
+      "module": "Penrose",
+      "source": "Proof/Penrose.lean",
+      "declaration": "JSPPenrose.spacetime_penrose_with_horizon"
+    },
+    {
+      "id": "marginal",
+      "module": "Horizon",
+      "source": "Proof/Horizon.lean",
+      "declaration": "JSPPenrose.spacetime_penrose_marginal"
+    },
+    {
+      "id": "sharp",
+      "module": "Sharpness",
+      "source": "Proof/Sharpness.lean",
+      "declaration": "JSPPenrose.spacetime_penrose_sharp"
+    },
+    {
+      "id": "disconnected",
+      "module": "Sharpness",
+      "source": "Proof/Sharpness.lean",
+      "declaration": "JSPPenrose.spacetime_penrose_disconnected"
+    },
+    {
+      "id": "formula",
+      "module": "JSPPenrose.StatementAudit",
+      "source": "verification/harness/StatementAudit.lean",
+      "declaration": "PenroseCheck.connected"
+    },
+    {
+      "id": "horizon",
+      "module": "JSPPenrose.StatementAudit",
+      "source": "verification/harness/StatementAudit.lean",
+      "declaration": "PenroseCheck.horizon"
+    },
+    {
+      "id": "counterexample",
+      "module": "JSPPenrose.StatementAudit",
+      "source": "verification/harness/StatementAudit.lean",
+      "declaration": "PenroseCheck.disconnected"
+    },
+    {
+      "id": "gradient",
+      "module": "TwoEndGradient",
+      "source": "Proof/TwoEndGradient.lean",
+      "declaration": "JSPPenrose.FixedAxisFreezing.two_end_C1_derivative_bound"
+    },
+    {
+      "id": "second-field",
+      "module": "TwoEndGradient",
+      "source": "Proof/TwoEndGradient.lean",
+      "declaration": "JSPPenrose.FixedAxisFreezing.two_end_second_derivative_bound"
+    },
+    {
+      "id": "height",
+      "module": "TwoEndUniformHeight",
+      "source": "Proof/TwoEndUniformHeight.lean",
+      "declaration": "JSPPenrose.FixedProfileJet.two_end_uniform_strict_height_for_larger_penalties"
+    },
+    {
+      "id": "pair",
+      "module": "FullPathPair",
+      "source": "Proof/FullPathPair.lean",
+      "declaration": "JSPPenrose.FixedProfileJet.two_end_full_path_pair"
+    },
+    {
+      "id": "continuation",
+      "module": "JSPPenrose.PreparedCoupledExistence",
+      "source": "Proof/JSPPenrose/PreparedCoupledExistence.lean",
+      "declaration": "JSPPenrose.FixedProfileJet.prepared_coupled_existence"
+    },
+    {
+      "id": "exhaustion",
+      "module": "JSPPenrose.PreparedClassicalDouble",
+      "source": "Proof/JSPPenrose/PreparedClassicalDouble.lean",
+      "declaration": "JSPPenrose.FixedProfileJet.prepared_classical_double"
+    },
+    {
+      "id": "half",
+      "module": "JSPPenrose.BrayHalfInequality",
+      "source": "Proof/JSPPenrose/BrayHalfInequality.lean",
+      "declaration": "JSPPenrose.BrayHalf.half_inequality"
+    },
+    {
+      "id": "kruskal",
+      "module": "JSPPenrose.KruskalOriginalRigidity",
+      "source": "Proof/JSPPenrose/KruskalOriginalRigidity.lean",
+      "declaration": "JSPPenrose.FixedProfileJet.ExhaustionData.Robinson.Ambient.schwarzschild"
+    },
+    {
+      "id": "minkowski",
+      "module": "JSPPenrose.NullMinkowski",
+      "source": "Proof/JSPPenrose/NullMinkowski.lean",
+      "declaration": "JSPPenrose.FixedProfileJet.ExhaustionData.Minkowski.realize"
+    },
+    {
+      "id": "end",
+      "module": "JSPPenrose.AMOuterOneEnd",
+      "source": "Proof/JSPPenrose/AMOuterOneEnd.lean",
+      "declaration": "JSPPenrose.AsymptoticEnd.hasOneEnd_iff_compactSet_nonempty"
+    },
+    {
+      "id": "normal",
+      "module": "JSPPenrose.NormalFrame",
+      "source": "verification/harness/NormalFrame.lean",
+      "declaration": "PenroseSpec.Kruskal.normal_smooth"
+    },
+    {
+      "id": "rate",
+      "module": "JSPPenrose.KruskalSmooth",
+      "source": "verification/harness/KruskalSmooth.lean",
+      "declaration": "PenroseSpec.Kruskal.metric_rate"
+    },
+    {
+      "id": "radius",
+      "module": "JSPPenrose.KruskalSmooth",
+      "source": "verification/harness/KruskalSmooth.lean",
+      "declaration": "PenroseSpec.Kruskal.normalization"
+    },
+    {
+      "id": "change",
+      "module": "JSPPenrose.RegularChange",
+      "source": "verification/harness/RegularChange.lean",
+      "declaration": "OneMetric.graph_change"
+    },
+    {
+      "id": "signs",
+      "module": "JSPPenrose.KruskalSmooth",
+      "source": "verification/harness/KruskalSmooth.lean",
+      "declaration": "PenroseSpec.Kruskal.signs"
+    },
+    {
+      "id": "lorentz",
+      "module": "JSPPenrose.KruskalSmooth",
+      "source": "verification/harness/KruskalSmooth.lean",
+      "declaration": "PenroseSpec.Kruskal.lorentz"
+    },
+    {
+      "id": "polarization",
+      "module": "JSPPenrose.NormalDerivative",
+      "source": "verification/harness/NormalDerivative.lean",
+      "declaration": "PenroseSpec.Kruskal.polarized"
+    },
+    {
+      "id": "differentiated",
+      "module": "JSPPenrose.NormalDerivative",
+      "source": "verification/harness/NormalDerivative.lean",
+      "declaration": "PenroseSpec.Kruskal.normal_derivative"
+    },
+    {
+      "id": "general",
+      "module": "JSPPenrose.RawBridge",
+      "source": "verification/harness/RawBridge.lean",
+      "declaration": "PenroseComparison.connected"
+    },
+    {
+      "id": "original",
+      "module": "JSPPenrose.RawBridge",
+      "source": "verification/harness/RawBridge.lean",
+      "declaration": "PenroseComparison.original"
+    },
+    {
+      "id": "model",
+      "module": "JSPPenrose.RawBridge",
+      "source": "verification/harness/RawBridge.lean",
+      "declaration": "PenroseComparison.sharp"
+    },
+    {
+      "id": "exception",
+      "module": "JSPPenrose.RawBridge",
+      "source": "verification/harness/RawBridge.lean",
+      "declaration": "PenroseComparison.disconnected"
+    },
+    {
+      "id": "unified",
+      "module": "JSPPenrose.KruskalAudit",
+      "source": "verification/harness/KruskalAudit.lean",
+      "declaration": "OneMetric.penrose"
+    },
+    {
+      "id": "direct",
+      "module": "JSPPenrose.FirstOrderAudit",
+      "source": "verification/harness/FirstOrderAudit.lean",
+      "declaration": "OneMetric.penrose_direct"
+    },
+    {
+      "id": "boundary-direct",
+      "module": "JSPPenrose.FirstOrderAudit",
+      "source": "verification/harness/FirstOrderAudit.lean",
+      "declaration": "OneMetric.horizon_direct"
+    },
+    {
+      "id": "attained",
+      "module": "JSPPenrose.FirstOrderAudit",
+      "source": "verification/harness/FirstOrderAudit.lean",
+      "declaration": "OneMetric.direct_example"
+    },
+    {
+      "id": "obstruction",
+      "module": "JSPPenrose.FirstOrderAudit",
+      "source": "verification/harness/FirstOrderAudit.lean",
+      "declaration": "OneMetric.direct_obstruction"
+    },
+    {
+      "id": "literal",
+      "module": "JSPPenrose.FirstOrderAudit",
+      "source": "verification/harness/FirstOrderAudit.lean",
+      "declaration": "OneMetric.literal_false"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+Running Lean paranoid kernel on solution
+Lean paranoid kernel accepts the solution
+Running lean4lean kernel on solution
+[anonymous]:thmDecl JSPPenrose.ManifoldMixedGraph.IntrinsicH1.exists_homotopy_interior_hessian_growth: lean4lean took 1473
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.path_weak_boundary_growth: lean4lean took 2434
+[anonymous]:thmDecl JSPPenrose.ChartComparison.path_holder_first_family_growth: lean4lean took 2283
+[anonymous]:thmDecl JSPPenrose.ManifoldMixedGraph.IntrinsicH1.exists_homotopy_chart_hessian_growth: lean4lean took 1545
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.PreparedHolderProblem.scalar_boundary_mass: lean4lean took 1108
+[anonymous]:thmDecl JSPPenrose.AMOuter.Gradient.shifted_trace: lean4lean took 3498
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.ExhaustionData.AMOuter.Minimum.coreData_jang: lean4lean took 23765
+[anonymous]:thmDecl JSPPenrose.AMOuter.Curvature.Pinning.graph_equation: lean4lean took 8943
+[anonymous]:thmDecl JSPPenrose.AMOuter.Curvature.Pinning.op_coefficient: lean4lean took 3979
+[anonymous]:thmDecl JSPPenrose.AMOuter.Curvature.Pinning.op_equation: lean4lean took 8892
+[anonymous]:thmDecl JSPPenrose.AMOuter.Gradient.compact_bounds: lean4lean took 1295
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.ExhaustionData.AMOuter.Minimum.scale_background: lean4lean took 34805
+[anonymous]:thmDecl JSPPenrose.ManifoldMixedGraph.IntrinsicH1.exists_homotopy_interior_holder: lean4lean took 1553
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.PreparedHolderProblem.scalar_interior_jet: lean4lean took 1080
+[anonymous]:thmDecl JSPPenrose.ManifoldMixedGraph.IntrinsicH1.exists_homotopy_chart_holder_family: lean4lean took 2738
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.PreparedHolderProblem.scalar_boundary_jet: lean4lean took 2003
+[anonymous]:thmDecl JSPPenrose.CollarCoordinates.collarMomentumJet_tangent: lean4lean took 1355
+[anonymous]:thmDecl JSPPenrose.CollarCoordinates.collarMomentumJet_normal: lean4lean took 1068
+[anonymous]:thmDecl JSPPenrose.SmoothCoordinateChart.fullExactSmoothedData_germs: lean4lean took 6695
+[anonymous]:thmDecl JSPPenrose.NormalCollarData.common_strict_seam_conditions: lean4lean took 34479
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.ExhaustionData.smoothed_frame_trace: lean4lean took 6404
+[anonymous]:thmDecl JSPPenrose.CollarCoordinates.exists_full_outer_margin_control: lean4lean took 1538
+[anonymous]:defnDecl JSPPenrose.FixedProfileJet.ExhaustionData.translatedShift: lean4lean took 8000
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.ExhaustionData.BrayFold.Rear.coordinates: lean4lean took 10768
+[anonymous]:thmDecl JSPPenrose.FixedProfileJet.ExhaustionData.SmoothWindow.shifted_trace: lean4lean took 1919
+[anonymous]:thmDecl JSPPenrose.BrayHalf.Surf.trace_level: lean4lean took 18125
+checked 117238 declarations
+lean4lean kernel accepts the solution
+Running nanoda kernel on solution
+nanoda kernel accepts the solution
+Running con-leche kernel on solution
+con-leche: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-leche: accepted 117237 declarations (--verified)
+con-leche kernel accepts the solution
+Running con-ron kernel on solution
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: accepted 117237 declarations (--verified)
+con-ron kernel accepts the solution
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!

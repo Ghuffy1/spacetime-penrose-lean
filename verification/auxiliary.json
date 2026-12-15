@@ -1,0 +1,133 @@
+{
+  "commit": "d39e85b975dc80da6053871289b00781d0e7ae39",
+  "platform": "Linux x86-64",
+  "signalMeaning": "-11 indicates termination by SIGSEGV.",
+  "outcomes": [
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "Bounds",
+        "Achieved"
+      ],
+      "threads": "2",
+      "startedUTC": "2026-12-15T05:08:36.176025+00:00",
+      "finishedUTC": "2026-12-15T05:09:06.408145+00:00",
+      "exitCode": -11,
+      "stdoutAndStderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "Bounds",
+        "Achieved"
+      ],
+      "threads": "1",
+      "startedUTC": "2026-12-15T05:10:23.822662+00:00",
+      "finishedUTC": "2026-12-15T05:10:44.718117+00:00",
+      "exitCode": -11,
+      "stdoutAndStderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "Bounds"
+      ],
+      "threads": "1",
+      "startedUTC": "2026-12-15T05:09:56.965213+00:00",
+      "finishedUTC": "2026-12-15T05:09:59.872639+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "9dcfb0467a6f64332fc5c34d6b26055708b7906136676fe1d8417f03b06e5ce2"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "Achieved"
+      ],
+      "threads": "1",
+      "startedUTC": "2026-12-15T05:09:59.873379+00:00",
+      "finishedUTC": "2026-12-15T05:10:02.706830+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "75994d5741dd964f462febe84fcf19391553d5e5b149c1eca7782617deb5c03b"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--fresh",
+        "--verbose",
+        "EstimateSuite"
+      ],
+      "threads": "1",
+      "startedUTC": "2026-12-15T05:11:06.763217+00:00",
+      "finishedUTC": "2026-12-15T05:37:30.834043+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "40cad25b1bc2a9216ebc04248fd5ca286e57101d0bb507f31af52347fa50965a"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "CoreLeft",
+        "CoreRight"
+      ],
+      "threads": "2",
+      "startedUTC": "2026-12-15T07:01:55.132756+00:00",
+      "finishedUTC": "2026-12-15T07:02:20.422196+00:00",
+      "exitCode": -11,
+      "stdoutAndStderrSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "CoreLeft"
+      ],
+      "threads": "2",
+      "startedUTC": "2026-12-15T06:59:32.269967+00:00",
+      "finishedUTC": "2026-12-15T06:59:32.990415+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "28017c602ee8fe8ce1161dca27f1b45cdb9efdf1df35a1be6adf602eaf348dc8"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "CoreRight"
+      ],
+      "threads": "2",
+      "startedUTC": "2026-12-15T06:59:33.627722+00:00",
+      "finishedUTC": "2026-12-15T06:59:34.286650+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "91475a097cab864e9ce4ee9c3d7cf9ee1ddf69fda79af69488f9aef1867d888f"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--fresh",
+        "--verbose",
+        "CoreTogether"
+      ],
+      "threads": "2",
+      "startedUTC": "2026-12-15T06:59:34.978970+00:00",
+      "finishedUTC": "2026-12-15T07:01:55.131426+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "2812bf833ec47fa7a51e3687c3fd602838156a7120f25c89f7c12e1bed1450e6"
+    },
+    {
+      "command": [
+        "leanchecker",
+        "--verbose",
+        "EmptyLeft",
+        "EmptyRight"
+      ],
+      "threads": "2",
+      "startedUTC": "2026-12-15T06:59:31.160595+00:00",
+      "finishedUTC": "2026-12-15T06:59:31.656302+00:00",
+      "exitCode": 0,
+      "stdoutAndStderrSHA256": "d4c2118d4705a6a861dffee4752144f4231c2c3413a2cb7c320689fc786ee526"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "problem": "JSP-001037",
+  "mathdb": 405787,
+  "repository": "https://github.com/Ghuffy1/spacetime-penrose-lean",
+  "branch": "main",
+  "commit": "d39e85b975dc80da6053871289b00781d0e7ae39",
+  "tree": "8b9502cd8dddf2baebef92e1b8871be094afe256",
+  "date": "2026-12-15",
+  "status": "author self-audit",
+  "official_decision": null,
+  "toolchain": "Lean (version 4.36.0-rc2, x86_64-unknown-linux-gnu, commit b35cb10cf2ced51a2fd1880cfdbf75c71ab7a35a, Release)",
+  "lake": "Lake version 5.0.0-src+b35cb10 (Lean version 4.36.0-rc2)",
+  "dependencies": {
+    "Cli": "c09cb1e4f1e6e1c231a1175a12b681b075054a1b",
+    "LeanSearchClient": "c61286b7b63cbfd563b28e11e81d0a18233a044a",
+    "Qq": "b0256621cb88178e9ad932a53633077b3029e621",
+    "aesop": "7d11bfa88558f8d3d90afdf6bd877ed70001498d",
+    "batteries": "4af7237d146261353907b06a01b6f3fc06cfa067",
+    "importGraph": "e5d5639bedc7feecfbcb98e30b3bf26463d9f722",
+    "mathlib": "e1545ebed97594477bbd88b2fe948ffce56e5af2",
+    "plausible": "129d1ba9a16bc0660f46c79e9fb041ef5d5d80de",
+    "proofwidgets": "16259c0d07d61ee37d999d05b5cf96338b8daa11"
+  },
+  "files": 5655,
+  "proofModules": 5628,
+  "builds": [
+    {
+      "file": "logs/build-1.log",
+      "sha256": "b233e1f8c1260de956c7a658a4372862048693c661dbea084ae2a401a8a235ad",
+      "command": [
+        "lake",
+        "--no-ansi",
+        "build"
+      ],
+      "startedUTC": "2026-12-15T03:13:20.744593+00:00",
+      "finishedUTC": "2026-12-15T05:15:51.246837+00:00",
+      "exitCode": 0,
+      "prebuildProjectObjects": 0,
+      "warningCount": 3495
+    },
+    {
+      "file": "logs/build-2.log",
+      "sha256": "a6016fce07f58960df14ee6b9a4a946085d57efaf476c9be636e9a9bb374ca43",
+      "command": [
+        "lake",
+        "--no-ansi",
+        "build"
+      ],
+      "startedUTC": "2026-12-15T04:41:28.848907+00:00",
+      "finishedUTC": "2026-12-15T07:28:48.191050+00:00",
+      "exitCode": 0,
+      "requestedMathlibCache": false,
+      "warningCount": 3495
+    }
+  ],
+  "warningCategoriesRun1": {
+    "Class transparency": 2,
+    "Deprecated names or APIs": 762,
+    "Import style": 254,
+    "No-op tactic": 1,
+    "Redundant tactic": 21,
+    "Simpler tactic available": 140,
+    "Simplifier attribute": 2,
+    "Suggested syntax": 707,
+    "Unreachable tactic": 87,
+    "Unused section assumptions": 644,
+    "Unused simp arguments": 306,
+    "Unused tactics or combinators": 363,
+    "Unused variable names": 200,
+    "Variable resembles a constructor": 6
+  },
+  "publicChecks": [
+    {
+      "file": "logs/Verify.log",
+      "sha256": "c3165786dd727794733dd518e48d9d07f1598475c565c00c8b80d5c6af91ed7c",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "Verify.lean"
+      ],
+      "startedUTC": "2026-12-15T05:15:56.846460+00:00",
+      "finishedUTC": "2026-12-15T05:15:59.447585+00:00",
+      "exitCode": 0
+    },
+    {
+      "file": "logs/Verify.log",
+      "sha256": "c3165786dd727794733dd518e48d9d07f1598475c565c00c8b80d5c6af91ed7c",
+      "command": [
+        "lake",
+        "env",
+        "lean",
+        "Verify.lean"
+      ],
+      "startedUTC": "2026-12-15T07:28:53.006246+00:00",
+      "finishedUTC": "2026-12-15T07:28:55.665133+00:00",
+      "exitCode": 0
+    }
+  ],
+  "kernelReplay": {
+    "file": "logs/fresh.log",
+    "sha256": "c9fa7e5ea069324d96ce106deff721478fea476248845ae07108622393763dd2",
+    "command": [
+      "leanchecker",
+      "--fresh",
+      "--verbose",
+      "JSPPenrose.FirstOrderAudit"
+    ],
+    "startedUTC": "2026-12-15T05:26:49.999195+00:00",
+    "finishedUTC": "2026-12-15T05:57:55.241563+00:00",
+    "exitCode": 0
+  },
+  "auxiliaryReplay": {
+    "file": "logs/estimates.log",
+    "sha256": "40cad25b1bc2a9216ebc04248fd5ca286e57101d0bb507f31af52347fa50965a",
+    "command": [
+      "leanchecker",
+      "--fresh",
+      "--verbose",
+      "EstimateSuite"
+    ],
+    "startedUTC": "2026-12-15T05:11:06.763217+00:00",
+    "finishedUTC": "2026-12-15T05:37:30.834043+00:00",
+    "exitCode": 0
+  },
+  "comparisons": [
+    {
+      "file": "logs/kernels-1.log",
+      "sha256": "40ce9cc907107bb9ea1ab57d430426b1397fa9bdbaf4de8755fb058c394936ff",
+      "command": [
+        "lake",
+        "comparator",
+        "--config=/review/direct/comparator.json",
+        "--challenge-from-export=/audit/reference-02/challenge.export",
+        "--solution-from-export=/audit/solution-01/proof.export",
+        "--paranoid"
+      ],
+      "startedUTC": "2026-12-15T05:52:43.524625+00:00",
+      "finishedUTC": "2026-12-15T07:02:41.861014+00:00",
+      "exitCode": 0,
+      "solutionExportSHA256": "6926e6aead9a170f376537e043f25a7e7eefe7a4e2b797724e56d87f17db2da0",
+      "referenceExportSHA256": "064e08a43d67d3befb4a0bccb741386a26592b15fecbb85273f56a4f44f7c6f0"
+    },
+    {
+      "file": "logs/kernels-2.log",
+      "sha256": "aec66a33d46a1574adc5670ad4fdcc9d003a7a41e4b36cf2a1fe70ce34310d08",
+      "command": [
+        "lake",
+        "comparator",
+        "--config=/review/direct/comparator.json",
+        "--challenge-from-export=/audit/repeat-01/challenge.export",
+        "--solution-from-export=/audit/repeat-01/proof.export",
+        "--paranoid"
+      ],
+      "startedUTC": "2026-12-15T07:39:52.461958+00:00",
+      "finishedUTC": "2026-12-15T08:40:02.331609+00:00",
+      "exitCode": 0,
+      "solutionExportSHA256": "473974a98fb8b8f17d357d6b2b543bf0293d4c0be765a095b8f3ce62e22ec13d",
+      "referenceExportSHA256": "f71f2b39ed8fb1619d156db54e7fec99bff4524d9af48bc31458fb0f3663424a"
+    }
+  ],
+  "comparisonScope": {
+    "challenge_module": "Names",
+    "solution_module": "JSPPenrose.FirstOrderAudit",
+    "theorem_names": [
+      "PenroseComparison.connected",
+      "PenroseComparison.original",
+      "PenroseComparison.sharp",
+      "PenroseComparison.disconnected",
+      "OneMetric.penrose",
+      "OneMetric.penrose_direct",
+      "OneMetric.horizon_direct",
+      "OneMetric.direct_example",
+      "OneMetric.direct_obstruction",
+      "OneMetric.literal_false"
+    ],
+    "definition_names": [],
+    "permitted_axioms": [
+      "propext",
+      "Quot.sound",
+      "Classical.choice"
+    ]
+  },
+  "targetChecks": [
+    {
+      "round": 1,
+      "commandsPassed": 113,
+      "targets": 37,
+      "allStandardAxioms": true,
+      "mechanicalStatus": "standard_axioms_only",
+      "semanticVerdictOfChecker": "not_determined",
+      "sourceRecordSHA256": "a673e5160e28e191a29f5982d1b16ef0ebb123b602f599464ebe3b043a3cca8e"
+    },
+    {
+      "round": 2,
+      "commandsPassed": 113,
+      "targets": 37,
+      "allStandardAxioms": true,
+      "mechanicalStatus": "standard_axioms_only",
+      "semanticVerdictOfChecker": "not_determined",
+      "sourceRecordSHA256": "6a5d60118ed70be4a892af1219b4e88d9fd2ed0761c0029cbde83ad07c21b5f9"
+    }
+  ]
+}
