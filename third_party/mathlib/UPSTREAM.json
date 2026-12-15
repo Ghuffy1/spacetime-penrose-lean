@@ -1,0 +1,26 @@
+{
+  "repository": "https://github.com/leanprover-community/mathlib4",
+  "commit": "e1545ebed97594477bbd88b2fe948ffce56e5af2",
+  "license": {
+    "path": "third_party/mathlib/LICENSE",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  "upstream": {
+    "path": "Mathlib/Geometry/Manifold/Riemannian/Basic.lean",
+    "sha256": "9125c10f10231453d7e9c5b44457e0e7a024813a57b34fc2a6a82998f37d6e21"
+  },
+  "adaptations": [
+    {
+      "path": "Proof/JSPPenrose/IntrinsicVolume.lean",
+      "sha256": "99f5dc1f781b8e2846afc5a24a7b2451502714a4f02975761504e3b7c872bbee"
+    },
+    {
+      "path": "Proof/JSPPenrose/NormalizedChart.lean",
+      "sha256": "2c8247f0cff480e076fdd878137e5041655f1ea7f8ef885639b1f3f028c2f030"
+    },
+    {
+      "path": "Proof/JSPPenrose/RiemannianLipschitz.lean",
+      "sha256": "fd3594d158a6ae090fa7be36f943b309ebb9e7f0b947fdf82492bba20f49a2a1"
+    }
+  ]
+}

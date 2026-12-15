@@ -1,0 +1,1347 @@
+{
+  "repository": "https://github.com/alejandro-soto-franco/EllipticPDE",
+  "commit": "c47acceaf985f59e1cf3257ffea077a73ea99dae",
+  "licenses": [
+    {
+      "path": "third_party/elliptic-pde/LICENSE",
+      "sha256": "283d2015922461414de07ccac6c3d9829fed1c91a223d6ea586e8c4755f3df40"
+    },
+    {
+      "path": "third_party/elliptic-pde/LICENSE-fixed-point-theorems",
+      "sha256": "5cf8168ef97fbe9b881f541bcd069546eeda103f2d09fc767c105bea4e40a84b"
+    }
+  ],
+  "brouwer": {
+    "repository": "https://github.com/harfe/fixed-point-theorems-lean4",
+    "revision": "93a3eed3364281a9dbf9652bb52356a8db65057c",
+    "basis": "Copyright and attribution headers in pinned EllipticPDE Git blobs",
+    "separate_harfe_repository_fetched": false
+  },
+  "modules": [
+    {
+      "module": "EllipticPdes.Analysis.FrechetKolmogorov",
+      "path": "Proof/EllipticPdes/Analysis/FrechetKolmogorov.lean",
+      "sha256": "8b9e6318c9a327c6ba9538490c97a4ac3931f23cfa8eed97f91f6d1209246d2f",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/FrechetKolmogorov.lean",
+        "sha256": "8b9e6318c9a327c6ba9538490c97a4ac3931f23cfa8eed97f91f6d1209246d2f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Analysis.LpExtendByZero",
+      "path": "Proof/EllipticPdes/Analysis/LpExtendByZero.lean",
+      "sha256": "4adf2814776b54a6d177dfd5fba9e7951979be8b837f6e78d43a5aba8da2622d",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/LpExtendByZero.lean",
+        "sha256": "4adf2814776b54a6d177dfd5fba9e7951979be8b837f6e78d43a5aba8da2622d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Analysis.LpTranslation",
+      "path": "Proof/EllipticPdes/Analysis/LpTranslation.lean",
+      "sha256": "4fd663861a3bcb2577be5e849a0216c497ace0590e0e431016f19196edd2813c",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/LpTranslation.lean",
+        "sha256": "4fd663861a3bcb2577be5e849a0216c497ace0590e0e431016f19196edd2813c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Analysis.Mollifier",
+      "path": "Proof/EllipticPdes/Analysis/Mollifier.lean",
+      "sha256": "56143703cc95327a6a8437da7d1cc67962ee2a27f188b18bd9f3d917fad45e79",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/Mollifier.lean",
+        "sha256": "56143703cc95327a6a8437da7d1cc67962ee2a27f188b18bd9f3d917fad45e79"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Analysis.PoincareInequality",
+      "path": "Proof/EllipticPdes/Analysis/PoincareInequality.lean",
+      "sha256": "458d10e8dd52c46345fdcf7cf0a8dddf628caa3d266af743fb3017d59396c489",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/PoincareInequality.lean",
+        "sha256": "458d10e8dd52c46345fdcf7cf0a8dddf628caa3d266af743fb3017d59396c489"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Analysis.SmoothCutoff",
+      "path": "Proof/EllipticPdes/Analysis/SmoothCutoff.lean",
+      "sha256": "27d6744664322411bcb52a3db3a3ba82ef1434b1e8b4603facc08300b22c9030",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/SmoothCutoff.lean",
+        "sha256": "27d6744664322411bcb52a3db3a3ba82ef1434b1e8b4603facc08300b22c9030"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Analysis.Translation",
+      "path": "Proof/EllipticPdes/Analysis/Translation.lean",
+      "sha256": "f621366b7663f35cf73bba16154a3b2cafdf643243f8ad8ae67b97216893a004",
+      "upstream": {
+        "path": "lean/EllipticPdes/Analysis/Translation.lean",
+        "sha256": "f621366b7663f35cf73bba16154a3b2cafdf643243f8ad8ae67b97216893a004"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Brouwer.ApplyCubicalSperner",
+      "path": "Proof/EllipticPdes/Brouwer/ApplyCubicalSperner.lean",
+      "sha256": "accb956b3cc9f43ed1f25c1a5617023f7bbdd281ee1180d14cad623223ea0181",
+      "upstream": {
+        "path": "lean/EllipticPdes/Brouwer/ApplyCubicalSperner.lean",
+        "sha256": "accb956b3cc9f43ed1f25c1a5617023f7bbdd281ee1180d14cad623223ea0181"
+      },
+      "license": "MIT",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Brouwer.Brouwer",
+      "path": "Proof/EllipticPdes/Brouwer/Brouwer.lean",
+      "sha256": "b6506bfb0d67e48af2ac0cca810421ca067f773916f5bcb615b61d831ff6ac3f",
+      "upstream": {
+        "path": "lean/EllipticPdes/Brouwer/Brouwer.lean",
+        "sha256": "b6506bfb0d67e48af2ac0cca810421ca067f773916f5bcb615b61d831ff6ac3f"
+      },
+      "license": "MIT",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Brouwer.ConvexHomeos",
+      "path": "Proof/EllipticPdes/Brouwer/ConvexHomeos.lean",
+      "sha256": "dc704702b3c35f7148a6ea6d6e8ffc6c770cf5982e52983d4db2983ebb7b6d1d",
+      "upstream": {
+        "path": "lean/EllipticPdes/Brouwer/ConvexHomeos.lean",
+        "sha256": "dc704702b3c35f7148a6ea6d6e8ffc6c770cf5982e52983d4db2983ebb7b6d1d"
+      },
+      "license": "MIT",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Brouwer.CubicalSperner",
+      "path": "Proof/EllipticPdes/Brouwer/CubicalSperner.lean",
+      "sha256": "c0665ac0d31bd0311ed1e20b75cee41faaff7db6a5fbd5f1af4012e3b8bedb04",
+      "upstream": {
+        "path": "lean/EllipticPdes/Brouwer/CubicalSperner.lean",
+        "sha256": "c0665ac0d31bd0311ed1e20b75cee41faaff7db6a5fbd5f1af4012e3b8bedb04"
+      },
+      "license": "MIT",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Brouwer.CubicalSpernerPrep",
+      "path": "Proof/EllipticPdes/Brouwer/CubicalSpernerPrep.lean",
+      "sha256": "d9621661826c49e59a3b9359b45a2af923688d8d59fc467753218ef7ae20f00b",
+      "upstream": {
+        "path": "lean/EllipticPdes/Brouwer/CubicalSpernerPrep.lean",
+        "sha256": "d9621661826c49e59a3b9359b45a2af923688d8d59fc467753218ef7ae20f00b"
+      },
+      "license": "MIT",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.Convolution",
+      "path": "Proof/EllipticPdes/Embedding/Convolution.lean",
+      "sha256": "a604b8007e9c7e42bb78a7cdcf54dd35639ea814917b57c643e14f613acd8020",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/Convolution.lean",
+        "sha256": "a604b8007e9c7e42bb78a7cdcf54dd35639ea814917b57c643e14f613acd8020"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.GagliardoNirenberg",
+      "path": "Proof/EllipticPdes/Embedding/GagliardoNirenberg.lean",
+      "sha256": "bceb6e81a6b3c89d836e5b620ba66c65b86babf5df7beb5deee5a6ccbd3fe8cb",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/GagliardoNirenberg.lean",
+        "sha256": "bceb6e81a6b3c89d836e5b620ba66c65b86babf5df7beb5deee5a6ccbd3fe8cb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.H01Sobolev",
+      "path": "Proof/EllipticPdes/Embedding/H01Sobolev.lean",
+      "sha256": "9cef57cb40c4e4c2b9b8e9fa1eac9c12a44f13758f631dacd1aea7e8d8aef5f5",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/H01Sobolev.lean",
+        "sha256": "9cef57cb40c4e4c2b9b8e9fa1eac9c12a44f13758f631dacd1aea7e8d8aef5f5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.H01SobolevTwo",
+      "path": "Proof/EllipticPdes/Embedding/H01SobolevTwo.lean",
+      "sha256": "409ae5b5752521ea9f8096442b41aa75641e384b47a62dc721481eaacbbff126",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/H01SobolevTwo.lean",
+        "sha256": "409ae5b5752521ea9f8096442b41aa75641e384b47a62dc721481eaacbbff126"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.Morrey",
+      "path": "Proof/EllipticPdes/Embedding/Morrey.lean",
+      "sha256": "d0792fbe3c4ee1bbdc6b0cf122259504ab372a40cb511cf6e84492d8b6f677dd",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/Morrey.lean",
+        "sha256": "7b22ee3e6ede99ec8dfae7da54fd6989dbc392c0c66bd7e9c5b25634b4b4d728"
+      },
+      "license": "Apache-2.0",
+      "state": "adapted"
+    },
+    {
+      "module": "EllipticPdes.Embedding.RayIntegral",
+      "path": "Proof/EllipticPdes/Embedding/RayIntegral.lean",
+      "sha256": "7323ccea2a62a91db2642b21c98c053a804d4f43fee2e6f9144147ffc441298f",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/RayIntegral.lean",
+        "sha256": "7323ccea2a62a91db2642b21c98c053a804d4f43fee2e6f9144147ffc441298f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.WeakDerivChain",
+      "path": "Proof/EllipticPdes/Embedding/WeakDerivChain.lean",
+      "sha256": "06d3cf9e719cbc4a994d89eeecdcdbbe12314a3ddf911d3e6ba46d11b00dc02d",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/WeakDerivChain.lean",
+        "sha256": "06d3cf9e719cbc4a994d89eeecdcdbbe12314a3ddf911d3e6ba46d11b00dc02d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.WeakGradient",
+      "path": "Proof/EllipticPdes/Embedding/WeakGradient.lean",
+      "sha256": "2a234707be275c2335bf9aa11d7372a85cefa78cc3613a86ce7818b0f6634a35",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/WeakGradient.lean",
+        "sha256": "2a234707be275c2335bf9aa11d7372a85cefa78cc3613a86ce7818b0f6634a35"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Embedding.WeakSobolev",
+      "path": "Proof/EllipticPdes/Embedding/WeakSobolev.lean",
+      "sha256": "23df6b23665a16aa0b2ba57b9d7c2c267ebe1c08c0a1074954e19d4c339a7612",
+      "upstream": {
+        "path": "lean/EllipticPdes/Embedding/WeakSobolev.lean",
+        "sha256": "23df6b23665a16aa0b2ba57b9d7c2c267ebe1c08c0a1074954e19d4c339a7612"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Existence.DivFormExistence",
+      "path": "Proof/EllipticPdes/Existence/DivFormExistence.lean",
+      "sha256": "95ca020d00f1b6d29dff87b56b38c186707e6a206ab02d5a18ced6d16e8f04bf",
+      "upstream": {
+        "path": "lean/EllipticPdes/Existence/DivFormExistence.lean",
+        "sha256": "95ca020d00f1b6d29dff87b56b38c186707e6a206ab02d5a18ced6d16e8f04bf"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Existence.DivFormMaximum",
+      "path": "Proof/EllipticPdes/Existence/DivFormMaximum.lean",
+      "sha256": "bc3c502c90a752d985bbe7b40656abda2725c1ef960b15678002c1b4bf5e88ed",
+      "upstream": {
+        "path": "lean/EllipticPdes/Existence/DivFormMaximum.lean",
+        "sha256": "bc3c502c90a752d985bbe7b40656abda2725c1ef960b15678002c1b4bf5e88ed"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Existence.DivFormMaximumTransport",
+      "path": "Proof/EllipticPdes/Existence/DivFormMaximumTransport.lean",
+      "sha256": "31060ca702a6fc181c3d6ffdf499e81c682267cd77023edae13894b440040e21",
+      "upstream": {
+        "path": "lean/EllipticPdes/Existence/DivFormMaximumTransport.lean",
+        "sha256": "31060ca702a6fc181c3d6ffdf499e81c682267cd77023edae13894b440040e21"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Existence.FullOp",
+      "path": "Proof/EllipticPdes/Existence/FullOp.lean",
+      "sha256": "61312099e40eb76d0ce169461151cc1411ee12e9d1892e76b7ddb88eddd8a400",
+      "upstream": {
+        "path": "lean/EllipticPdes/Existence/FullOp.lean",
+        "sha256": "61312099e40eb76d0ce169461151cc1411ee12e9d1892e76b7ddb88eddd8a400"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Existence.Garding",
+      "path": "Proof/EllipticPdes/Existence/Garding.lean",
+      "sha256": "236071c61ba73eec91a045be5ede17318c1767c1c615836e19b66511700e2a39",
+      "upstream": {
+        "path": "lean/EllipticPdes/Existence/Garding.lean",
+        "sha256": "236071c61ba73eec91a045be5ede17318c1767c1c615836e19b66511700e2a39"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Extension.Basic",
+      "path": "Proof/EllipticPdes/Extension/Basic.lean",
+      "sha256": "f4fe89800491a25b020bce21cfe60fbd7aea46fbd42289ce1aca4ff36595d4af",
+      "upstream": {
+        "path": "lean/EllipticPdes/Extension/Basic.lean",
+        "sha256": "f4fe89800491a25b020bce21cfe60fbd7aea46fbd42289ce1aca4ff36595d4af"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Extension.Cutoff",
+      "path": "Proof/EllipticPdes/Extension/Cutoff.lean",
+      "sha256": "ca8218ddd7831f00b04a16f9400c8c4949994a5d6d913cca635ad0ab750356d2",
+      "upstream": {
+        "path": "lean/EllipticPdes/Extension/Cutoff.lean",
+        "sha256": "ca8218ddd7831f00b04a16f9400c8c4949994a5d6d913cca635ad0ab750356d2"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Extension.EvenReflection",
+      "path": "Proof/EllipticPdes/Extension/EvenReflection.lean",
+      "sha256": "b194317948ff5d2b3fe555e00c97547389fb8c47642064487c1c6ddbf115c3ce",
+      "upstream": {
+        "path": "lean/EllipticPdes/Extension/EvenReflection.lean",
+        "sha256": "b194317948ff5d2b3fe555e00c97547389fb8c47642064487c1c6ddbf115c3ce"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Extension.HalfSpace",
+      "path": "Proof/EllipticPdes/Extension/HalfSpace.lean",
+      "sha256": "24ca11f0b98085ee8c8874232b7c3f29bc77dd80b921d8c3a7f547cb5a9519d1",
+      "upstream": {
+        "path": "lean/EllipticPdes/Extension/HalfSpace.lean",
+        "sha256": "24ca11f0b98085ee8c8874232b7c3f29bc77dd80b921d8c3a7f547cb5a9519d1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Extension.Patch",
+      "path": "Proof/EllipticPdes/Extension/Patch.lean",
+      "sha256": "bf6b331d0b8546cd038bbb02ce34119209f0efd4f109ca37f0bda74340d9500e",
+      "upstream": {
+        "path": "lean/EllipticPdes/Extension/Patch.lean",
+        "sha256": "bf6b331d0b8546cd038bbb02ce34119209f0efd4f109ca37f0bda74340d9500e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Extension.Reflect",
+      "path": "Proof/EllipticPdes/Extension/Reflect.lean",
+      "sha256": "2aa6afaec11d4f9ecf99501c51a8f8c897834a4a5bd01d9fca609023ed855ee2",
+      "upstream": {
+        "path": "lean/EllipticPdes/Extension/Reflect.lean",
+        "sha256": "2aa6afaec11d4f9ecf99501c51a8f8c897834a4a5bd01d9fca609023ed855ee2"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Form.BilinearForm",
+      "path": "Proof/EllipticPdes/Form/BilinearForm.lean",
+      "sha256": "477f91faf8e868ba0882fa5c046b88faff4461edb69a25d3e1a2790ca1e12cf0",
+      "upstream": {
+        "path": "lean/EllipticPdes/Form/BilinearForm.lean",
+        "sha256": "477f91faf8e868ba0882fa5c046b88faff4461edb69a25d3e1a2790ca1e12cf0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Form.DivForm",
+      "path": "Proof/EllipticPdes/Form/DivForm.lean",
+      "sha256": "c6dea4bad0c4ad413a2ad6ad72b43c677d7c3546e634dd4fb5173ae5ee9bf6b7",
+      "upstream": {
+        "path": "lean/EllipticPdes/Form/DivForm.lean",
+        "sha256": "c6dea4bad0c4ad413a2ad6ad72b43c677d7c3546e634dd4fb5173ae5ee9bf6b7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Form.DivFormEuclidean",
+      "path": "Proof/EllipticPdes/Form/DivFormEuclidean.lean",
+      "sha256": "3da25c1c7d353ea3558b58a26f932cebce6d4a56a7a5d76c54b49bd41856bfa9",
+      "upstream": {
+        "path": "lean/EllipticPdes/Form/DivFormEuclidean.lean",
+        "sha256": "3da25c1c7d353ea3558b58a26f932cebce6d4a56a7a5d76c54b49bd41856bfa9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Form.DivFormGarding",
+      "path": "Proof/EllipticPdes/Form/DivFormGarding.lean",
+      "sha256": "e7afe7ba16e2d7bf0f353c9e85bd4b4d79afa87e89961b1f8c26761719563148",
+      "upstream": {
+        "path": "lean/EllipticPdes/Form/DivFormGarding.lean",
+        "sha256": "e7afe7ba16e2d7bf0f353c9e85bd4b4d79afa87e89961b1f8c26761719563148"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Form.GeneralForm",
+      "path": "Proof/EllipticPdes/Form/GeneralForm.lean",
+      "sha256": "d1fe107a73782e0c8af20c5653222b4fc9ead7f5f7202f0b18a99ad8882c396c",
+      "upstream": {
+        "path": "lean/EllipticPdes/Form/GeneralForm.lean",
+        "sha256": "d1fe107a73782e0c8af20c5653222b4fc9ead7f5f7202f0b18a99ad8882c396c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.BoundedDomain",
+      "path": "Proof/EllipticPdes/Poincare/BoundedDomain.lean",
+      "sha256": "925ea5c269deb1c1b90bedab9ce4951c3efa78281bd7c4cd75312c55c8b09439",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/BoundedDomain.lean",
+        "sha256": "925ea5c269deb1c1b90bedab9ce4951c3efa78281bd7c4cd75312c55c8b09439"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.BoxSlice",
+      "path": "Proof/EllipticPdes/Poincare/BoxSlice.lean",
+      "sha256": "aa9ef0250359258d1c227b3085c2e38f95a33575a520379ed046aa6db1183e96",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/BoxSlice.lean",
+        "sha256": "aa9ef0250359258d1c227b3085c2e38f95a33575a520379ed046aa6db1183e96"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.Density",
+      "path": "Proof/EllipticPdes/Poincare/Density.lean",
+      "sha256": "7caa136f431b4e656f2661491cee6d34a39afce0696d5acb0b945563a7b0f303",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/Density.lean",
+        "sha256": "7caa136f431b4e656f2661491cee6d34a39afce0696d5acb0b945563a7b0f303"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.Domain",
+      "path": "Proof/EllipticPdes/Poincare/Domain.lean",
+      "sha256": "1398951e09e314ec2049833ffff942ade84c2f48660151c82f73be287bc642c6",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/Domain.lean",
+        "sha256": "1398951e09e314ec2049833ffff942ade84c2f48660151c82f73be287bc642c6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.Geometry",
+      "path": "Proof/EllipticPdes/Poincare/Geometry.lean",
+      "sha256": "1915532101ba03c5d6e480515b65dd4476babb5e4ce64d9dd1d201c23aeb7e75",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/Geometry.lean",
+        "sha256": "1915532101ba03c5d6e480515b65dd4476babb5e4ce64d9dd1d201c23aeb7e75"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.GraphBounded",
+      "path": "Proof/EllipticPdes/Poincare/GraphBounded.lean",
+      "sha256": "37bd3191851c6db69b81e616474584301f514c40215bc70ce8427aa43db0329e",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/GraphBounded.lean",
+        "sha256": "37bd3191851c6db69b81e616474584301f514c40215bc70ce8427aa43db0329e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Poincare.Slab",
+      "path": "Proof/EllipticPdes/Poincare/Slab.lean",
+      "sha256": "77fe884c13d99f9ae32277fda961330f08786011f59a98a0437a069878044d92",
+      "upstream": {
+        "path": "lean/EllipticPdes/Poincare/Slab.lean",
+        "sha256": "77fe884c13d99f9ae32277fda961330f08786011f59a98a0437a069878044d92"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Boundary.WeakQuotientRule",
+      "path": "Proof/EllipticPdes/Regularity/Boundary/WeakQuotientRule.lean",
+      "sha256": "96965987ba445b4e1f2322ad97b1ef03dd1d69470048351d723c4cdcf3097606",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Boundary/WeakQuotientRule.lean",
+        "sha256": "96965987ba445b4e1f2322ad97b1ef03dd1d69470048351d723c4cdcf3097606"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Caccioppoli",
+      "path": "Proof/EllipticPdes/Regularity/Caccioppoli.lean",
+      "sha256": "2ad1adccbab08b5b68254fd42ea80f2d39f61ce76c7bf4011052da903819db46",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Caccioppoli.lean",
+        "sha256": "2ad1adccbab08b5b68254fd42ea80f2d39f61ce76c7bf4011052da903819db46"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffBridge",
+      "path": "Proof/EllipticPdes/Regularity/CoeffBridge.lean",
+      "sha256": "7dd4bab3956d6b86bec7540b02b2b374fb9912c498fc3ebc2cf3dbe6529de567",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffBridge.lean",
+        "sha256": "7dd4bab3956d6b86bec7540b02b2b374fb9912c498fc3ebc2cf3dbe6529de567"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffC1",
+      "path": "Proof/EllipticPdes/Regularity/CoeffC1.lean",
+      "sha256": "b2a185c5d387c74f064a05a225f88c53adc12414ee3ed12bd4fc6f8e04e7bc33",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffC1.lean",
+        "sha256": "b2a185c5d387c74f064a05a225f88c53adc12414ee3ed12bd4fc6f8e04e7bc33"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffC2",
+      "path": "Proof/EllipticPdes/Regularity/CoeffC2.lean",
+      "sha256": "1b7642ccc46a195d840596af268c99acdf04d88a7d12ecfa7aa929e11c020d7d",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffC2.lean",
+        "sha256": "1b7642ccc46a195d840596af268c99acdf04d88a7d12ecfa7aa929e11c020d7d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffCk",
+      "path": "Proof/EllipticPdes/Regularity/CoeffCk.lean",
+      "sha256": "f165fd3b7189b5f2b4089199789c649664c92acdea3b1844d2da8a194682bc29",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffCk.lean",
+        "sha256": "f165fd3b7189b5f2b4089199789c649664c92acdea3b1844d2da8a194682bc29"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffLip",
+      "path": "Proof/EllipticPdes/Regularity/CoeffLip.lean",
+      "sha256": "6f3a9455e2be4db15fdf2e86928feb35f78ad3400cf6b8a60d360e7868545f41",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffLip.lean",
+        "sha256": "6f3a9455e2be4db15fdf2e86928feb35f78ad3400cf6b8a60d360e7868545f41"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffLipWeakGrad",
+      "path": "Proof/EllipticPdes/Regularity/CoeffLipWeakGrad.lean",
+      "sha256": "0f624b2669bcacc76654a7986a1fe43ea75114b97b89e798fdf30eb8fa7cd301",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffLipWeakGrad.lean",
+        "sha256": "0f624b2669bcacc76654a7986a1fe43ea75114b97b89e798fdf30eb8fa7cd301"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CoeffWkInfty",
+      "path": "Proof/EllipticPdes/Regularity/CoeffWkInfty.lean",
+      "sha256": "df81ed8dd04b3f149e122283bc07315804b86d7a818cfcdf4fb73d20c6fbe87c",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CoeffWkInfty.lean",
+        "sha256": "df81ed8dd04b3f149e122283bc07315804b86d7a818cfcdf4fb73d20c6fbe87c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CollarIdentify",
+      "path": "Proof/EllipticPdes/Regularity/CollarIdentify.lean",
+      "sha256": "5400cbe87ddcb3a1a9ce903260d149170d86c4a6edceec1a8f4cb18bc821bfd6",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CollarIdentify.lean",
+        "sha256": "5400cbe87ddcb3a1a9ce903260d149170d86c4a6edceec1a8f4cb18bc821bfd6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CutoffCommutator",
+      "path": "Proof/EllipticPdes/Regularity/CutoffCommutator.lean",
+      "sha256": "0ef16d53e0905900a18e6d7417d25c574524bc42e293b99b37d8bbebb9c0d0ea",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CutoffCommutator.lean",
+        "sha256": "0ef16d53e0905900a18e6d7417d25c574524bc42e293b99b37d8bbebb9c0d0ea"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CutoffDatum",
+      "path": "Proof/EllipticPdes/Regularity/CutoffDatum.lean",
+      "sha256": "456dbbb053a11f8bbad4c253dc24dc153f97dce5f0cefcf6689cc367b8643618",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CutoffDatum.lean",
+        "sha256": "456dbbb053a11f8bbad4c253dc24dc153f97dce5f0cefcf6689cc367b8643618"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CutoffDeriv",
+      "path": "Proof/EllipticPdes/Regularity/CutoffDeriv.lean",
+      "sha256": "5d3e24f7c07a7040454cd7627bf15095ec9fda7449d6aa07270d7e0b6c2db258",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CutoffDeriv.lean",
+        "sha256": "5d3e24f7c07a7040454cd7627bf15095ec9fda7449d6aa07270d7e0b6c2db258"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CutoffGradFormula",
+      "path": "Proof/EllipticPdes/Regularity/CutoffGradFormula.lean",
+      "sha256": "891f1fbc1b3c071e1f938a04f3dbee8d3da73aeaf9d09bfa02dc4ae891d0bc47",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CutoffGradFormula.lean",
+        "sha256": "891f1fbc1b3c071e1f938a04f3dbee8d3da73aeaf9d09bfa02dc4ae891d0bc47"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.CutoffTower",
+      "path": "Proof/EllipticPdes/Regularity/CutoffTower.lean",
+      "sha256": "3ea1a18653bc2c510da55f55fe29169438b04ea86add06bc21358e02515a4864",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/CutoffTower.lean",
+        "sha256": "3ea1a18653bc2c510da55f55fe29169438b04ea86add06bc21358e02515a4864"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.DatumPiece",
+      "path": "Proof/EllipticPdes/Regularity/DatumPiece.lean",
+      "sha256": "22508160d3b51d9c638a4001642202c0c95a7b95aec2d01674b6a833f2c330eb",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/DatumPiece.lean",
+        "sha256": "22508160d3b51d9c638a4001642202c0c95a7b95aec2d01674b6a833f2c330eb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.DiffQuotientBound",
+      "path": "Proof/EllipticPdes/Regularity/DiffQuotientBound.lean",
+      "sha256": "9a6b413c43980a1c74d7c059c9b926ba555ad5ce40c4164329138acc8e78ca9f",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/DiffQuotientBound.lean",
+        "sha256": "9a6b413c43980a1c74d7c059c9b926ba555ad5ce40c4164329138acc8e78ca9f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.DifferenceQuotient",
+      "path": "Proof/EllipticPdes/Regularity/DifferenceQuotient.lean",
+      "sha256": "b14b7742953b63ba38c4f7cd5890227da382937789fdd25d13a9aacba124835a",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/DifferenceQuotient.lean",
+        "sha256": "b14b7742953b63ba38c4f7cd5890227da382937789fdd25d13a9aacba124835a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.DifferentiatedEquation",
+      "path": "Proof/EllipticPdes/Regularity/DifferentiatedEquation.lean",
+      "sha256": "22c3a24ceb684f4186e0143527ccab14eba317b7103b78879a5307f0aaa3b8ea",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/DifferentiatedEquation.lean",
+        "sha256": "22c3a24ceb684f4186e0143527ccab14eba317b7103b78879a5307f0aaa3b8ea"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.DifferentiatedWkInfty",
+      "path": "Proof/EllipticPdes/Regularity/DifferentiatedWkInfty.lean",
+      "sha256": "67a51aa79bb5fcfa648288fa2f414c331e80db2e3faf91cf6ce19406a885ca02",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/DifferentiatedWkInfty.lean",
+        "sha256": "67a51aa79bb5fcfa648288fa2f414c331e80db2e3faf91cf6ce19406a885ca02"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.ExtendCutoff",
+      "path": "Proof/EllipticPdes/Regularity/ExtendCutoff.lean",
+      "sha256": "794e08f3336192862cdd7c8140a88480ecc625017ab22403a1bb3aacf0c3aa18",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/ExtendCutoff.lean",
+        "sha256": "55d3a1d20ded9e39bf85c501580bac418609f004a2ce6ceeb8d808e60bb2fe0e"
+      },
+      "license": "Apache-2.0",
+      "state": "adapted"
+    },
+    {
+      "module": "EllipticPdes.Regularity.HigherInterior",
+      "path": "Proof/EllipticPdes/Regularity/HigherInterior.lean",
+      "sha256": "2f2f770c2dc93f4e2f1322c12efc00e8995a6892d8ac570f85fa0954bdba2695",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/HigherInterior.lean",
+        "sha256": "2f2f770c2dc93f4e2f1322c12efc00e8995a6892d8ac570f85fa0954bdba2695"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.HigherWeakDeriv",
+      "path": "Proof/EllipticPdes/Regularity/HigherWeakDeriv.lean",
+      "sha256": "5b457a34c3f3d4d9bdd1d9691818f9413bcd7918c0159f9114fd1d5b09307104",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/HigherWeakDeriv.lean",
+        "sha256": "5b457a34c3f3d4d9bdd1d9691818f9413bcd7918c0159f9114fd1d5b09307104"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Interior",
+      "path": "Proof/EllipticPdes/Regularity/Interior.lean",
+      "sha256": "2a8ba31dcd5d61b1f6e3ccd3fc559aff5931c0e0dabda00cea3b95117755f0ed",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Interior.lean",
+        "sha256": "2a8ba31dcd5d61b1f6e3ccd3fc559aff5931c0e0dabda00cea3b95117755f0ed"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Interior.EnergyBound",
+      "path": "Proof/EllipticPdes/Regularity/Interior/EnergyBound.lean",
+      "sha256": "fb5aa0c0efcbbae51deb67299213d30d7b09d726acaf02cefdda5baf2444489a",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Interior/EnergyBound.lean",
+        "sha256": "fb5aa0c0efcbbae51deb67299213d30d7b09d726acaf02cefdda5baf2444489a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Interior.NormBound",
+      "path": "Proof/EllipticPdes/Regularity/Interior/NormBound.lean",
+      "sha256": "445daf068c889fcfd641fa93287ecbfbfdf12eead24ea81c1dc901f0e75af05d",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Interior/NormBound.lean",
+        "sha256": "445daf068c889fcfd641fa93287ecbfbfdf12eead24ea81c1dc901f0e75af05d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Interior.Support",
+      "path": "Proof/EllipticPdes/Regularity/Interior/Support.lean",
+      "sha256": "5026eed156c75bd06a41d9b12d37022e887eea31b50bdc41351649e05c1aee95",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Interior/Support.lean",
+        "sha256": "5026eed156c75bd06a41d9b12d37022e887eea31b50bdc41351649e05c1aee95"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.InteriorCompactSupport",
+      "path": "Proof/EllipticPdes/Regularity/InteriorCompactSupport.lean",
+      "sha256": "1fd7aa9c65e62e26603ccb9cb4acd078f914938d670ec47b470768254298b6e3",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/InteriorCompactSupport.lean",
+        "sha256": "1fd7aa9c65e62e26603ccb9cb4acd078f914938d670ec47b470768254298b6e3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.IteratedRestrict",
+      "path": "Proof/EllipticPdes/Regularity/IteratedRestrict.lean",
+      "sha256": "8a9ddcbe9316336a8a255c33bfffe45dfefd7abe4e4b657907888d2658a35c4e",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/IteratedRestrict.lean",
+        "sha256": "8a9ddcbe9316336a8a255c33bfffe45dfefd7abe4e4b657907888d2658a35c4e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.IteratedSum",
+      "path": "Proof/EllipticPdes/Regularity/IteratedSum.lean",
+      "sha256": "1bfeffb536a8b497278dfd0fb1df556be1b8a4d75b746f2718fd0ed0b4a676ac",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/IteratedSum.lean",
+        "sha256": "1bfeffb536a8b497278dfd0fb1df556be1b8a4d75b746f2718fd0ed0b4a676ac"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.L2Pairing",
+      "path": "Proof/EllipticPdes/Regularity/L2Pairing.lean",
+      "sha256": "7d8522e5faf2f1d3339b1acb555014c3397c56af413dc4bfde0ac44f7effef9b",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/L2Pairing.lean",
+        "sha256": "7d8522e5faf2f1d3339b1acb555014c3397c56af413dc4bfde0ac44f7effef9b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.LeibnizWkInfty",
+      "path": "Proof/EllipticPdes/Regularity/LeibnizWkInfty.lean",
+      "sha256": "80b98b7fc8a9235285f0ce05445414e3ad0b9b8af534aea9aa07d045a32f0ad0",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/LeibnizWkInfty.lean",
+        "sha256": "80b98b7fc8a9235285f0ce05445414e3ad0b9b8af534aea9aa07d045a32f0ad0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.Caccioppoli",
+      "path": "Proof/EllipticPdes/Regularity/Local/Caccioppoli.lean",
+      "sha256": "9222fb8c24257d8b4267a65db4b9762ce8c13450aec37e94c56732eb2a0dff08",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/Caccioppoli.lean",
+        "sha256": "9222fb8c24257d8b4267a65db4b9762ce8c13450aec37e94c56732eb2a0dff08"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.Datum",
+      "path": "Proof/EllipticPdes/Regularity/Local/Datum.lean",
+      "sha256": "e760d6bde5edb82d5bf548f4de0e7d211a72b70cec8acbb402f6f794dce4e669",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/Datum.lean",
+        "sha256": "e760d6bde5edb82d5bf548f4de0e7d211a72b70cec8acbb402f6f794dce4e669"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.HigherInterior",
+      "path": "Proof/EllipticPdes/Regularity/Local/HigherInterior.lean",
+      "sha256": "b5ce18cd9f7162dc3fb7b311063a84175add26483498b57becfd27294613fee9",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/HigherInterior.lean",
+        "sha256": "b5ce18cd9f7162dc3fb7b311063a84175add26483498b57becfd27294613fee9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.InteriorH2",
+      "path": "Proof/EllipticPdes/Regularity/Local/InteriorH2.lean",
+      "sha256": "eabde190301a2941ed64b6098f2fa475cc317ea92a821e9cc1975661b4ca8cef",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/InteriorH2.lean",
+        "sha256": "eabde190301a2941ed64b6098f2fa475cc317ea92a821e9cc1975661b4ca8cef"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.InteriorH2Lip",
+      "path": "Proof/EllipticPdes/Regularity/Local/InteriorH2Lip.lean",
+      "sha256": "21d1f5f4e3ea1d401fd98ea0a428eac35974494bf57d012b9b32b70bc3567133",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/InteriorH2.lean",
+        "sha256": "eabde190301a2941ed64b6098f2fa475cc317ea92a821e9cc1975661b4ca8cef"
+      },
+      "license": "Apache-2.0",
+      "state": "adapted"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.Reduction",
+      "path": "Proof/EllipticPdes/Regularity/Local/Reduction.lean",
+      "sha256": "71b3c582a052e976b6faaf8897133467113a1674d3021b8336842fc201e41360",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/Reduction.lean",
+        "sha256": "f649b1564a2147042a330b95ea45f0ce5b093da8e114f5066dd5f657f56fb1d8"
+      },
+      "license": "Apache-2.0",
+      "state": "adapted"
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.WeakSolution",
+      "path": "Proof/EllipticPdes/Regularity/Local/WeakSolution.lean",
+      "sha256": "11e137055d8ae91ffe4b9686fc1d18b7f407c9a381dcc94bfbb445e085375066",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/Local/WeakSolution.lean",
+        "sha256": "f9c06846b13c3f26853533489492e452b270e903527ddad5c7fc62c369620f71"
+      },
+      "license": "Apache-2.0",
+      "state": "adapted"
+    },
+    {
+      "module": "EllipticPdes.Regularity.LocalWeakForm",
+      "path": "Proof/EllipticPdes/Regularity/LocalWeakForm.lean",
+      "sha256": "dba97a452354edb784847da174a8091d0d2b909fe387d2ced7af3d268232f3fd",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/LocalWeakForm.lean",
+        "sha256": "dba97a452354edb784847da174a8091d0d2b909fe387d2ced7af3d268232f3fd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.LocalWeakFormWkInfty",
+      "path": "Proof/EllipticPdes/Regularity/LocalWeakFormWkInfty.lean",
+      "sha256": "fde9c0ba3f0f5314a0014a6ac68bab71e90fc451e43659f39dd8b462b19f20f4",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/LocalWeakFormWkInfty.lean",
+        "sha256": "fde9c0ba3f0f5314a0014a6ac68bab71e90fc451e43659f39dd8b462b19f20f4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.LowerOrderWkInfty",
+      "path": "Proof/EllipticPdes/Regularity/LowerOrderWkInfty.lean",
+      "sha256": "d6c472a69faf3ada89be4120c2f865dddb5a38f42c40b4da85e492fd65f0958c",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/LowerOrderWkInfty.lean",
+        "sha256": "d6c472a69faf3ada89be4120c2f865dddb5a38f42c40b4da85e492fd65f0958c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.MollifyWkInfty",
+      "path": "Proof/EllipticPdes/Regularity/MollifyWkInfty.lean",
+      "sha256": "8dfac3d1a97cca2d07390837c1060d1bb577f9309c15b936239328636c9d0e2f",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/MollifyWkInfty.lean",
+        "sha256": "8dfac3d1a97cca2d07390837c1060d1bb577f9309c15b936239328636c9d0e2f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.MulIterated",
+      "path": "Proof/EllipticPdes/Regularity/MulIterated.lean",
+      "sha256": "a02e7db9cabd1a87cb884f1c6369e5d6edce26cdfba35c042af45a08320b8fe0",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/MulIterated.lean",
+        "sha256": "a02e7db9cabd1a87cb884f1c6369e5d6edce26cdfba35c042af45a08320b8fe0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.RestrictedDiffQuotient",
+      "path": "Proof/EllipticPdes/Regularity/RestrictedDiffQuotient.lean",
+      "sha256": "01f7d2f12fecdeac9d28d4fb159f429709ac01bf2d811cfd7e81a4f2596e484a",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/RestrictedDiffQuotient.lean",
+        "sha256": "01f7d2f12fecdeac9d28d4fb159f429709ac01bf2d811cfd7e81a4f2596e484a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.RestrictedDiffQuotientMem",
+      "path": "Proof/EllipticPdes/Regularity/RestrictedDiffQuotientMem.lean",
+      "sha256": "7f0a216c4b66f48ead7cf156971063eceac7f871ee85ea1b01f61e5cabc260ca",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/RestrictedDiffQuotientMem.lean",
+        "sha256": "7f0a216c4b66f48ead7cf156971063eceac7f871ee85ea1b01f61e5cabc260ca"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.TestFnCut",
+      "path": "Proof/EllipticPdes/Regularity/TestFnCut.lean",
+      "sha256": "db8ead73064a4d4272656c721ae777f1aec40c4892523cc6d9a29e407e11a105",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/TestFnCut.lean",
+        "sha256": "db8ead73064a4d4272656c721ae777f1aec40c4892523cc6d9a29e407e11a105"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.WeakDerivOnSymm",
+      "path": "Proof/EllipticPdes/Regularity/WeakDerivOnSymm.lean",
+      "sha256": "d09201fd7cad608d25ce0fb4b0112f86566a69a24fc3e1828956338b4d5d5f5d",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/WeakDerivOnSymm.lean",
+        "sha256": "d09201fd7cad608d25ce0fb4b0112f86566a69a24fc3e1828956338b4d5d5f5d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.WeakDerivUnique",
+      "path": "Proof/EllipticPdes/Regularity/WeakDerivUnique.lean",
+      "sha256": "738333fdc0a9bf4e2dacf53aed61f6a161074a3c3f0107a9e2b610399a4c25cf",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/WeakDerivUnique.lean",
+        "sha256": "738333fdc0a9bf4e2dacf53aed61f6a161074a3c3f0107a9e2b610399a4c25cf"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.WeakFormDense",
+      "path": "Proof/EllipticPdes/Regularity/WeakFormDense.lean",
+      "sha256": "edc86788ee767d811d257d53edd9055ddff29f7de1d9b8ab9914fc63ad2166c5",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/WeakFormDense.lean",
+        "sha256": "edc86788ee767d811d257d53edd9055ddff29f7de1d9b8ab9914fc63ad2166c5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Regularity.WeakLimit",
+      "path": "Proof/EllipticPdes/Regularity/WeakLimit.lean",
+      "sha256": "72c6b5b5279fe19d0441b3812eef51b34085d550fe5d92eb0d44451df7a3678f",
+      "upstream": {
+        "path": "lean/EllipticPdes/Regularity/WeakLimit.lean",
+        "sha256": "72c6b5b5279fe19d0441b3812eef51b34085d550fe5d92eb0d44451df7a3678f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.Basic",
+      "path": "Proof/EllipticPdes/Sobolev/Basic.lean",
+      "sha256": "e64ce25d7d6725013b7076b495f7bfdcf0461280d00a5a0804f3f4a7fc3ccaa1",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/Basic.lean",
+        "sha256": "e64ce25d7d6725013b7076b495f7bfdcf0461280d00a5a0804f3f4a7fc3ccaa1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.Coefficients",
+      "path": "Proof/EllipticPdes/Sobolev/Coefficients.lean",
+      "sha256": "0c92c9f5b7508f1fd12c3912c32bee49c7554d633eab3a2c3d6eef996518bacb",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/Coefficients.lean",
+        "sha256": "0c92c9f5b7508f1fd12c3912c32bee49c7554d633eab3a2c3d6eef996518bacb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.Graph",
+      "path": "Proof/EllipticPdes/Sobolev/Graph.lean",
+      "sha256": "2ab0e9c3f56322617b7ddb822692873d28b07f22a62734db1b54b690391aa359",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/Graph.lean",
+        "sha256": "2ab0e9c3f56322617b7ddb822692873d28b07f22a62734db1b54b690391aa359"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.GraphEuclidean",
+      "path": "Proof/EllipticPdes/Sobolev/GraphEuclidean.lean",
+      "sha256": "32b99390fadff32cc014ddebfaac096d1a1b85197837667de84103cf24f087e9",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/GraphEuclidean.lean",
+        "sha256": "32b99390fadff32cc014ddebfaac096d1a1b85197837667de84103cf24f087e9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.GraphIsometry",
+      "path": "Proof/EllipticPdes/Sobolev/GraphIsometry.lean",
+      "sha256": "0f20b51c01659992966f66a1b4fdef046d77062426b90a171b53aa66858b12a9",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/GraphIsometry.lean",
+        "sha256": "0f20b51c01659992966f66a1b4fdef046d77062426b90a171b53aa66858b12a9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.GraphLattice",
+      "path": "Proof/EllipticPdes/Sobolev/GraphLattice.lean",
+      "sha256": "7efe9ea9c6e055732d9444b57e9660fd959eb426b38b68d5cb9264d7462f584b",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/GraphLattice.lean",
+        "sha256": "7efe9ea9c6e055732d9444b57e9660fd959eb426b38b68d5cb9264d7462f584b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.WeakDeriv",
+      "path": "Proof/EllipticPdes/Sobolev/WeakDeriv.lean",
+      "sha256": "2c1e2fec4f4ec9c578e6e4a86a48f8b49e68d04a0451ec7f3ec17372fd5e0852",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/WeakDeriv.lean",
+        "sha256": "2c1e2fec4f4ec9c578e6e4a86a48f8b49e68d04a0451ec7f3ec17372fd5e0852"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "EllipticPdes.Sobolev.WeakDerivClassical",
+      "path": "Proof/EllipticPdes/Sobolev/WeakDerivClassical.lean",
+      "sha256": "30ed336f05931bf3a29ff4d9c08382cf8b1b46c3add7774cd1ece827ac308928",
+      "upstream": {
+        "path": "lean/EllipticPdes/Sobolev/WeakDerivClassical.lean",
+        "sha256": "30ed336f05931bf3a29ff4d9c08382cf8b1b46c3add7774cd1ece827ac308928"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    }
+  ],
+  "adaptations": [
+    {
+      "path": "Proof/JSPPenrose/ClosedGraphVariationalExistence.lean",
+      "sha256": "163669be2ecd3ebce83ec7e490a224b935e0e80fe18d84d55eab088d16c1b81c",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Existence/DivFormExistence.lean",
+          "sha256": "95ca020d00f1b6d29dff87b56b38c186707e6a206ab02d5a18ced6d16e8f04bf"
+        },
+        {
+          "path": "lean/EllipticPdes/Form/DivFormGarding.lean",
+          "sha256": "e7afe7ba16e2d7bf0f353c9e85bd4b4d79afa87e89961b1f8c26761719563148"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/CompactSupportRellich.lean",
+      "sha256": "cbbf6363e9abb643a4ebbb44e6901e3284b176189bd569fa4e20d1aa0255ed74",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Analysis/EuclideanFunctionalNorm.lean",
+          "sha256": "e58ef0e2b692a9ba60ed2de1d5bcd1d25350ae506ab93d6d4293633dba5e389c"
+        },
+        {
+          "path": "lean/EllipticPdes/Spectrum/RellichW12.lean",
+          "sha256": "1ab591760c22582d61d2476180015a67a2bef4f69eb6c10353392e1133f2d714"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/CompactVariationalResolvent.lean",
+      "sha256": "3c06bd0ea17f8c8f74a208847b129730f5de28caae6cf30a57ae6c0a42a9eb55",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Fredholm/CompactOperator.lean",
+          "sha256": "eca68f70200cd68c975c76e9e6f9f1672651be694d4e5e6afa5c08d99dd68a59"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/CutBVCompact.lean",
+      "sha256": "1aab81fac9b4b616f0bec8f1661f78455634903859b5e1c63d23b0922e5bc7d4",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Analysis/FrechetKolmogorov.lean",
+          "sha256": "8b9e6318c9a327c6ba9538490c97a4ac3931f23cfa8eed97f91f6d1209246d2f"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/CutBVTranslation.lean",
+      "sha256": "e0417c389e78b801aec23bb908aeed47ef8cf3914b12aa09f104c238f07db818",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Analysis/FrechetKolmogorov.lean",
+          "sha256": "8b9e6318c9a327c6ba9538490c97a4ac3931f23cfa8eed97f91f6d1209246d2f"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/EllipticCoordinateOperator.lean",
+      "sha256": "b150970a30c4b6ca866a324e14b920e1dea13ac7462dc777146dfc7c99b0b3f1",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Existence/ClassicalMaximum.lean",
+          "sha256": "5dfb19404d3239887c86d6990db21019a2b81967a98cb11c69c581379f4f9a69"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/EllipticMaximum.lean",
+      "sha256": "04c07df399441b17c498a5968419b4e1e42b7ac15d0dcb0b4e5a16464691824c",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Existence/ClassicalMaximum.lean",
+          "sha256": "5dfb19404d3239887c86d6990db21019a2b81967a98cb11c69c581379f4f9a69"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/EllipticStrongMaximum.lean",
+      "sha256": "b85f1536231768b3ae801e18f183683e64ee5ed525cc12f765d8f54146da1840",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Existence/StrongMaximum.lean",
+          "sha256": "bc2781a32d86fc32810bed6c6fa5a5d439187688772489b3263e7bb06f866262"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/MixedBoundaryGraphSpace.lean",
+      "sha256": "b6901b2a83706c655de79d8c9599dad54cdbd3da33ca04eaa2235b86fe3159fa",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Sobolev/Graph.lean",
+          "sha256": "2ab0e9c3f56322617b7ddb822692873d28b07f22a62734db1b54b690391aa359"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/NeumannReflection.lean",
+      "sha256": "6071e8a277ded7663a575d5c6798471a82de7813afebe70c9a2b3766b1a54f0b",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Extension/EvenReflection.lean",
+          "sha256": "b194317948ff5d2b3fe555e00c97547389fb8c47642064487c1c6ddbf115c3ce"
+        },
+        {
+          "path": "lean/EllipticPdes/Extension/Reflect.lean",
+          "sha256": "2aa6afaec11d4f9ecf99501c51a8f8c897834a4a5bd01d9fca609023ed855ee2"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/NonlinearEvansTest.lean",
+      "sha256": "bca6ffab21461a33f1f3f2dc578e39a1a272a1f0ebf49aa672038c10f900aeb0",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Regularity/Interior/EnergyBound.lean",
+          "sha256": "fb5aa0c0efcbbae51deb67299213d30d7b09d726acaf02cefdda5baf2444489a"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/OneSidedHopf.lean",
+      "sha256": "fdc2882e65da0d4bb0763fb6d6b7ce5f444d9fd1edcbb27933df252383a11d73",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Existence/StrongMaximum.lean",
+          "sha256": "bc2781a32d86fc32810bed6c6fa5a5d439187688772489b3263e7bb06f866262"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/ScalarCoefficientExtension.lean",
+      "sha256": "badbda2f2da3b7dc5872297177fffd79f3e0a9754dc912da9475f749e79fda26",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Analysis/SmoothCutoff.lean",
+          "sha256": "27d6744664322411bcb52a3db3a3ba82ef1434b1e8b4603facc08300b22c9030"
+        },
+        {
+          "path": "lean/EllipticPdes/Regularity/Localise/CutoffProduct.lean",
+          "sha256": "1b6a833691b5ad2982a1205c728d299c4b97fadc828e70b256c008e246561d4f"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/TangentialDifferentiatedWeakSolution.lean",
+      "sha256": "ba61b056e22f2627c2ae320750422b5f585e310a31176db8dc73c4aec8c2fc26",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Regularity/DifferentiatedWkInfty.lean",
+          "sha256": "67a51aa79bb5fcfa648288fa2f414c331e80db2e3faf91cf6ce19406a885ca02"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/TangentialSignedWeakPair.lean",
+      "sha256": "b0d70418d39b536b312948793c3c43f8afb80d26c1bd47877d7a082453e7d2bc",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Extension/HalfSpace.lean",
+          "sha256": "24ca11f0b98085ee8c8874232b7c3f29bc77dd80b921d8c3a7f547cb5a9519d1"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/WeakComparisonC1.lean",
+      "sha256": "a7c6360b818205e93ef4528cbae1c749dcb9a3eb82d6afa6b14094c17c9e5482",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Sobolev/H01Lattice.lean",
+          "sha256": "dadb50606a38f065d3d2c04c657aeac24d8532fddd5961c7bbc5925a8b4a590c"
+        }
+      ]
+    },
+    {
+      "path": "Proof/JSPPenrose/WeakMaximumTransportPort.lean",
+      "sha256": "05dcf7ca097153307f77432f3da0a2d5f93247bb3185de1d395de07e310d6db6",
+      "upstream": [
+        {
+          "path": "lean/EllipticPdes/Existence/WeakMaximum.lean",
+          "sha256": "6b8122fbcabecc9eafd825be006a45166f8882091992b92741d022b55d85d594"
+        },
+        {
+          "path": "lean/EllipticPdes/Existence/WeakMaximumTransport.lean",
+          "sha256": "a549af65a17eef09d8e9958d9d3b9e6f0d6872df7fdcb2368e2e34ad196fc5aa"
+        }
+      ]
+    }
+  ]
+}

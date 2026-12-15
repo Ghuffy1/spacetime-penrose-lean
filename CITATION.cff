@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "For private review, identify this Lean formalization by its complete Git commit and cite the accompanying manuscript separately."
+type: software
+title: "Spacetime Penrose inequality and Schwarzschild rigidity in Lean"
+version: "1.0.0"
+authors:
+  - name: "Ghuffy1"
+    website: "https://github.com/Ghuffy1"
+  - name: "JENW1N"
+    website: "https://github.com/JENW1N"
+  - name: "H0W4RD-dev"
+    website: "https://github.com/H0W4RD-dev"
+  - name: "lkruer"
+    website: "https://github.com/lkruer"
+abstract: "A Lean 4 formalization for smooth connected one-ended data in three spatial dimensions, with an equality example and a counterexample to rigidity if disconnected data are permitted."
+keywords:
+  - "spacetime Penrose inequality"
+  - "Schwarzschild rigidity"
+  - "Lean 4"
+  - "JSP-001037"
+references:
+  - type: article
+    title: "The spacetime Penrose inequality for mixed marginal horizons"
+    year: 2026
+    doi: "10.5281/zenodo.24322453"
+    url: "https://zenodo.org/records/24322453"
+    authors:
+      - given-names: Will
+        family-names: Howe
+      - given-names: Grant
+        family-names: Huffman
+      - given-names: Jensen
+        family-names: Kohlmeyer
+      - given-names: Liam
+        family-names: Kruer

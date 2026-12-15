@@ -1,0 +1,12 @@
+*.lean -text diff
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+lean-toolchain text eol=lf
+*.pdf -text
+**/LICENSE -text diff
+**/LICENSE-* -text diff
+*.cff text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf
+/LICENSE text eol=lf

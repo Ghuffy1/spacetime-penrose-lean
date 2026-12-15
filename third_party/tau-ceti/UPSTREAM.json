@@ -1,0 +1,3789 @@
+{
+  "repository": "https://github.com/TauCetiProject/TauCeti",
+  "commit": "9f43ade06282c2bb5b67fcacc22d93e6c5bb34a7",
+  "license": {
+    "path": "third_party/tau-ceti/LICENSE",
+    "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+  },
+  "modules": [
+    {
+      "module": "TauCeti.Algebra.BigOperators.Finset.Fiber",
+      "path": "Proof/TauCeti/Algebra/BigOperators/Finset/Fiber.lean",
+      "sha256": "a5e2189d0d2c516876e14e610f8a163564954e7d71827ece69954d219564f119",
+      "upstream": {
+        "path": "TauCeti/Algebra/BigOperators/Finset/Fiber.lean",
+        "sha256": "a5e2189d0d2c516876e14e610f8a163564954e7d71827ece69954d219564f119"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Algebra.Module.Equiv.Basic",
+      "path": "Proof/TauCeti/Algebra/Module/Equiv/Basic.lean",
+      "sha256": "68d9c7da276778cd7f2086186626fb7186fff1d0cf5fa0c3788a1780e8f942c3",
+      "upstream": {
+        "path": "TauCeti/Algebra/Module/Equiv/Basic.lean",
+        "sha256": "68d9c7da276778cd7f2086186626fb7186fff1d0cf5fa0c3788a1780e8f942c3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Algebra.Order.Field.Basic",
+      "path": "Proof/TauCeti/Algebra/Order/Field/Basic.lean",
+      "sha256": "ea9eaa561a4f40bbcb213dabc49cb49fec530c0d75233fa92b9edef80916260f",
+      "upstream": {
+        "path": "TauCeti/Algebra/Order/Field/Basic.lean",
+        "sha256": "ea9eaa561a4f40bbcb213dabc49cb49fec530c0d75233fa92b9edef80916260f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Algebra.Order.Field.SquareGap",
+      "path": "Proof/TauCeti/Algebra/Order/Field/SquareGap.lean",
+      "sha256": "999e7364a447a895ecdd18ae4b7a2d5d47368aac51bf22540819fae12ddbdca9",
+      "upstream": {
+        "path": "TauCeti/Algebra/Order/Field/SquareGap.lean",
+        "sha256": "999e7364a447a895ecdd18ae4b7a2d5d47368aac51bf22540819fae12ddbdca9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Algebra.Order.Ring.Abs",
+      "path": "Proof/TauCeti/Algebra/Order/Ring/Abs.lean",
+      "sha256": "844ad7319e89980c001fd33fc5314aa3a83a374c33722bd4276258aeb7479dda",
+      "upstream": {
+        "path": "TauCeti/Algebra/Order/Ring/Abs.lean",
+        "sha256": "844ad7319e89980c001fd33fc5314aa3a83a374c33722bd4276258aeb7479dda"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Algebra.Order.Ring.PosPartSq",
+      "path": "Proof/TauCeti/Algebra/Order/Ring/PosPartSq.lean",
+      "sha256": "2457732305c33fa13283bcdcdb59171d69f23bbc53380b7beaf18f6ab4ce0e94",
+      "upstream": {
+        "path": "TauCeti/Algebra/Order/Ring/PosPartSq.lean",
+        "sha256": "2457732305c33fa13283bcdcdb59171d69f23bbc53380b7beaf18f6ab4ce0e94"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Bilinear",
+      "path": "Proof/TauCeti/Analysis/Calculus/Bilinear.lean",
+      "sha256": "2849ca6a7b3549007c2ff843dd23c335e9e0bddfe6b7cb647a7c4383310d8079",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Bilinear.lean",
+        "sha256": "2849ca6a7b3549007c2ff843dd23c335e9e0bddfe6b7cb647a7c4383310d8079"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.BumpFunction.Average",
+      "path": "Proof/TauCeti/Analysis/Calculus/BumpFunction/Average.lean",
+      "sha256": "554decab26db7b72e9f188aec0e07cd7652c9b9dd7fd4b36772d11c3aac22a2a",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/BumpFunction/Average.lean",
+        "sha256": "554decab26db7b72e9f188aec0e07cd7652c9b9dd7fd4b36772d11c3aac22a2a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.BumpFunction.Convolution",
+      "path": "Proof/TauCeti/Analysis/Calculus/BumpFunction/Convolution.lean",
+      "sha256": "0415ba741b77b1da5810fbc22129d05e67bb4350f4f5f846710b3cdccc95e74e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/BumpFunction/Convolution.lean",
+        "sha256": "0415ba741b77b1da5810fbc22129d05e67bb4350f4f5f846710b3cdccc95e74e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.BumpFunction.Cutoff",
+      "path": "Proof/TauCeti/Analysis/Calculus/BumpFunction/Cutoff.lean",
+      "sha256": "dec317b8d4d6d557fd275c855cd1e0750f0997702f27e0deb7a5768fc70e910b",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/BumpFunction/Cutoff.lean",
+        "sha256": "dec317b8d4d6d557fd275c855cd1e0750f0997702f27e0deb7a5768fc70e910b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Bounds",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Bounds.lean",
+      "sha256": "1551088a6a19b114cfbd15581e3a0d477d1efda24bc1faaba71eecd63cf1c63e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Bounds.lean",
+        "sha256": "1551088a6a19b114cfbd15581e3a0d477d1efda24bc1faaba71eecd63cf1c63e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Convolution",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Convolution.lean",
+      "sha256": "4ea44c742f59b1be45dab8d542e399a56715a4a32511f4001838094695d1fa57",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Convolution.lean",
+        "sha256": "4ea44c742f59b1be45dab8d542e399a56715a4a32511f4001838094695d1fa57"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Differentiable",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Differentiable.lean",
+      "sha256": "0080460dc8916c30d6101c5583de1ecf3d5a3b56014329e03226dddea7c295bc",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Differentiable.lean",
+        "sha256": "0080460dc8916c30d6101c5583de1ecf3d5a3b56014329e03226dddea7c295bc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.FaaDiBruno",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/FaaDiBruno.lean",
+      "sha256": "0e042c41d646fb7e63894e915a4bbbe283d4f4b79a18318be39cfe5bd38f7810",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/FaaDiBruno.lean",
+        "sha256": "0e042c41d646fb7e63894e915a4bbbe283d4f4b79a18318be39cfe5bd38f7810"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Homogeneous",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Homogeneous.lean",
+      "sha256": "f04c81e9e4aa652bd7f2d33bd14506c10bffbf2d9214a297d2409bfe3299e1c3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Homogeneous.lean",
+        "sha256": "f04c81e9e4aa652bd7f2d33bd14506c10bffbf2d9214a297d2409bfe3299e1c3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Integrable",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Integrable.lean",
+      "sha256": "32b45d55406ffd5c60b1a73b204f11a84233f702e11133a52dbadb90f724adfc",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Integrable.lean",
+        "sha256": "32b45d55406ffd5c60b1a73b204f11a84233f702e11133a52dbadb90f724adfc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Scaling",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Scaling.lean",
+      "sha256": "2e94a9d7538ae5d40564b9be58f8649a2d1bf4c40ad30f19ba21fbc843a24717",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Scaling.lean",
+        "sha256": "2e94a9d7538ae5d40564b9be58f8649a2d1bf4c40ad30f19ba21fbc843a24717"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ContDiff.Translation",
+      "path": "Proof/TauCeti/Analysis/Calculus/ContDiff/Translation.lean",
+      "sha256": "bb7595011ddbe980642ce4992ba3456b208f4207110c0bd56bd5723c752858fe",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ContDiff/Translation.lean",
+        "sha256": "bb7595011ddbe980642ce4992ba3456b208f4207110c0bd56bd5723c752858fe"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Deriv.AffineProfile",
+      "path": "Proof/TauCeti/Analysis/Calculus/Deriv/AffineProfile.lean",
+      "sha256": "7b2385b6e661c514d215a2a81e8f6786a0d3180dd876c43a3afc21b20054dca9",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Deriv/AffineProfile.lean",
+        "sha256": "7b2385b6e661c514d215a2a81e8f6786a0d3180dd876c43a3afc21b20054dca9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Deriv.Second",
+      "path": "Proof/TauCeti/Analysis/Calculus/Deriv/Second.lean",
+      "sha256": "e167ae8dbfcf599f3f2d92aaa77864ded07d4a32396b2644b651a6adb4e65931",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Deriv/Second.lean",
+        "sha256": "e167ae8dbfcf599f3f2d92aaa77864ded07d4a32396b2644b651a6adb4e65931"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.DerivativeTest",
+      "path": "Proof/TauCeti/Analysis/Calculus/DerivativeTest.lean",
+      "sha256": "fb2399bedbc602aa2a51fb007c2c0e2dc9e71bb83196bd6096a6aca854e2d265",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/DerivativeTest.lean",
+        "sha256": "fb2399bedbc602aa2a51fb007c2c0e2dc9e71bb83196bd6096a6aca854e2d265"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Comp",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Comp.lean",
+      "sha256": "e8634b16aef96e2664211cecd06421eff6c26a8a2b0b2cb64392b5e9e9bff37b",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Comp.lean",
+        "sha256": "e8634b16aef96e2664211cecd06421eff6c26a8a2b0b2cb64392b5e9e9bff37b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.ContinuousLinearMap",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/ContinuousLinearMap.lean",
+      "sha256": "3afb8770d09c7b6cf16da947543de29bf6bae168e887a1dde7d9738fdb10d9a6",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/ContinuousLinearMap.lean",
+        "sha256": "3afb8770d09c7b6cf16da947543de29bf6bae168e887a1dde7d9738fdb10d9a6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Equiv",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Equiv.lean",
+      "sha256": "aa536a838986e3a0cebba59fe3645901acdcea523d0a311eed2a0be35d3c91e7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Equiv.lean",
+        "sha256": "aa536a838986e3a0cebba59fe3645901acdcea523d0a311eed2a0be35d3c91e7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Integrable",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Integrable.lean",
+      "sha256": "2e419cd837406aed09c647433cdf4eb52672ee334ef88ef04c34bbb2b0fcefd0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Integrable.lean",
+        "sha256": "2e419cd837406aed09c647433cdf4eb52672ee334ef88ef04c34bbb2b0fcefd0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Integral",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Integral.lean",
+      "sha256": "ba5f63d8b8a9a8adf1d500bf99041e524daea50971cfa57149249412174cbc06",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Integral.lean",
+        "sha256": "ba5f63d8b8a9a8adf1d500bf99041e524daea50971cfa57149249412174cbc06"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Norm",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Norm.lean",
+      "sha256": "8f38d69d102941993d91d5fe89b4f02e55a0cc79f9fed02a874c35b243782ef0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Norm.lean",
+        "sha256": "8f38d69d102941993d91d5fe89b4f02e55a0cc79f9fed02a874c35b243782ef0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Pi.Basic",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Pi/Basic.lean",
+      "sha256": "b041d714d5effff425a6a3cc10fe15edbafe83216b1e6b57c5fa963ef9d41127",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Pi/Basic.lean",
+        "sha256": "b041d714d5effff425a6a3cc10fe15edbafe83216b1e6b57c5fa963ef9d41127"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.Prod",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/Prod.lean",
+      "sha256": "158149dba3d8153287a29db9ff9267d4fdbfba5a5db180fb90585c65023903b3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/Prod.lean",
+        "sha256": "158149dba3d8153287a29db9ff9267d4fdbfba5a5db180fb90585c65023903b3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.RadialField",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/RadialField.lean",
+      "sha256": "47c464a19fefd14e211c445c4c5011385683a8b9cedd3bfaa2e570e8d611892f",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/RadialField.lean",
+        "sha256": "47c464a19fefd14e211c445c4c5011385683a8b9cedd3bfaa2e570e8d611892f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.FDeriv.WithLp",
+      "path": "Proof/TauCeti/Analysis/Calculus/FDeriv/WithLp.lean",
+      "sha256": "0be1f4963207d1d99d23769630c05dc16923f7c8ad5d56e2927d4569bb058c02",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/FDeriv/WithLp.lean",
+        "sha256": "0be1f4963207d1d99d23769630c05dc16923f7c8ad5d56e2927d4569bb058c02"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Gradient",
+      "path": "Proof/TauCeti/Analysis/Calculus/Gradient.lean",
+      "sha256": "b0d7ffcc60c6df649211f1ac976b4322b74a99ad96e639173df6be19067ed20f",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Gradient.lean",
+        "sha256": "b0d7ffcc60c6df649211f1ac976b4322b74a99ad96e639173df6be19067ed20f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.IteratedFDeriv.Basic",
+      "path": "Proof/TauCeti/Analysis/Calculus/IteratedFDeriv/Basic.lean",
+      "sha256": "9fae9e47a4b2cd96284dcd6db884a2808e19494358e91d5ec9f05ba4ca1db729",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/IteratedFDeriv/Basic.lean",
+        "sha256": "9fae9e47a4b2cd96284dcd6db884a2808e19494358e91d5ec9f05ba4ca1db729"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.IteratedFDeriv.CompContinuousLinearEquiv",
+      "path": "Proof/TauCeti/Analysis/Calculus/IteratedFDeriv/CompContinuousLinearEquiv.lean",
+      "sha256": "b3fd75e5910737b60fcfe1b490a8f40b6be826981821e56e25b22bcfe71a346b",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/IteratedFDeriv/CompContinuousLinearEquiv.lean",
+        "sha256": "b3fd75e5910737b60fcfe1b490a8f40b6be826981821e56e25b22bcfe71a346b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.IteratedFDeriv.CompLinear",
+      "path": "Proof/TauCeti/Analysis/Calculus/IteratedFDeriv/CompLinear.lean",
+      "sha256": "3ed74b542da27a9910b1e7e4a28b28f76d5eaa60c9d22bc756c8a328cbda7da9",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/IteratedFDeriv/CompLinear.lean",
+        "sha256": "3ed74b542da27a9910b1e7e4a28b28f76d5eaa60c9d22bc756c8a328cbda7da9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.IteratedFDeriv.Homogeneous",
+      "path": "Proof/TauCeti/Analysis/Calculus/IteratedFDeriv/Homogeneous.lean",
+      "sha256": "3897518c9aac50b3fced039cdfec86628fb95b25b62255fa31e6ddbd10221e5f",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/IteratedFDeriv/Homogeneous.lean",
+        "sha256": "3897518c9aac50b3fced039cdfec86628fb95b25b62255fa31e6ddbd10221e5f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.IteratedFDeriv.Prod",
+      "path": "Proof/TauCeti/Analysis/Calculus/IteratedFDeriv/Prod.lean",
+      "sha256": "a4a73414db6a106355911bb997b9d8f3430391b964e6d9654583f39657ec10e2",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/IteratedFDeriv/Prod.lean",
+        "sha256": "a4a73414db6a106355911bb997b9d8f3430391b964e6d9654583f39657ec10e2"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.IteratedGradient.Basic",
+      "path": "Proof/TauCeti/Analysis/Calculus/IteratedGradient/Basic.lean",
+      "sha256": "b1d070cf19528f9969f0da8d8d865d1a1a6215825b34cea017a6b63b3e1ca426",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/IteratedGradient/Basic.lean",
+        "sha256": "b1d070cf19528f9969f0da8d8d865d1a1a6215825b34cea017a6b63b3e1ca426"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.LineDeriv.Basic",
+      "path": "Proof/TauCeti/Analysis/Calculus/LineDeriv/Basic.lean",
+      "sha256": "84aec7e8fb35af42dc336027299ad622fc38a25a741ece99b0aab2da2bacf4d7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/LineDeriv/Basic.lean",
+        "sha256": "84aec7e8fb35af42dc336027299ad622fc38a25a741ece99b0aab2da2bacf4d7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.LineDeriv.IntegrationByParts",
+      "path": "Proof/TauCeti/Analysis/Calculus/LineDeriv/IntegrationByParts.lean",
+      "sha256": "d767b1ac5dc8d9e96aeb2ca1b32e39556bd11b5a62ea0f39d8a6e20fba2cae8e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/LineDeriv/IntegrationByParts.lean",
+        "sha256": "d767b1ac5dc8d9e96aeb2ca1b32e39556bd11b5a62ea0f39d8a6e20fba2cae8e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.LineDeriv.Measurable",
+      "path": "Proof/TauCeti/Analysis/Calculus/LineDeriv/Measurable.lean",
+      "sha256": "1df8710cdcd5c7aa6e86bb17c25a22f1810b91ea92ac61b6fbd5b171f86d5e9c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/LineDeriv/Measurable.lean",
+        "sha256": "1df8710cdcd5c7aa6e86bb17c25a22f1810b91ea92ac61b6fbd5b171f86d5e9c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Morse.Basic",
+      "path": "Proof/TauCeti/Analysis/Calculus/Morse/Basic.lean",
+      "sha256": "c47736b23979d3ee6a3e7d7555eb6a90c7e146740a3fd09d7916008d266ff27c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Morse/Basic.lean",
+        "sha256": "c47736b23979d3ee6a3e7d7555eb6a90c7e146740a3fd09d7916008d266ff27c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Morse.Linearization",
+      "path": "Proof/TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+      "sha256": "9eba604c81dccfa8e66532f944a546790991df7315612ae814f27ffa61a9ce8e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Morse/Linearization.lean",
+        "sha256": "9eba604c81dccfa8e66532f944a546790991df7315612ae814f27ffa61a9ce8e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.ParametricIntegral",
+      "path": "Proof/TauCeti/Analysis/Calculus/ParametricIntegral.lean",
+      "sha256": "05c4c4ee99d30fcf8a47d927e833243045c9c0f6499d3658b1ed6ad9e80328ee",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/ParametricIntegral.lean",
+        "sha256": "05c4c4ee99d30fcf8a47d927e833243045c9c0f6499d3658b1ed6ad9e80328ee"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Rademacher",
+      "path": "Proof/TauCeti/Analysis/Calculus/Rademacher.lean",
+      "sha256": "0f0b851e81f3891deb9df51c80fe6f0262a6fda25169fe8dda5b2134423a7a66",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Rademacher.lean",
+        "sha256": "0f0b851e81f3891deb9df51c80fe6f0262a6fda25169fe8dda5b2134423a7a66"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.RadialPrimitive",
+      "path": "Proof/TauCeti/Analysis/Calculus/RadialPrimitive.lean",
+      "sha256": "41e93d5454c7a68884c96f2bddb8b5f4716d044fc7243f4862f87b255baad871",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/RadialPrimitive.lean",
+        "sha256": "41e93d5454c7a68884c96f2bddb8b5f4716d044fc7243f4862f87b255baad871"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.SecondDerivative",
+      "path": "Proof/TauCeti/Analysis/Calculus/SecondDerivative.lean",
+      "sha256": "6470eacda1d444aa6c2b89ecb896ae89e054c55811e4fa8269a3dfaecb3b96b8",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/SecondDerivative.lean",
+        "sha256": "6470eacda1d444aa6c2b89ecb896ae89e054c55811e4fa8269a3dfaecb3b96b8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.SegmentIncrement",
+      "path": "Proof/TauCeti/Analysis/Calculus/SegmentIncrement.lean",
+      "sha256": "55bcf3575faacdc28037b6dc13e9e35870d557bd1de3b8b09c97ee56aa9b9abd",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/SegmentIncrement.lean",
+        "sha256": "55bcf3575faacdc28037b6dc13e9e35870d557bd1de3b8b09c97ee56aa9b9abd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Calculus.Taylor.Integral",
+      "path": "Proof/TauCeti/Analysis/Calculus/Taylor/Integral.lean",
+      "sha256": "3254826666f8160ccf8bb2a2c943e32608e20b37202a12adfe61b5a5e634898e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Calculus/Taylor/Integral.lean",
+        "sha256": "3254826666f8160ccf8bb2a2c943e32608e20b37202a12adfe61b5a5e634898e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Convex.Continuous",
+      "path": "Proof/TauCeti/Analysis/Convex/Continuous.lean",
+      "sha256": "19265f8d3d61c89744d4b472073165ba9d900ff5e3c251591070b103e46c4cda",
+      "upstream": {
+        "path": "TauCeti/Analysis/Convex/Continuous.lean",
+        "sha256": "19265f8d3d61c89744d4b472073165ba9d900ff5e3c251591070b103e46c4cda"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Convex.Measure",
+      "path": "Proof/TauCeti/Analysis/Convex/Measure.lean",
+      "sha256": "0ee59fdc191c577e29ff553bb5b52f8029eb26eaddcdf0a9444b2a08a429854e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Convex/Measure.lean",
+        "sha256": "0ee59fdc191c577e29ff553bb5b52f8029eb26eaddcdf0a9444b2a08a429854e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Convolution.Basic",
+      "path": "Proof/TauCeti/Analysis/Convolution/Basic.lean",
+      "sha256": "9084d2359f4a48728d42a660c46a321677947fcb1c15696c62076efd79d77522",
+      "upstream": {
+        "path": "TauCeti/Analysis/Convolution/Basic.lean",
+        "sha256": "9084d2359f4a48728d42a660c46a321677947fcb1c15696c62076efd79d77522"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Convolution.Holder",
+      "path": "Proof/TauCeti/Analysis/Convolution/Holder.lean",
+      "sha256": "4ce3ba26137b9a7c6a6c1f2c94692935330a5a105b60c72e77b77e0235fd544d",
+      "upstream": {
+        "path": "TauCeti/Analysis/Convolution/Holder.lean",
+        "sha256": "4ce3ba26137b9a7c6a6c1f2c94692935330a5a105b60c72e77b77e0235fd544d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Convolution.Jensen",
+      "path": "Proof/TauCeti/Analysis/Convolution/Jensen.lean",
+      "sha256": "0a79e548a29f4f849be50ca95bf4f8de7c9a417d4027ee6b92067bbac233b9f8",
+      "upstream": {
+        "path": "TauCeti/Analysis/Convolution/Jensen.lean",
+        "sha256": "0a79e548a29f4f849be50ca95bf4f8de7c9a417d4027ee6b92067bbac233b9f8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Convolution.Young",
+      "path": "Proof/TauCeti/Analysis/Convolution/Young.lean",
+      "sha256": "bef039df623d6af999465f3d0e5e4970b61afb8ca8e4d6dbeb9fdda8d7b7a523",
+      "upstream": {
+        "path": "TauCeti/Analysis/Convolution/Young.lean",
+        "sha256": "bef039df623d6af999465f3d0e5e4970b61afb8ca8e4d6dbeb9fdda8d7b7a523"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.DuBoisReymond",
+      "path": "Proof/TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+      "sha256": "8982a93f91965d37c2e06fda18d1dd54cef3beaeb27ac924fffc77625a4d5638",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/DuBoisReymond.lean",
+        "sha256": "8982a93f91965d37c2e06fda18d1dd54cef3beaeb27ac924fffc77625a4d5638"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.SchwartzSpace.Basic",
+      "path": "Proof/TauCeti/Analysis/Distribution/SchwartzSpace/Basic.lean",
+      "sha256": "6d6c8ede961980eb78021e1e801097703da5718af1773c684565a5651a372932",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/SchwartzSpace/Basic.lean",
+        "sha256": "6d6c8ede961980eb78021e1e801097703da5718af1773c684565a5651a372932"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.SchwartzSpace.Convolution",
+      "path": "Proof/TauCeti/Analysis/Distribution/SchwartzSpace/Convolution.lean",
+      "sha256": "8a5f9d484bfe71cd42971c23536ac7afbfd9ca8b75ad2a53edf6e52533ebcbda",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/SchwartzSpace/Convolution.lean",
+        "sha256": "8a5f9d484bfe71cd42971c23536ac7afbfd9ca8b75ad2a53edf6e52533ebcbda"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.SchwartzSpace.Fourier",
+      "path": "Proof/TauCeti/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+      "sha256": "68c92f5222a0e5471c17fa2ffc3c49d2bb1c846bdaa44a46b89721ecb1941a37",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/SchwartzSpace/Fourier.lean",
+        "sha256": "68c92f5222a0e5471c17fa2ffc3c49d2bb1c846bdaa44a46b89721ecb1941a37"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.SchwartzSpace.Prod",
+      "path": "Proof/TauCeti/Analysis/Distribution/SchwartzSpace/Prod.lean",
+      "sha256": "75e1d1ff49e60fcec52cb05b41522f6358bb1e35e3eade1911230283d87b5bb7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/SchwartzSpace/Prod.lean",
+        "sha256": "75e1d1ff49e60fcec52cb05b41522f6358bb1e35e3eade1911230283d87b5bb7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TemperateGrowth",
+      "path": "Proof/TauCeti/Analysis/Distribution/TemperateGrowth.lean",
+      "sha256": "e08ee86825239b5a135e2882a2caf0d5c53bbebd52499e88d9cfbc190369ee01",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TemperateGrowth.lean",
+        "sha256": "e08ee86825239b5a135e2882a2caf0d5c53bbebd52499e88d9cfbc190369ee01"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TemperedDistribution.Lp",
+      "path": "Proof/TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+      "sha256": "23dd36f2cda3a7a22b259134f507862c56aefbac4952c6f9d2255fb6fb7b06bc",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TemperedDistribution/Lp.lean",
+        "sha256": "23dd36f2cda3a7a22b259134f507862c56aefbac4952c6f9d2255fb6fb7b06bc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TestFunction.Dilation",
+      "path": "Proof/TauCeti/Analysis/Distribution/TestFunction/Dilation.lean",
+      "sha256": "e7928b2ce721b8b8c4bf08ee052e5ec41a6f28c0cb9bb55d4d896e110f458320",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TestFunction/Dilation.lean",
+        "sha256": "e7928b2ce721b8b8c4bf08ee052e5ec41a6f28c0cb9bb55d4d896e110f458320"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TestFunction.Divergence",
+      "path": "Proof/TauCeti/Analysis/Distribution/TestFunction/Divergence.lean",
+      "sha256": "7c154d35dabc90e4983efff88e11edb0e04311cd16f9dac1b3f8a6c7f9c38665",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TestFunction/Divergence.lean",
+        "sha256": "7c154d35dabc90e4983efff88e11edb0e04311cd16f9dac1b3f8a6c7f9c38665"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TestFunction.LineDeriv",
+      "path": "Proof/TauCeti/Analysis/Distribution/TestFunction/LineDeriv.lean",
+      "sha256": "89bb8759799ac045cc33c91cb85c7cfc3ba48d87753d1c14bb42ee76ee3a769a",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TestFunction/LineDeriv.lean",
+        "sha256": "89bb8759799ac045cc33c91cb85c7cfc3ba48d87753d1c14bb42ee76ee3a769a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TestFunction.LinearEquiv",
+      "path": "Proof/TauCeti/Analysis/Distribution/TestFunction/LinearEquiv.lean",
+      "sha256": "e786cf44443732d5c9e213b78c379e4c018f3c05a17a4966ba0c23e695c640f3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TestFunction/LinearEquiv.lean",
+        "sha256": "e786cf44443732d5c9e213b78c379e4c018f3c05a17a4966ba0c23e695c640f3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TestFunction.PartitionOfUnity",
+      "path": "Proof/TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean",
+      "sha256": "59ecc956a45dc3770b04d12cd56e0d2263c2b7da454eca00f8f947cce7ba34a7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TestFunction/PartitionOfUnity.lean",
+        "sha256": "59ecc956a45dc3770b04d12cd56e0d2263c2b7da454eca00f8f947cce7ba34a7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Distribution.TestFunction.Translation",
+      "path": "Proof/TauCeti/Analysis/Distribution/TestFunction/Translation.lean",
+      "sha256": "d85ec613d948add6cc155b13400d2ef57790c56217209e1465158ecd86b1925d",
+      "upstream": {
+        "path": "TauCeti/Analysis/Distribution/TestFunction/Translation.lean",
+        "sha256": "d85ec613d948add6cc155b13400d2ef57790c56217209e1465158ecd86b1925d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Fourier.ChangeOfVariables",
+      "path": "Proof/TauCeti/Analysis/Fourier/ChangeOfVariables.lean",
+      "sha256": "8f84ef36b2e9908685885ebae5a965a0bb86904cb106e848f08f84febf66d295",
+      "upstream": {
+        "path": "TauCeti/Analysis/Fourier/ChangeOfVariables.lean",
+        "sha256": "8f84ef36b2e9908685885ebae5a965a0bb86904cb106e848f08f84febf66d295"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Fourier.Continuous",
+      "path": "Proof/TauCeti/Analysis/Fourier/Continuous.lean",
+      "sha256": "8102abb34f7b6bcb99db63212223ea932cca4330835eef4aa90800dd1be4b0b7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Fourier/Continuous.lean",
+        "sha256": "8102abb34f7b6bcb99db63212223ea932cca4330835eef4aa90800dd1be4b0b7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Fourier.Convolution",
+      "path": "Proof/TauCeti/Analysis/Fourier/Convolution.lean",
+      "sha256": "0d1d89ec86aa8e5502072ad2f36bdc4ec8c98fa99fc470ef84145ab0398488dc",
+      "upstream": {
+        "path": "TauCeti/Analysis/Fourier/Convolution.lean",
+        "sha256": "0d1d89ec86aa8e5502072ad2f36bdc4ec8c98fa99fc470ef84145ab0398488dc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Fourier.HessianMultiplier",
+      "path": "Proof/TauCeti/Analysis/Fourier/HessianMultiplier.lean",
+      "sha256": "931687c8f2579cdafadadc274544d5e714530d0b5359a26720da3d2157b9b5c4",
+      "upstream": {
+        "path": "TauCeti/Analysis/Fourier/HessianMultiplier.lean",
+        "sha256": "931687c8f2579cdafadadc274544d5e714530d0b5359a26720da3d2157b9b5c4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Fourier.L2Multiplier",
+      "path": "Proof/TauCeti/Analysis/Fourier/L2Multiplier.lean",
+      "sha256": "17f81e07e0bda22888fe438007052bd396f99a32505877290724ca160ac4337e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Fourier/L2Multiplier.lean",
+        "sha256": "17f81e07e0bda22888fe438007052bd396f99a32505877290724ca160ac4337e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Fourier.LpSpace",
+      "path": "Proof/TauCeti/Analysis/Fourier/LpSpace.lean",
+      "sha256": "645845c43b84a40075cbd9ee9d2daa538522c8f54581bf5c7c244a916fb09145",
+      "upstream": {
+        "path": "TauCeti/Analysis/Fourier/LpSpace.lean",
+        "sha256": "645845c43b84a40075cbd9ee9d2daa538522c8f54581bf5c7c244a916fb09145"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Adjoint",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Adjoint.lean",
+      "sha256": "663471accad8a7c8d79836d851f37c9bb1e72ec10a5c2c5455aabaaee1a58709",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Adjoint.lean",
+        "sha256": "663471accad8a7c8d79836d851f37c9bb1e72ec10a5c2c5455aabaaee1a58709"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.CompleteSquare",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/CompleteSquare.lean",
+      "sha256": "0201b8954db2c5386064036e91113a5d0c14b9944c8b9d7aefaec47457feaa7a",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/CompleteSquare.lean",
+        "sha256": "0201b8954db2c5386064036e91113a5d0c14b9944c8b9d7aefaec47457feaa7a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Compression",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Compression.lean",
+      "sha256": "d833a870848c770190c32704efadd40231945896876a71528a6f55e86d778684",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Compression.lean",
+        "sha256": "d833a870848c770190c32704efadd40231945896876a71528a6f55e86d778684"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Dual",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Dual.lean",
+      "sha256": "be3539d405c5159f56285f304ca251eecea4a1ffbbc7612e52a286b9265b89a5",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Dual.lean",
+        "sha256": "be3539d405c5159f56285f304ca251eecea4a1ffbbc7612e52a286b9265b89a5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Euclidean.Space",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Euclidean/Space.lean",
+      "sha256": "64a98304f4b2286101c46e63511d009716cec49118831d1177c1e4f915d23625",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Euclidean/Space.lean",
+        "sha256": "64a98304f4b2286101c46e63511d009716cec49118831d1177c1e4f915d23625"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.ExtremalRpow",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/ExtremalRpow.lean",
+      "sha256": "715bd25e0b7953b11ffd17a756b1487e4045cbc29b34e0f386800886a138f781",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/ExtremalRpow.lean",
+        "sha256": "715bd25e0b7953b11ffd17a756b1487e4045cbc29b34e0f386800886a138f781"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Ball",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Ball.lean",
+      "sha256": "178b537b840be100f6041a14667758feb21c6e051376b60d07367b7c25707ce1",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Ball.lean",
+        "sha256": "178b537b840be100f6041a14667758feb21c6e051376b60d07367b7c25707ce1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Basic",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Basic.lean",
+      "sha256": "d15e8328b445615e2366b6e1b147bb1dc37954e88cce4d6583ac994c1e928cd3",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Basic.lean",
+        "sha256": "d15e8328b445615e2366b6e1b147bb1dc37954e88cce4d6583ac994c1e928cd3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Convergence",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Convergence.lean",
+      "sha256": "937f1b2bbc04d4b145c77928e6bee8ad5caef96b3391533afba83e61b6db4064",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Convergence.lean",
+        "sha256": "937f1b2bbc04d4b145c77928e6bee8ad5caef96b3391533afba83e61b6db4064"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Deriv",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Deriv.lean",
+      "sha256": "ffd68edb8209bfd6b1f7a5f7d8b528af66d2781cb5525fe5b793a2abdb2ed3e5",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Deriv.lean",
+        "sha256": "ffd68edb8209bfd6b1f7a5f7d8b528af66d2781cb5525fe5b793a2abdb2ed3e5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Dilation",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Dilation.lean",
+      "sha256": "a9c581a1500976d01fab531dcc3e604223a4204083944b2866efcbff19dca0b4",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Dilation.lean",
+        "sha256": "a9c581a1500976d01fab531dcc3e604223a4204083944b2866efcbff19dca0b4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Isometry",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Isometry.lean",
+      "sha256": "ac93d7338b08e8ac67a5669567d34be9344b02adf515b6607378e9d8736ec70b",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Isometry.lean",
+        "sha256": "ac93d7338b08e8ac67a5669567d34be9344b02adf515b6607378e9d8736ec70b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Basic",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+      "sha256": "6a9cf9a4dc92155d050fcd3899d82abb4b348ee0e4cba435cf7d9ca3501234da",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Basic.lean",
+        "sha256": "6a9cf9a4dc92155d050fcd3899d82abb4b348ee0e4cba435cf7d9ca3501234da"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.MeanValue.Converse",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Converse.lean",
+      "sha256": "39f1a7e214f4502a4c59a9315837e46fead7f2deb0fd98f32e32e6cf06a43303",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/MeanValue/Converse.lean",
+        "sha256": "39f1a7e214f4502a4c59a9315837e46fead7f2deb0fd98f32e32e6cf06a43303"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Harmonic.Weyl",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean",
+      "sha256": "93e01e66157133d84f27fbdd17ebcba4e104dfcf8bf579f4cd454b10012d7015",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Harmonic/Weyl.lean",
+        "sha256": "93e01e66157133d84f27fbdd17ebcba4e104dfcf8bf579f4cd454b10012d7015"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.HyperplaneReflection",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/HyperplaneReflection.lean",
+      "sha256": "d1f9ffabf2d61957072368f0a6fed1976c735ada9812796a618e5f44891b9d22",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/HyperplaneReflection.lean",
+        "sha256": "d1f9ffabf2d61957072368f0a6fed1976c735ada9812796a618e5f44891b9d22"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.Basic",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/Basic.lean",
+      "sha256": "8016a23d6d71117c6fdab25cf9ad20746b62baf93989700fd839885cd1e1e892",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/Basic.lean",
+        "sha256": "8016a23d6d71117c6fdab25cf9ad20746b62baf93989700fd839885cd1e1e892"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.Comparison",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/Comparison.lean",
+      "sha256": "900efb5aab9cf9079b941938c904cce28d832a0af8e91829ce7b424734c17072",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/Comparison.lean",
+        "sha256": "900efb5aab9cf9079b941938c904cce28d832a0af8e91829ce7b424734c17072"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.Convolution",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/Convolution.lean",
+      "sha256": "cdecb2688e2ad88b2e4aa474f6e8de31fb26dcf8f5efa2fe2dfbd4e1dc60a2c2",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/Convolution.lean",
+        "sha256": "cdecb2688e2ad88b2e4aa474f6e8de31fb26dcf8f5efa2fe2dfbd4e1dc60a2c2"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.Cutoff",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/Cutoff.lean",
+      "sha256": "6e3c6ecec355296b25f3ecdeb6cdd084adbcfbb1e7711342e3a4fa1950d45976",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/Cutoff.lean",
+        "sha256": "6e3c6ecec355296b25f3ecdeb6cdd084adbcfbb1e7711342e3a4fa1950d45976"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.LocalExtr",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/LocalExtr.lean",
+      "sha256": "87a288944971fc6591b02691d615898092834a506428124fe6c93b1a3c2f9d2f",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/LocalExtr.lean",
+        "sha256": "87a288944971fc6591b02691d615898092834a506428124fe6c93b1a3c2f9d2f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.MaximumPrinciple",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/MaximumPrinciple.lean",
+      "sha256": "ba30dcf0176ef7002bbdf7677ebacad74e3f87f4377c6a6018d0b38fc760d075",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/MaximumPrinciple.lean",
+        "sha256": "ba30dcf0176ef7002bbdf7677ebacad74e3f87f4377c6a6018d0b38fc760d075"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.ParametricIntegral",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/ParametricIntegral.lean",
+      "sha256": "9250ef0d0debc5126470807aa385483d80fab6e9c2ab367b36bde31ee74e1bc6",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/ParametricIntegral.lean",
+        "sha256": "9250ef0d0debc5126470807aa385483d80fab6e9c2ab367b36bde31ee74e1bc6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.Trace",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/Trace.lean",
+      "sha256": "a7382bf811974e0e490b34b95e490555a7395d86ab711c67e63f216efa3c4490",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/Trace.lean",
+        "sha256": "a7382bf811974e0e490b34b95e490555a7395d86ab711c67e63f216efa3c4490"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Laplacian.WeakMaximumPrinciple",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Laplacian/WeakMaximumPrinciple.lean",
+      "sha256": "f97765970d8ddc738fec656c613df443755ccdfec398c0eb6f4cbe795fa3903a",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Laplacian/WeakMaximumPrinciple.lean",
+        "sha256": "f97765970d8ddc738fec656c613df443755ccdfec398c0eb6f4cbe795fa3903a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.NormDet",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+      "sha256": "ce18d7e1de5618c13ec034f9275c7fdc083644eda95c32d3bc11ddb822e436bb",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/NormDet.lean",
+        "sha256": "ce18d7e1de5618c13ec034f9275c7fdc083644eda95c32d3bc11ddb822e436bb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.NormPow",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/NormPow.lean",
+      "sha256": "4820580aa5bc7ef60feacb1b09980c1ea588017b765af360e826906261de3e55",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/NormPow.lean",
+        "sha256": "4820580aa5bc7ef60feacb1b09980c1ea588017b765af360e826906261de3e55"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Orthonormal.Multilinear",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Orthonormal/Multilinear.lean",
+      "sha256": "d8ba53aa0a83c0fa70418d3f349df6b3722dc233a7d30ffd28d1f249f5752e9a",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Orthonormal/Multilinear.lean",
+        "sha256": "d8ba53aa0a83c0fa70418d3f349df6b3722dc233a7d30ffd28d1f249f5752e9a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Parseval",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Parseval.lean",
+      "sha256": "897106b19cfffb0e876b57f79fc959cf5f410a80247f87b5014c7ac8448cdd61",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Parseval.lean",
+        "sha256": "897106b19cfffb0e876b57f79fc959cf5f410a80247f87b5014c7ac8448cdd61"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.PiL2",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/PiL2.lean",
+      "sha256": "a9c2d77fc26e31615768bbe022ef6d4409a03912dbf4e1a1805a03069f09f9f7",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/PiL2.lean",
+        "sha256": "a9c2d77fc26e31615768bbe022ef6d4409a03912dbf4e1a1805a03069f09f9f7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Positive.Definite",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Positive/Definite.lean",
+      "sha256": "51f0c343da38d2ff75a892c30bc664860e06b87945e3d9c25772308568c02bc4",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Positive/Definite.lean",
+        "sha256": "51f0c343da38d2ff75a892c30bc664860e06b87945e3d9c25772308568c02bc4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Positive.SquareRoot",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean",
+      "sha256": "379a750063e7f80d8e2bccca9a8fc09232303315d9086a28081d221d9b940b4f",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Positive/SquareRoot.lean",
+        "sha256": "379a750063e7f80d8e2bccca9a8fc09232303315d9086a28081d221d9b940b4f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Reflection",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Reflection.lean",
+      "sha256": "1118909a78e861dabd8a3b5616083c99bf45f85c195c9423c5bbe15ba0a0391d",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Reflection.lean",
+        "sha256": "1118909a78e861dabd8a3b5616083c99bf45f85c195c9423c5bbe15ba0a0391d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Symmetric.FunctionalCalculus",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Symmetric/FunctionalCalculus.lean",
+      "sha256": "931918a901bb567be1a0e7576393fbae4cc43ac7e27b2f6aee6ac36d72f4d143",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Symmetric/FunctionalCalculus.lean",
+        "sha256": "931918a901bb567be1a0e7576393fbae4cc43ac7e27b2f6aee6ac36d72f4d143"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Trace.Free",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Trace/Free.lean",
+      "sha256": "f759bac2604200d98af13b99a61c8d2e230d6786f47b31daa8ded2078041ae14",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Trace/Free.lean",
+        "sha256": "f759bac2604200d98af13b99a61c8d2e230d6786f47b31daa8ded2078041ae14"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Trace.OpNorm",
+      "path": "Proof/TauCeti/Analysis/InnerProductSpace/Trace/OpNorm.lean",
+      "sha256": "84b38ba773eb83030ae58b31cd9c8cac76e761802c5e12178da5fd214d1a4a25",
+      "upstream": {
+        "path": "TauCeti/Analysis/InnerProductSpace/Trace/OpNorm.lean",
+        "sha256": "c308d4ab879c6ee8e65d6de9a229dcf4bd84d4d46c3e2ce2a1b089b442363aef"
+      },
+      "license": "Apache-2.0",
+      "state": "adapted"
+    },
+    {
+      "module": "TauCeti.Analysis.Matrix.Contraction",
+      "path": "Proof/TauCeti/Analysis/Matrix/Contraction.lean",
+      "sha256": "f69971343ecc753eefbbcedd63e6854b0e12eae678e812d647a188247eb10ca5",
+      "upstream": {
+        "path": "TauCeti/Analysis/Matrix/Contraction.lean",
+        "sha256": "f69971343ecc753eefbbcedd63e6854b0e12eae678e812d647a188247eb10ca5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Matrix.EuclideanLin",
+      "path": "Proof/TauCeti/Analysis/Matrix/EuclideanLin.lean",
+      "sha256": "fa1ac0a4ea656975d286688e200717500e3ae44b1f8266bc5d1f6047daba13c8",
+      "upstream": {
+        "path": "TauCeti/Analysis/Matrix/EuclideanLin.lean",
+        "sha256": "fa1ac0a4ea656975d286688e200717500e3ae44b1f8266bc5d1f6047daba13c8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Matrix.PosDef",
+      "path": "Proof/TauCeti/Analysis/Matrix/PosDef.lean",
+      "sha256": "94e268d564ed412c528cf19438ed89a912bd17e6965d2a15f45d95ab95f1b762",
+      "upstream": {
+        "path": "TauCeti/Analysis/Matrix/PosDef.lean",
+        "sha256": "94e268d564ed412c528cf19438ed89a912bd17e6965d2a15f45d95ab95f1b762"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Matrix.PosSemidef.Determinant",
+      "path": "Proof/TauCeti/Analysis/Matrix/PosSemidef/Determinant.lean",
+      "sha256": "11f4191efca917b0233d4a94aee24f21ab56175a29add78e9f7e0b2803a43963",
+      "upstream": {
+        "path": "TauCeti/Analysis/Matrix/PosSemidef/Determinant.lean",
+        "sha256": "11f4191efca917b0233d4a94aee24f21ab56175a29add78e9f7e0b2803a43963"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Matrix.Spectrum",
+      "path": "Proof/TauCeti/Analysis/Matrix/Spectrum.lean",
+      "sha256": "6d356b9cc8752a88d7f347ed5840d0e58acb26eb66134a3b8f827b0b5441bcb0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Matrix/Spectrum.lean",
+        "sha256": "6d356b9cc8752a88d7f347ed5840d0e58acb26eb66134a3b8f827b0b5441bcb0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Matrix.Sqrt",
+      "path": "Proof/TauCeti/Analysis/Matrix/Sqrt.lean",
+      "sha256": "2b92257edf66ddb7f416b0ffd988b2e8f7efd3a4671e2fd437c357f6a0a12ff2",
+      "upstream": {
+        "path": "TauCeti/Analysis/Matrix/Sqrt.lean",
+        "sha256": "2b92257edf66ddb7f416b0ffd988b2e8f7efd3a4671e2fd437c357f6a0a12ff2"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Affine.Isometry.Basic",
+      "path": "Proof/TauCeti/Analysis/Normed/Affine/Isometry/Basic.lean",
+      "sha256": "2d3465213f776e91b55fd614819dc68929c6f2c65074d15d53c64f7a65b6c852",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Affine/Isometry/Basic.lean",
+        "sha256": "2d3465213f776e91b55fd614819dc68929c6f2c65074d15d53c64f7a65b6c852"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Field.Lipschitz",
+      "path": "Proof/TauCeti/Analysis/Normed/Field/Lipschitz.lean",
+      "sha256": "38bcaec62885936656391548aab3e0f36d6feb7b7fae642b39b7a3f60cadfdce",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Field/Lipschitz.lean",
+        "sha256": "38bcaec62885936656391548aab3e0f36d6feb7b7fae642b39b7a3f60cadfdce"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Group.InfiniteSum",
+      "path": "Proof/TauCeti/Analysis/Normed/Group/InfiniteSum.lean",
+      "sha256": "7f1e8c32075facc931918e75b5388fb688f63110752946cfc4a0a2e4abbde0b3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Group/InfiniteSum.lean",
+        "sha256": "7f1e8c32075facc931918e75b5388fb688f63110752946cfc4a0a2e4abbde0b3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Lp.GraphDomain",
+      "path": "Proof/TauCeti/Analysis/Normed/Lp/GraphDomain.lean",
+      "sha256": "0cdfd2c6af7e3f4097dec683819003db66cd7b4ba431fc74d55f5aa90790f182",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Lp/GraphDomain.lean",
+        "sha256": "0cdfd2c6af7e3f4097dec683819003db66cd7b4ba431fc74d55f5aa90790f182"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Lp.PiLp",
+      "path": "Proof/TauCeti/Analysis/Normed/Lp/PiLp.lean",
+      "sha256": "fbc790b038042cc7e56e1859249acde93e6973916d4d8f2f9a84ff2afb8a6398",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Lp/PiLp.lean",
+        "sha256": "fbc790b038042cc7e56e1859249acde93e6973916d4d8f2f9a84ff2afb8a6398"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Lp.ProdLp",
+      "path": "Proof/TauCeti/Analysis/Normed/Lp/ProdLp.lean",
+      "sha256": "0b1d7efcf49dad3bcd9a8a3047e24b256e04f98b842af294056faf8468627469",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Lp/ProdLp.lean",
+        "sha256": "0b1d7efcf49dad3bcd9a8a3047e24b256e04f98b842af294056faf8468627469"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Lp.SmoothApprox",
+      "path": "Proof/TauCeti/Analysis/Normed/Lp/SmoothApprox.lean",
+      "sha256": "ac7f5ad3126e7b738f6fd25cf02cfb4cf3b374b6aa9c2dc1f8bdc57a4ab9da9c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Lp/SmoothApprox.lean",
+        "sha256": "ac7f5ad3126e7b738f6fd25cf02cfb4cf3b374b6aa9c2dc1f8bdc57a4ab9da9c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.Ball",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/Ball.lean",
+      "sha256": "8ef0bb08ed580954481e3669db7028e0363c6aafa0893e1dd4439b43972ff747",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/Ball.lean",
+        "sha256": "8ef0bb08ed580954481e3669db7028e0363c6aafa0893e1dd4439b43972ff747"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.Ball.Action",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/Ball/Action.lean",
+      "sha256": "c3a304b260a64ae15379d85ed017d60f36b8001b2f25b91fb3e4afd5ec90f5e3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/Ball/Action.lean",
+        "sha256": "c3a304b260a64ae15379d85ed017d60f36b8001b2f25b91fb3e4afd5ec90f5e3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.Basic",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/Basic.lean",
+      "sha256": "22b5814e0b85290dae42778c10e2e0194369327d825e6a2fd626b871c699841c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/Basic.lean",
+        "sha256": "22b5814e0b85290dae42778c10e2e0194369327d825e6a2fd626b871c699841c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.Convex",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/Convex.lean",
+      "sha256": "97eec9083bce95a3329b8b2bece468a90347d7f08bddee0f8284e8fe2e616ce0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/Convex.lean",
+        "sha256": "97eec9083bce95a3329b8b2bece468a90347d7f08bddee0f8284e8fe2e616ce0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.FiniteDimension",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/FiniteDimension.lean",
+      "sha256": "a4218cad038045fd3ed7c214a303d3f911277ecb1248754ca6ff98646c391b64",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/FiniteDimension.lean",
+        "sha256": "a4218cad038045fd3ed7c214a303d3f911277ecb1248754ca6ff98646c391b64"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.QuadraticMap",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/QuadraticMap.lean",
+      "sha256": "6252285ec59f7a652c5df01755b641f948eef1ba256e6925958ce1b94bd0a86b",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/QuadraticMap.lean",
+        "sha256": "6252285ec59f7a652c5df01755b641f948eef1ba256e6925958ce1b94bd0a86b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.RCLike.Real",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/RCLike/Real.lean",
+      "sha256": "8b9d1356a6ec1fd82f4f03e9f57dcb09bd7b395a50c3cbde7b435fd5982896ba",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/RCLike/Real.lean",
+        "sha256": "8b9d1356a6ec1fd82f4f03e9f57dcb09bd7b395a50c3cbde7b435fd5982896ba"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.RCLike.Rpow",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/RCLike/Rpow.lean",
+      "sha256": "7dda8d776777f0528f06eba24a88d28514ffe74e5fc273782a073a7effc73243",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/RCLike/Rpow.lean",
+        "sha256": "7dda8d776777f0528f06eba24a88d28514ffe74e5fc273782a073a7effc73243"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Module.RieszLemma",
+      "path": "Proof/TauCeti/Analysis/Normed/Module/RieszLemma.lean",
+      "sha256": "5365b318e87fe43911c40d085140a8b2596cb40f3a53f2afc3dff2f805528938",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Module/RieszLemma.lean",
+        "sha256": "5365b318e87fe43911c40d085140a8b2596cb40f3a53f2afc3dff2f805528938"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Operator.Basic",
+      "path": "Proof/TauCeti/Analysis/Normed/Operator/Basic.lean",
+      "sha256": "b2f01daed66b2b16174d2069daed0f109dd2d190f715fc2f288e2526410e22a8",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Operator/Basic.lean",
+        "sha256": "b2f01daed66b2b16174d2069daed0f109dd2d190f715fc2f288e2526410e22a8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Operator.Bilinear",
+      "path": "Proof/TauCeti/Analysis/Normed/Operator/Bilinear.lean",
+      "sha256": "8bc9c5db6fb112b1956a54cb7dd62c7d78888df7d41d90d7cce49c2725a108da",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Operator/Bilinear.lean",
+        "sha256": "8bc9c5db6fb112b1956a54cb7dd62c7d78888df7d41d90d7cce49c2725a108da"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Operator.ClosedRange",
+      "path": "Proof/TauCeti/Analysis/Normed/Operator/ClosedRange.lean",
+      "sha256": "ce563d2ffe977024436e55638f5f8ba5bcb17e9821b93db781563726567580ac",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Operator/ClosedRange.lean",
+        "sha256": "ce563d2ffe977024436e55638f5f8ba5bcb17e9821b93db781563726567580ac"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Operator.ContinuousLinearEquiv",
+      "path": "Proof/TauCeti/Analysis/Normed/Operator/ContinuousLinearEquiv.lean",
+      "sha256": "dc6a4648c93cba4e78f0a998588a8ee69e4f78a03bbff0081a10298c21adf0b0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Operator/ContinuousLinearEquiv.lean",
+        "sha256": "dc6a4648c93cba4e78f0a998588a8ee69e4f78a03bbff0081a10298c21adf0b0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Operator.FiniteDimensional",
+      "path": "Proof/TauCeti/Analysis/Normed/Operator/FiniteDimensional.lean",
+      "sha256": "6796a5fbc039ab34ee6c55ca5adbc85c25c5922f4dac65312e92b267312581ed",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Operator/FiniteDimensional.lean",
+        "sha256": "6796a5fbc039ab34ee6c55ca5adbc85c25c5922f4dac65312e92b267312581ed"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Normed.Order.PositiveLinearMap",
+      "path": "Proof/TauCeti/Analysis/Normed/Order/PositiveLinearMap.lean",
+      "sha256": "47603db3797889f8a0c4174e6ebda0fa8ffa1803caf0d08eca60aac99c158001",
+      "upstream": {
+        "path": "TauCeti/Analysis/Normed/Order/PositiveLinearMap.lean",
+        "sha256": "47603db3797889f8a0c4174e6ebda0fa8ffa1803caf0d08eca60aac99c158001"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Ellipticity.Basic",
+      "path": "Proof/TauCeti/Analysis/PDE/Ellipticity/Basic.lean",
+      "sha256": "716217d1f5b62e623f66e670daa33d90412f5dd077d6b5c80babef6be3e479e0",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Ellipticity/Basic.lean",
+        "sha256": "716217d1f5b62e623f66e670daa33d90412f5dd077d6b5c80babef6be3e479e0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Ellipticity.ConstantCoefficient",
+      "path": "Proof/TauCeti/Analysis/PDE/Ellipticity/ConstantCoefficient.lean",
+      "sha256": "8ac4b0707f29cfe8fc70bf64a089fb63f91b617bb6eacbe567796c120c008b76",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Ellipticity/ConstantCoefficient.lean",
+        "sha256": "8ac4b0707f29cfe8fc70bf64a089fb63f91b617bb6eacbe567796c120c008b76"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Basic",
+      "path": "Proof/TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
+      "sha256": "ac4894bc126cbba3e35986a34434d106eab48b77b30892dcc0f5f5debb439a45",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Basic.lean",
+        "sha256": "ac4894bc126cbba3e35986a34434d106eab48b77b30892dcc0f5f5debb439a45"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Distribution",
+      "path": "Proof/TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean",
+      "sha256": "32ac13bb6017cc6a03e7d0d71d87c7f4a12574a12edc4478724c683af6881224",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Distribution.lean",
+        "sha256": "32ac13bb6017cc6a03e7d0d71d87c7f4a12574a12edc4478724c683af6881224"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.DistributionalLaplacian",
+      "path": "Proof/TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/DistributionalLaplacian.lean",
+      "sha256": "01549e15f519bf8e73997992ee89c954e4b3b0b0fc2483f8b9e1a6160baf0a35",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/DistributionalLaplacian.lean",
+        "sha256": "01549e15f519bf8e73997992ee89c954e4b3b0b0fc2483f8b9e1a6160baf0a35"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.FourierMultiplier",
+      "path": "Proof/TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/FourierMultiplier.lean",
+      "sha256": "00d57b158af834cef623174f70790f5ace65934dd2dc0afd69a15e3de998751b",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/FourierMultiplier.lean",
+        "sha256": "00d57b158af834cef623174f70790f5ace65934dd2dc0afd69a15e3de998751b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Hessian",
+      "path": "Proof/TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Hessian.lean",
+      "sha256": "d61a5fc075cbe5d0b716957b727294dcf0718011839af2472afa0096a0274fa4",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Hessian.lean",
+        "sha256": "d61a5fc075cbe5d0b716957b727294dcf0718011839af2472afa0096a0274fa4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.FundamentalSolution.Euclidean.Potential",
+      "path": "Proof/TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+      "sha256": "75c962af032ec0d1964896fed2fccc61b0be650a497094e1cb1317177c0420da",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/FundamentalSolution/Euclidean/Potential.lean",
+        "sha256": "75c962af032ec0d1964896fed2fccc61b0be650a497094e1cb1317177c0420da"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.GreenFunction.Ball",
+      "path": "Proof/TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+      "sha256": "bf9dd71397853d4a5c60e8b8b1f7f96e9a80eeb0cd7e5c826885767c3548595d",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/GreenFunction/Ball.lean",
+        "sha256": "bf9dd71397853d4a5c60e8b8b1f7f96e9a80eeb0cd7e5c826885767c3548595d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.GreenFunction.BoundaryConcentration",
+      "path": "Proof/TauCeti/Analysis/PDE/GreenFunction/BoundaryConcentration.lean",
+      "sha256": "95f6af4aabbcb7acea9e81d515d78ee89d5f5f0edcf4cd112c85b51acbf55b80",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/GreenFunction/BoundaryConcentration.lean",
+        "sha256": "95f6af4aabbcb7acea9e81d515d78ee89d5f5f0edcf4cd112c85b51acbf55b80"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.PoissonIntegral.Ball",
+      "path": "Proof/TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+      "sha256": "ce6f4a1781b1af6f6047628bcc52df838bb0e9a2d62a935900a87ccb6d63180e",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/PoissonIntegral/Ball.lean",
+        "sha256": "ce6f4a1781b1af6f6047628bcc52df838bb0e9a2d62a935900a87ccb6d63180e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Regularity.Hessian.ConstantCoefficient",
+      "path": "Proof/TauCeti/Analysis/PDE/Regularity/Hessian/ConstantCoefficient.lean",
+      "sha256": "53a308321526e5b6c3c4f23d7a08ed5c82432d7a5aa47643f3e55a77b596b506",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Regularity/Hessian/ConstantCoefficient.lean",
+        "sha256": "53a308321526e5b6c3c4f23d7a08ed5c82432d7a5aa47643f3e55a77b596b506"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Regularity.Hessian.HalfSpace.Basic",
+      "path": "Proof/TauCeti/Analysis/PDE/Regularity/Hessian/HalfSpace/Basic.lean",
+      "sha256": "3b6275b7f2011857e5b9f0b318598b4e47bbee0241b3f5b5cdc7221f2ccacd34",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Regularity/Hessian/HalfSpace/Basic.lean",
+        "sha256": "3b6275b7f2011857e5b9f0b318598b4e47bbee0241b3f5b5cdc7221f2ccacd34"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Regularity.Hessian.Lp",
+      "path": "Proof/TauCeti/Analysis/PDE/Regularity/Hessian/Lp.lean",
+      "sha256": "d809f4cfede3b32fca7cf7dd47c079e725e328877ccd4a3e6f77718bce210b42",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Regularity/Hessian/Lp.lean",
+        "sha256": "d809f4cfede3b32fca7cf7dd47c079e725e328877ccd4a3e6f77718bce210b42"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Regularity.Hessian.Sobolev",
+      "path": "Proof/TauCeti/Analysis/PDE/Regularity/Hessian/Sobolev.lean",
+      "sha256": "e7d28092fefad90ca78a5ce07475ef1ebbba7ffd3c356d8c927926cd401a0199",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Regularity/Hessian/Sobolev.lean",
+        "sha256": "e7d28092fefad90ca78a5ce07475ef1ebbba7ffd3c356d8c927926cd401a0199"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.PDE.Regularity.Hessian.VariableCoefficient",
+      "path": "Proof/TauCeti/Analysis/PDE/Regularity/Hessian/VariableCoefficient.lean",
+      "sha256": "9e7f992a859b259309369c41ab6271542bb12e5de18dcfb24f665efd5c597733",
+      "upstream": {
+        "path": "TauCeti/Analysis/PDE/Regularity/Hessian/VariableCoefficient.lean",
+        "sha256": "9e7f992a859b259309369c41ab6271542bb12e5de18dcfb24f665efd5c597733"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.CompactSupport",
+      "path": "Proof/TauCeti/Analysis/Sobolev/CompactSupport.lean",
+      "sha256": "bdc58c37fcaca7340c5aa4dad468e18d0b2465e07bc494c8547512a73b239005",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/CompactSupport.lean",
+        "sha256": "bdc58c37fcaca7340c5aa4dad468e18d0b2465e07bc494c8547512a73b239005"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.GraphStep.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/GraphStep/Basic.lean",
+      "sha256": "5d29913409730637026b3a34854a34f258a5dcdc24a8a917f6e9f1fcfcf077ef",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/GraphStep/Basic.lean",
+        "sha256": "5d29913409730637026b3a34854a34f258a5dcdc24a8a917f6e9f1fcfcf077ef"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Leibniz",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Leibniz.lean",
+      "sha256": "293d8139ea489e39f9329606338d7e0e80a7306a4458d0a6b9d734d8dda951e4",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Leibniz.lean",
+        "sha256": "293d8139ea489e39f9329606338d7e0e80a7306a4458d0a6b9d734d8dda951e4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Mollification.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Mollification/Basic.lean",
+      "sha256": "94d49879921f3061dab8bd73977e5e23c70a42fb998f5cfdbc0f47a86965e1a7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Mollification/Basic.lean",
+        "sha256": "94d49879921f3061dab8bd73977e5e23c70a42fb998f5cfdbc0f47a86965e1a7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Mollification.Interior",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Mollification/Interior.lean",
+      "sha256": "c13a5a4328a49c8da4465f1360b163ba91a936370a15de4c92cb1f356b7c526f",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Mollification/Interior.lean",
+        "sha256": "c13a5a4328a49c8da4465f1360b163ba91a936370a15de4c92cb1f356b7c526f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Mollification.Lipschitz",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Mollification/Lipschitz.lean",
+      "sha256": "17308609b8e398878d14d040b9b562d61551e56151bc25bcd589c688cc462bbd",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Mollification/Lipschitz.lean",
+        "sha256": "17308609b8e398878d14d040b9b562d61551e56151bc25bcd589c688cc462bbd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.SmoothCutoff",
+      "path": "Proof/TauCeti/Analysis/Sobolev/SmoothCutoff.lean",
+      "sha256": "afe0dd6f987717f35395dfb6f6a75e3d65cf13f5089adb31015b7dd88aec84ce",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/SmoothCutoff.lean",
+        "sha256": "afe0dd6f987717f35395dfb6f6a75e3d65cf13f5089adb31015b7dd88aec84ce"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.TestFunctionLp.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/TestFunctionLp/Basic.lean",
+      "sha256": "4b609819a8991ab58267aceb206b25195bce88cc5f3b84e78cce85a7658c622a",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/TestFunctionLp/Basic.lean",
+        "sha256": "4b609819a8991ab58267aceb206b25195bce88cc5f3b84e78cce85a7658c622a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.Estimate",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/Estimate.lean",
+      "sha256": "4f70b5ebd2e0eecdb275e90d6e9c1d6168b16d681a7172f66aaa1c7d6fd5ca4c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/Estimate.lean",
+        "sha256": "4f70b5ebd2e0eecdb275e90d6e9c1d6168b16d681a7172f66aaa1c7d6fd5ca4c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.Extension",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+      "sha256": "1d34b0fb9a6be4e723c5a5223316b87c635c8231e2d119c412a6d48349c97fd4",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/Extension.lean",
+        "sha256": "1d34b0fb9a6be4e723c5a5223316b87c635c8231e2d119c412a6d48349c97fd4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.HalfSpace",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/HalfSpace.lean",
+      "sha256": "13e9710fc1c8ac701057d45c4af2ebbe670f171f054ad8b930a5811250dd8b9e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/HalfSpace.lean",
+        "sha256": "13e9710fc1c8ac701057d45c4af2ebbe670f171f054ad8b930a5811250dd8b9e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.Hyperplane",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean",
+      "sha256": "5da1e0e067e4a96ac8534274a08cd558afd3cfe5b731f4f586f9c0922c214ab7",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/Hyperplane.lean",
+        "sha256": "5da1e0e067e4a96ac8534274a08cd558afd3cfe5b731f4f586f9c0922c214ab7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.IntegrationByParts",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean",
+      "sha256": "d6c84f88a2adb0a8d298d85e74f5b0ede6b75f9d92777dbe2201c34059d11781",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/IntegrationByParts.lean",
+        "sha256": "d6c84f88a2adb0a8d298d85e74f5b0ede6b75f9d92777dbe2201c34059d11781"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.Kernel",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/Kernel.lean",
+      "sha256": "1e1559cc1e6f8935a906538c0dc11782292d5d62aced5e8f6be1e1b0bfe9a8f0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/Kernel.lean",
+        "sha256": "1e1559cc1e6f8935a906538c0dc11782292d5d62aced5e8f6be1e1b0bfe9a8f0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.OddReflection",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/OddReflection.lean",
+      "sha256": "0cd89ebb9a70f6681cec4ec7e7ca3de2d228380b839280abbf147f8fa5bdf1f0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/OddReflection.lean",
+        "sha256": "0cd89ebb9a70f6681cec4ec7e7ca3de2d228380b839280abbf147f8fa5bdf1f0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.Reflection.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/Reflection/Basic.lean",
+      "sha256": "c1b02a4544d1f3d563890375ad49b6f21b0049e12e27d2162ac721d677d1c6cb",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/Reflection/Basic.lean",
+        "sha256": "c1b02a4544d1f3d563890375ad49b6f21b0049e12e27d2162ac721d677d1c6cb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Trace.ZeroBoundary",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Trace/ZeroBoundary.lean",
+      "sha256": "6141d2510ecf7e1c5b72742867b4910c222f9db264a21198e98b50e96f3c30a8",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Trace/ZeroBoundary.lean",
+        "sha256": "6141d2510ecf7e1c5b72742867b4910c222f9db264a21198e98b50e96f3c30a8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Translation",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Translation.lean",
+      "sha256": "47658baff4c9bc87e1a732f2fb77e52178483ab937148d582f4de43a547baa81",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Translation.lean",
+        "sha256": "47658baff4c9bc87e1a732f2fb77e52178483ab937148d582f4de43a547baa81"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+      "sha256": "4bf3afe609877be4776ce30d0d5633393dfa06a33f38a09ad1636591b8abf10c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Basic.lean",
+        "sha256": "4bf3afe609877be4776ce30d0d5633393dfa06a33f38a09ad1636591b8abf10c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.ChainRule",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+      "sha256": "aac3d220b9df044394e1d7c0a5d0391e2f2008f7b96db96974c60165c093eda3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/ChainRule.lean",
+        "sha256": "aac3d220b9df044394e1d7c0a5d0391e2f2008f7b96db96974c60165c093eda3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.ChangeOfVariables",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/ChangeOfVariables.lean",
+      "sha256": "156e1eab1a3f47afeda5ac12745ed057da984fdbd0f84ab4cfd26c3ac290f254",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/ChangeOfVariables.lean",
+        "sha256": "156e1eab1a3f47afeda5ac12745ed057da984fdbd0f84ab4cfd26c3ac290f254"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.CompactSupport",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/CompactSupport.lean",
+      "sha256": "8b17945d7f61f10fe565d90a2b0960648b92ca3ad123a40ac1baaefb069fb244",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/CompactSupport.lean",
+        "sha256": "8b17945d7f61f10fe565d90a2b0960648b92ca3ad123a40ac1baaefb069fb244"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Density",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Density.lean",
+      "sha256": "32f4cf92743fb80cdd2c399f64464a1162932f283a4772049dd183340010763d",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Density.lean",
+        "sha256": "32f4cf92743fb80cdd2c399f64464a1162932f283a4772049dd183340010763d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Extension",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Extension.lean",
+      "sha256": "6eda231c5f5e4060234e47dbbf1f7c0f48ea9937bf7fef5bfbecca547a6bc8e1",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Extension.lean",
+        "sha256": "6eda231c5f5e4060234e47dbbf1f7c0f48ea9937bf7fef5bfbecca547a6bc8e1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.MeasurePreserving",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/MeasurePreserving.lean",
+      "sha256": "dc31b88fc64fd20ed1998531e42a9edd525b0abb01ef73644f801e76035f7a4d",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/MeasurePreserving.lean",
+        "sha256": "dc31b88fc64fd20ed1998531e42a9edd525b0abb01ef73644f801e76035f7a4d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Mollification",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Mollification.lean",
+      "sha256": "061546bdbb9b9c1b4fcac6bf8be3c46aaba12428f827f076a9cd6037fe6a7263",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Mollification.lean",
+        "sha256": "061546bdbb9b9c1b4fcac6bf8be3c46aaba12428f827f076a9cd6037fe6a7263"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Multiplication",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Multiplication.lean",
+      "sha256": "a79d5d1030f50ef34aae8e8ff8053e4c91a24107a2bbe4b650ae9a67251684c5",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Multiplication.lean",
+        "sha256": "a79d5d1030f50ef34aae8e8ff8053e4c91a24107a2bbe4b650ae9a67251684c5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Restriction",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Restriction.lean",
+      "sha256": "23cd2faea1c1fbe5e6ec19e533ad747ad02052b6c48bd58addc7b201e40d4625",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Restriction.lean",
+        "sha256": "23cd2faea1c1fbe5e6ec19e533ad747ad02052b6c48bd58addc7b201e40d4625"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Translation",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Translation.lean",
+      "sha256": "479b84136183f8b2feae17809becb6801bf75e5a04e90036773db1a079df3fc8",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Translation.lean",
+        "sha256": "479b84136183f8b2feae17809becb6801bf75e5a04e90036773db1a079df3fc8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.W1p.Zero",
+      "path": "Proof/TauCeti/Analysis/Sobolev/W1p/Zero.lean",
+      "sha256": "a5786d927dfa181a9ff36c51a1ef3934ee70600ccb86f00b2258a1c19fb0f5d6",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/W1p/Zero.lean",
+        "sha256": "a5786d927dfa181a9ff36c51a1ef3934ee70600ccb86f00b2258a1c19fb0f5d6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+      "sha256": "33bbe31ea363c253f77a9d7b47fdfb08ca1e20ae37fdbfaaee99ac6e927a9b62",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Basic.lean",
+        "sha256": "33bbe31ea363c253f77a9d7b47fdfb08ca1e20ae37fdbfaaee99ac6e927a9b62"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Coordinates",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Coordinates.lean",
+      "sha256": "2ee71eed925ae150dda04c514595a75032ec5d089311aba3e8d438766cba4eb1",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Coordinates.lean",
+        "sha256": "2ee71eed925ae150dda04c514595a75032ec5d089311aba3e8d438766cba4eb1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Divergence",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Divergence.lean",
+      "sha256": "8791897314657461c6ca6083814d9662d61b12ddf6a1037edc64808bb1b79679",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Divergence.lean",
+        "sha256": "8791897314657461c6ca6083814d9662d61b12ddf6a1037edc64808bb1b79679"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Laplacian",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Laplacian.lean",
+      "sha256": "ff1a1676b0ca3c31c3fc752fb14224712a31100f433543246b7be236ba0fc0ea",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Laplacian.lean",
+        "sha256": "ff1a1676b0ca3c31c3fc752fb14224712a31100f433543246b7be236ba0fc0ea"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Limit",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean",
+      "sha256": "bbe6c06db26fa7bb3e92229ed2893fe02b2c639dba78347e2966bb14a9dcd12c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Limit.lean",
+        "sha256": "bbe6c06db26fa7bb3e92229ed2893fe02b2c639dba78347e2966bb14a9dcd12c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Lipschitz",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Lipschitz.lean",
+      "sha256": "8c7cfc6013ffe6b8add152712417539cd78fb960c0e06c3a1c01b1e44a51bbd9",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Lipschitz.lean",
+        "sha256": "8c7cfc6013ffe6b8add152712417539cd78fb960c0e06c3a1c01b1e44a51bbd9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Local",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Local.lean",
+      "sha256": "273f3373860713dbe4a6a736264bf6879ab2e6ab693f133a5671e223f4bfb4c2",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Local.lean",
+        "sha256": "273f3373860713dbe4a6a736264bf6879ab2e6ab693f133a5671e223f4bfb4c2"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.MeasurePreserving",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/MeasurePreserving.lean",
+      "sha256": "34e95ac3714a93a3c597acc70626acb3b495abd62e00dcfe287b0b044751f35f",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/MeasurePreserving.lean",
+        "sha256": "34e95ac3714a93a3c597acc70626acb3b495abd62e00dcfe287b0b044751f35f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.NormRpow",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/NormRpow.lean",
+      "sha256": "3db62f8ab1633e43d0b3efeb4a96ae5f0f2e5c2444ab69711b6925e719dff652",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/NormRpow.lean",
+        "sha256": "3db62f8ab1633e43d0b3efeb4a96ae5f0f2e5c2444ab69711b6925e719dff652"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Removable",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Removable.lean",
+      "sha256": "e4ba4841decf61c172bbc7262919b6c6b13efe56bb2afee15e7d69e604127b15",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Removable.lean",
+        "sha256": "e4ba4841decf61c172bbc7262919b6c6b13efe56bb2afee15e7d69e604127b15"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Symmetry",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Symmetry.lean",
+      "sha256": "a35e7e733f6e2753d39d37262ebc1398db57eed5cc023f728605653f5b90f79c",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Symmetry.lean",
+        "sha256": "a35e7e733f6e2753d39d37262ebc1398db57eed5cc023f728605653f5b90f79c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.WeakDeriv.Translation",
+      "path": "Proof/TauCeti/Analysis/Sobolev/WeakDeriv/Translation.lean",
+      "sha256": "e7144a88fe99693ad80e072c4a240a62b866a01d81eed6d06a223109879cea80",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/WeakDeriv/Translation.lean",
+        "sha256": "e7144a88fe99693ad80e072c4a240a62b866a01d81eed6d06a223109879cea80"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.ApproximateIdentity",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/ApproximateIdentity.lean",
+      "sha256": "f994f0e169b2be443f6115d49b99166d0ac291744c065f9978d564c320a11b88",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/ApproximateIdentity.lean",
+        "sha256": "f994f0e169b2be443f6115d49b99166d0ac291744c065f9978d564c320a11b88"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Approximation",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Approximation.lean",
+      "sha256": "aef4d2248daa03b2a0d82523ff41b5003889ee2710021ba52e5ebc118ce2fb16",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Approximation.lean",
+        "sha256": "aef4d2248daa03b2a0d82523ff41b5003889ee2710021ba52e5ebc118ce2fb16"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Basic",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Basic.lean",
+      "sha256": "a660757cd8f6542dd11744a0659ca140ca4ce88bfabc9ec98c34607d364a25b5",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Basic.lean",
+        "sha256": "a660757cd8f6542dd11744a0659ca140ca4ce88bfabc9ec98c34607d364a25b5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.ChangeOfVariables",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean",
+      "sha256": "72557186f01dfb5c0a33f006ce3d95f5ba18429aee39eafd32b8741f02a686d3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/ChangeOfVariables.lean",
+        "sha256": "72557186f01dfb5c0a33f006ce3d95f5ba18429aee39eafd32b8741f02a686d3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Classical",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Classical.lean",
+      "sha256": "760f73fc1711fd075633cf1c048e6a74c8fe978ee02316479051e792d0487494",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Classical.lean",
+        "sha256": "760f73fc1711fd075633cf1c048e6a74c8fe978ee02316479051e792d0487494"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Density",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Density.lean",
+      "sha256": "db669d158b789416df2d2997eaaa9e301f7289e70589b2b4191d7edea7d647f1",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Density.lean",
+        "sha256": "db669d158b789416df2d2997eaaa9e301f7289e70589b2b4191d7edea7d647f1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Extension",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Extension.lean",
+      "sha256": "6cf2bc10836079520e2a29f0c43ba91d44d257cadef996dca592cd76a2d3d792",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Extension.lean",
+        "sha256": "6cf2bc10836079520e2a29f0c43ba91d44d257cadef996dca592cd76a2d3d792"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Laplacian",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Laplacian.lean",
+      "sha256": "046f64c8c5879be3e16baea90dae98b21805ef23c72fea63440917923712f0b4",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Laplacian.lean",
+        "sha256": "046f64c8c5879be3e16baea90dae98b21805ef23c72fea63440917923712f0b4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.LineDeriv",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/LineDeriv.lean",
+      "sha256": "1b567fba0a4c2cf979f71efd643ba3f2d7456bd359504fd9e0f9b3046ffcf955",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/LineDeriv.lean",
+        "sha256": "1b567fba0a4c2cf979f71efd643ba3f2d7456bd359504fd9e0f9b3046ffcf955"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Local.Approximation",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Local/Approximation.lean",
+      "sha256": "05ee086794307e4f19cce80b8873723ba595a450fb2cbfcbea56c109748e8f7e",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Local/Approximation.lean",
+        "sha256": "05ee086794307e4f19cce80b8873723ba595a450fb2cbfcbea56c109748e8f7e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.MeyersSerrin",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean",
+      "sha256": "999305096e6952caab94de3124a729c80fd98490143d17793d2f3d0ce2e083ac",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/MeyersSerrin.lean",
+        "sha256": "999305096e6952caab94de3124a729c80fd98490143d17793d2f3d0ce2e083ac"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Mollification",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Mollification.lean",
+      "sha256": "6a6459e3b96d8e3e5c0fee67a5410ffde538dd0aa3bf0e81509cd6c29ef3eaa0",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Mollification.lean",
+        "sha256": "6a6459e3b96d8e3e5c0fee67a5410ffde538dd0aa3bf0e81509cd6c29ef3eaa0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Multiplication",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Multiplication.lean",
+      "sha256": "37877efff54a31cce5adc46e204d71e552741ea1d786b7b14b32581daf3a517a",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Multiplication.lean",
+        "sha256": "37877efff54a31cce5adc46e204d71e552741ea1d786b7b14b32581daf3a517a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Restriction",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Restriction.lean",
+      "sha256": "140ee5a04911f782f6b3cf3ccb4f83a3739634953befdc83a3578ca70aa6604a",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Restriction.lean",
+        "sha256": "140ee5a04911f782f6b3cf3ccb4f83a3739634953befdc83a3578ca70aa6604a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.SmoothDensity",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/SmoothDensity.lean",
+      "sha256": "7842fd88b175ae957a2ea2ddc4b51ab720baf032a8de97d3ff6e04206702c6e3",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/SmoothDensity.lean",
+        "sha256": "7842fd88b175ae957a2ea2ddc4b51ab720baf032a8de97d3ff6e04206702c6e3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Translation",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Translation.lean",
+      "sha256": "30dc8afe2324af019a9c50ccdbf5101e52271138384f73e18fa67c3ed83203dc",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Translation.lean",
+        "sha256": "30dc8afe2324af019a9c50ccdbf5101e52271138384f73e18fa67c3ed83203dc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.Sobolev.Wkp.Zero",
+      "path": "Proof/TauCeti/Analysis/Sobolev/Wkp/Zero.lean",
+      "sha256": "a5d8ec201cbe10dd1a89c410a6aa528d89a96099c7544626692792d8571365f9",
+      "upstream": {
+        "path": "TauCeti/Analysis/Sobolev/Wkp/Zero.lean",
+        "sha256": "a5d8ec201cbe10dd1a89c410a6aa528d89a96099c7544626692792d8571365f9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Exp.Deriv",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Exp/Deriv.lean",
+      "sha256": "0dc5816465b60af8ea06c7ec947e16eb9ddc87adc0286966ac9990b0bc2c6a17",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Exp/Deriv.lean",
+        "sha256": "0dc5816465b60af8ea06c7ec947e16eb9ddc87adc0286966ac9990b0bc2c6a17"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Deriv",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/JapaneseBracket/Deriv.lean",
+      "sha256": "33a4d6dd3fc20db22594680899cb883ea4d9db5602391d62d65c36251b626e5b",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/JapaneseBracket/Deriv.lean",
+        "sha256": "33a4d6dd3fc20db22594680899cb883ea4d9db5602391d62d65c36251b626e5b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.JapaneseBracket.Peetre",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/JapaneseBracket/Peetre.lean",
+      "sha256": "da8438df2612c89ef942fdcc41aae002d36d035caf40773e8417c8c0a38c66d9",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/JapaneseBracket/Peetre.lean",
+        "sha256": "da8438df2612c89ef942fdcc41aae002d36d035caf40773e8417c8c0a38c66d9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Log.Deriv",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Log/Deriv.lean",
+      "sha256": "4282db01bf6d91e2cae499f9c8a016845f7c8397f2bd2429a3d2b7d25d7d4bc1",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Log/Deriv.lean",
+        "sha256": "4282db01bf6d91e2cae499f9c8a016845f7c8397f2bd2429a3d2b7d25d7d4bc1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Pow.Bounds",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Pow/Bounds.lean",
+      "sha256": "ad22e6962434f46926a0047aae10c67a526359badd515c4595f3a4d37b15c4e8",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Pow/Bounds.lean",
+        "sha256": "ad22e6962434f46926a0047aae10c67a526359badd515c4595f3a4d37b15c4e8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Pow.Integral",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Pow/Integral.lean",
+      "sha256": "f769dfb9c35ed7d03392be7f41383997e882b92969f87631f58ae48797548d0c",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Pow/Integral.lean",
+        "sha256": "f769dfb9c35ed7d03392be7f41383997e882b92969f87631f58ae48797548d0c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Pow.NNReal",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Pow/NNReal.lean",
+      "sha256": "a21aca881f05c33790fbbf9207f8b2e64bbe1239eada094144ec5785f329ea5e",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Pow/NNReal.lean",
+        "sha256": "a21aca881f05c33790fbbf9207f8b2e64bbe1239eada094144ec5785f329ea5e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Pow.Real",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Pow/Real.lean",
+      "sha256": "17fc52b74555b1d84aea62020174a14f011688d1f0f136cbf17abecde771213e",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Pow/Real.lean",
+        "sha256": "17fc52b74555b1d84aea62020174a14f011688d1f0f136cbf17abecde771213e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Pow.Regularization",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Pow/Regularization.lean",
+      "sha256": "267573f38e3b85562955a66317491b18c8c7f002c6c14a81bfe7d869e965aa27",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Pow/Regularization.lean",
+        "sha256": "267573f38e3b85562955a66317491b18c8c7f002c6c14a81bfe7d869e965aa27"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.SmoothTransition",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/SmoothTransition.lean",
+      "sha256": "4ecef69d1e528df7229f0bc93ab8d92b8eba91b841e1111711dc574ff72cb5f9",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/SmoothTransition.lean",
+        "sha256": "4ecef69d1e528df7229f0bc93ab8d92b8eba91b841e1111711dc574ff72cb5f9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecialFunctions.Sqrt",
+      "path": "Proof/TauCeti/Analysis/SpecialFunctions/Sqrt.lean",
+      "sha256": "82d6218cc69c3fb9afe915686ab59668ef77fd633b436be93519cd211528982a",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecialFunctions/Sqrt.lean",
+        "sha256": "82d6218cc69c3fb9afe915686ab59668ef77fd633b436be93519cd211528982a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Analysis.SpecificLimits.DyadicSum",
+      "path": "Proof/TauCeti/Analysis/SpecificLimits/DyadicSum.lean",
+      "sha256": "f95a8a77ba4d1648e67f732eb909694762e7532cadc440211d8432c700ac6ddc",
+      "upstream": {
+        "path": "TauCeti/Analysis/SpecificLimits/DyadicSum.lean",
+        "sha256": "f95a8a77ba4d1648e67f732eb909694762e7532cadc440211d8432c700ac6ddc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Data.ENNReal.Inv",
+      "path": "Proof/TauCeti/Data/ENNReal/Inv.lean",
+      "sha256": "aecfa709ad47f2e17bd62ca6b74d5afce8ee7a10257a5e85565e8cae991ff3f4",
+      "upstream": {
+        "path": "TauCeti/Data/ENNReal/Inv.lean",
+        "sha256": "aecfa709ad47f2e17bd62ca6b74d5afce8ee7a10257a5e85565e8cae991ff3f4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Data.Set.Function",
+      "path": "Proof/TauCeti/Data/Set/Function.lean",
+      "sha256": "57936c30e4b712b4c2b9ac2de996d6f4cf51a43d3acdddef0ced1811a2c2f3fe",
+      "upstream": {
+        "path": "TauCeti/Data/Set/Function.lean",
+        "sha256": "57936c30e4b712b4c2b9ac2de996d6f4cf51a43d3acdddef0ced1811a2c2f3fe"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Geometry.Sphere.LinearIsometry",
+      "path": "Proof/TauCeti/Geometry/Sphere/LinearIsometry.lean",
+      "sha256": "5cc95f3f3956ad23fc2fdbfec165efe43d2bc11a9d9cfcf925844034b2f292a5",
+      "upstream": {
+        "path": "TauCeti/Geometry/Sphere/LinearIsometry.lean",
+        "sha256": "5cc95f3f3956ad23fc2fdbfec165efe43d2bc11a9d9cfcf925844034b2f292a5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Complex.Conjugation",
+      "path": "Proof/TauCeti/LinearAlgebra/Complex/Conjugation.lean",
+      "sha256": "f63e8824f16ed8e71f849830bb4db31279b256ba38bfa48dd58bcb6a47cc9eca",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Complex/Conjugation.lean",
+        "sha256": "f63e8824f16ed8e71f849830bb4db31279b256ba38bfa48dd58bcb6a47cc9eca"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Dimension.Submodule",
+      "path": "Proof/TauCeti/LinearAlgebra/Dimension/Submodule.lean",
+      "sha256": "245c10b8dfbd58162a1e49c9d5933c249cf445ed3a5141e37cf548a31eba9bbd",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Dimension/Submodule.lean",
+        "sha256": "245c10b8dfbd58162a1e49c9d5933c249cf445ed3a5141e37cf548a31eba9bbd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.Block",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/Block.lean",
+      "sha256": "7d79dd9f3b1e531d81617b6ccb7ead97294f1998b988ea2f9bf5e2a5c31f7f42",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/Block.lean",
+        "sha256": "7d79dd9f3b1e531d81617b6ccb7ead97294f1998b988ea2f9bf5e2a5c31f7f42"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.PosSemidef",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/PosSemidef.lean",
+      "sha256": "4c26b6fd45e43b0d0d6f5d2340b87a1fe1d493e100acd74f2e3c0441167c3efb",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/PosSemidef.lean",
+        "sha256": "4c26b6fd45e43b0d0d6f5d2340b87a1fe1d493e100acd74f2e3c0441167c3efb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.SchurComplement",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/SchurComplement.lean",
+      "sha256": "ae8daf315198051adc955c9ab28168d34e5532bd7efb81c0f088aaca5d1cb736",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/SchurComplement.lean",
+        "sha256": "ae8daf315198051adc955c9ab28168d34e5532bd7efb81c0f088aaca5d1cb736"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.TensorProduct",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/TensorProduct.lean",
+      "sha256": "ce4189b528c5ba63a154e2686d2db001b9601c8d97dce3457a66aa34b0550176",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/TensorProduct.lean",
+        "sha256": "ce4189b528c5ba63a154e2686d2db001b9601c8d97dce3457a66aa34b0550176"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.ToQuadraticForm",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/ToQuadraticForm.lean",
+      "sha256": "324036bf85eecc04ee05128483fc1434436bbc67ba9479c022fc27acbca6fae0",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/ToQuadraticForm.lean",
+        "sha256": "324036bf85eecc04ee05128483fc1434436bbc67ba9479c022fc27acbca6fae0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.Trace.Partial",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+      "sha256": "624e6a0bf93541e3d63cd8ac51aaf674db4c98a3e7363131cd91973ed7274be6",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/Trace/Partial.lean",
+        "sha256": "624e6a0bf93541e3d63cd8ac51aaf674db4c98a3e7363131cd91973ed7274be6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Matrix.Vec",
+      "path": "Proof/TauCeti/LinearAlgebra/Matrix/Vec.lean",
+      "sha256": "b457ffbdb430a7f486282d58457e3beff594e5050e34a4256d25af649cb71d3f",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Matrix/Vec.lean",
+        "sha256": "b457ffbdb430a7f486282d58457e3beff594e5050e34a4256d25af649cb71d3f"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Multilinear.Basis",
+      "path": "Proof/TauCeti/LinearAlgebra/Multilinear/Basis.lean",
+      "sha256": "072cd06fb0720c6c21c89794991738a05342ac887b61353a331f4ed27381615d",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Multilinear/Basis.lean",
+        "sha256": "072cd06fb0720c6c21c89794991738a05342ac887b61353a331f4ed27381615d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.LinearAlgebra.Trace.Basic",
+      "path": "Proof/TauCeti/LinearAlgebra/Trace/Basic.lean",
+      "sha256": "a1fc17c5f980f6000941185bbf6c679867f8c92f79e3ef2a56d4923845e6b6cd",
+      "upstream": {
+        "path": "TauCeti/LinearAlgebra/Trace/Basic.lean",
+        "sha256": "a1fc17c5f980f6000941185bbf6c679867f8c92f79e3ef2a56d4923845e6b6cd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Constructions.HaarToSphere",
+      "path": "Proof/TauCeti/MeasureTheory/Constructions/HaarToSphere.lean",
+      "sha256": "6d36890ef3d4b0ca65f5b9a0c565e1a242ac1c9c101857c2a57fbed3dc6ebcc6",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Constructions/HaarToSphere.lean",
+        "sha256": "6d36890ef3d4b0ca65f5b9a0c565e1a242ac1c9c101857c2a57fbed3dc6ebcc6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Constructions.Pi",
+      "path": "Proof/TauCeti/MeasureTheory/Constructions/Pi.lean",
+      "sha256": "9d76046c50b59b1617b03f7296186262b46e8aaf2c793a3d1474960e2c76c669",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Constructions/Pi.lean",
+        "sha256": "9d76046c50b59b1617b03f7296186262b46e8aaf2c793a3d1474960e2c76c669"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Constructions.UnitInterval",
+      "path": "Proof/TauCeti/MeasureTheory/Constructions/UnitInterval.lean",
+      "sha256": "b315fc5f340c2103ef443c886c6ad2a6d608670988cb7cc06fe94cadc9bd2f96",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Constructions/UnitInterval.lean",
+        "sha256": "b315fc5f340c2103ef443c886c6ad2a6d608670988cb7cc06fe94cadc9bd2f96"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.AEStronglyMeasurable",
+      "path": "Proof/TauCeti/MeasureTheory/Function/AEStronglyMeasurable.lean",
+      "sha256": "94425f0f735e762055cc5f0de4c67d82333a4e76cf75754cb19d69de5be0d3b7",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/AEStronglyMeasurable.lean",
+        "sha256": "94425f0f735e762055cc5f0de4c67d82333a4e76cf75754cb19d69de5be0d3b7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Gluing",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Gluing.lean",
+      "sha256": "7e07105ec3535ce5fadfe1376ff838663a8343dead6eb6534393f59a36523b8e",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Gluing.lean",
+        "sha256": "7e07105ec3535ce5fadfe1376ff838663a8343dead6eb6534393f59a36523b8e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Holder",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Holder.lean",
+      "sha256": "c9161dddde15be6094fe56945b3b69daefe6148b76a0496f4e489c4963a2326c",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Holder.lean",
+        "sha256": "c9161dddde15be6094fe56945b3b69daefe6148b76a0496f4e489c4963a2326c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Jacobian",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Jacobian.lean",
+      "sha256": "5285584d8ed51f26f0013f5e38882d1a1fb0cb8fe0263582ba589c1f535f2a12",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Jacobian.lean",
+        "sha256": "5285584d8ed51f26f0013f5e38882d1a1fb0cb8fe0263582ba589c1f535f2a12"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.L1Space.Integrable",
+      "path": "Proof/TauCeti/MeasureTheory/Function/L1Space/Integrable.lean",
+      "sha256": "1439255f02f1f34adf5b24fba15ccf0588c5ed91114f6a23fa275a777080080b",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/L1Space/Integrable.lean",
+        "sha256": "1439255f02f1f34adf5b24fba15ccf0588c5ed91114f6a23fa275a777080080b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.L2Space",
+      "path": "Proof/TauCeti/MeasureTheory/Function/L2Space.lean",
+      "sha256": "43c99a5cf7ba1ac37971d78be812a6bb874c8f3b2901bb9cfa7654bc0ed09a20",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/L2Space.lean",
+        "sha256": "43c99a5cf7ba1ac37971d78be812a6bb874c8f3b2901bb9cfa7654bc0ed09a20"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.LocallyIntegrable",
+      "path": "Proof/TauCeti/MeasureTheory/Function/LocallyIntegrable.lean",
+      "sha256": "85a2259721a824fac354926677e08ff021c64a7ccee950b853b1718db2988b46",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/LocallyIntegrable.lean",
+        "sha256": "85a2259721a824fac354926677e08ff021c64a7ccee950b853b1718db2988b46"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Adjoint",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Adjoint.lean",
+      "sha256": "ef523dddf974c685658840acb7dd164afe07dcc393b7fdd80ffffc52e3625727",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Adjoint.lean",
+        "sha256": "ef523dddf974c685658840acb7dd164afe07dcc393b7fdd80ffffc52e3625727"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.ApproximateIdentity",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity.lean",
+      "sha256": "95f944cf1a1b3c157ff9bad96d84996817d6319a6cb70ff304e57985b9944eb8",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/ApproximateIdentity.lean",
+        "sha256": "95f944cf1a1b3c157ff9bad96d84996817d6319a6cb70ff304e57985b9944eb8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.BoundedContinuous",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/BoundedContinuous.lean",
+      "sha256": "25a7ad6bede9c38cc01ebce0885f0c63489f1e7286d58720382effd67d056da5",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/BoundedContinuous.lean",
+        "sha256": "25a7ad6bede9c38cc01ebce0885f0c63489f1e7286d58720382effd67d056da5"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.CompMeasurePreservingEquiv",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/CompMeasurePreservingEquiv.lean",
+      "sha256": "32401fc726eb4f946121721467a4f71607c868fa0c0b8b124a0dd98e45d14966",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/CompMeasurePreservingEquiv.lean",
+        "sha256": "32401fc726eb4f946121721467a4f71607c868fa0c0b8b124a0dd98e45d14966"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Convolution",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Convolution.lean",
+      "sha256": "eee3e52ca1a51f3724832e0cce69df80e1709b97eed512e426fba1a2cf716cc6",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Convolution.lean",
+        "sha256": "eee3e52ca1a51f3724832e0cce69df80e1709b97eed512e426fba1a2cf716cc6"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Dilation",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Dilation.lean",
+      "sha256": "ff8ed2dd369a75d93c06504b47efb45bb7f092cabb8c0fb9f0703b9368e8129e",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Dilation.lean",
+        "sha256": "ff8ed2dd369a75d93c06504b47efb45bb7f092cabb8c0fb9f0703b9368e8129e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.DominatedConvergence",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/DominatedConvergence.lean",
+      "sha256": "fa41fc335e7a7d8b37ffdc24008caad16af86da841ce1f6d170afb8de6159948",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/DominatedConvergence.lean",
+        "sha256": "fa41fc335e7a7d8b37ffdc24008caad16af86da841ce1f6d170afb8de6159948"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Duality",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Duality.lean",
+      "sha256": "94da7359b4edcd112a5ce6cd85c54d06c2ee1bb0f9df6554fe9780bc917a1e17",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Duality.lean",
+        "sha256": "94da7359b4edcd112a5ce6cd85c54d06c2ee1bb0f9df6554fe9780bc917a1e17"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Exponent",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Exponent.lean",
+      "sha256": "dc6e7155c5799193e8f5e8868c11b28db881ece654cdce6aa364d0eebedadf2c",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Exponent.lean",
+        "sha256": "dc6e7155c5799193e8f5e8868c11b28db881ece654cdce6aa364d0eebedadf2c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.ExtendByZero",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/ExtendByZero.lean",
+      "sha256": "72573671494d510e9f7bb48cee6b107795503cae5422960e49d2566627794a8e",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/ExtendByZero.lean",
+        "sha256": "72573671494d510e9f7bb48cee6b107795503cae5422960e49d2566627794a8e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Holder",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Holder.lean",
+      "sha256": "c3938199dbfd25004c9c7f9be3edec6c9fca6ee754c7fe82986b76cd27bdd3a0",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Holder.lean",
+        "sha256": "c3938199dbfd25004c9c7f9be3edec6c9fca6ee754c7fe82986b76cd27bdd3a0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.InfiniteSum",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/InfiniteSum.lean",
+      "sha256": "a22f73ebc1c1c865a8b49bcc2ebebf354cecb0d41a08e907e3592beaab256789",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/InfiniteSum.lean",
+        "sha256": "a22f73ebc1c1c865a8b49bcc2ebebf354cecb0d41a08e907e3592beaab256789"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.IntegralBoundedSmul",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/IntegralBoundedSmul.lean",
+      "sha256": "df1b696088268f59c98e7c40028b38620f55c54396bba167b5f82e79fcae6790",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/IntegralBoundedSmul.lean",
+        "sha256": "df1b696088268f59c98e7c40028b38620f55c54396bba167b5f82e79fcae6790"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Iterated",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Iterated.lean",
+      "sha256": "0b02f441d07dad249481e27351d2d6c34e0969d7c19fa145f23d70527fbf9173",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Iterated.lean",
+        "sha256": "0b02f441d07dad249481e27351d2d6c34e0969d7c19fa145f23d70527fbf9173"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.L1Convergence",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/L1Convergence.lean",
+      "sha256": "1fe7b54b6a74b63e19f400dcac09e733d8764eccbc37d621a4fd586b02a9dbec",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/L1Convergence.lean",
+        "sha256": "1fe7b54b6a74b63e19f400dcac09e733d8764eccbc37d621a4fd586b02a9dbec"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.LIntegralRpow",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/LIntegralRpow.lean",
+      "sha256": "2d92734f11bdb63140e1e5cbbff817686855eae48ae1a9388336e51560767e6b",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/LIntegralRpow.lean",
+        "sha256": "2d92734f11bdb63140e1e5cbbff817686855eae48ae1a9388336e51560767e6b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.LocalApproximateIdentity",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/LocalApproximateIdentity.lean",
+      "sha256": "6c8c464be37522584153365e5d006e4d2b86c6c1065567665fd778afd0a4a9cd",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/LocalApproximateIdentity.lean",
+        "sha256": "6c8c464be37522584153365e5d006e4d2b86c6c1065567665fd778afd0a4a9cd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Norm",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Norm.lean",
+      "sha256": "d2230fbb66828f5f4e10d08f57179d8ca29d8e2e5fea229b2144db0bc943d2f8",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Norm.lean",
+        "sha256": "d2230fbb66828f5f4e10d08f57179d8ca29d8e2e5fea229b2144db0bc943d2f8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.One",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/One.lean",
+      "sha256": "0b654550077235331c18bca0ce233a281537b70a2a32291cb739b824ab1c5363",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/One.lean",
+        "sha256": "0b654550077235331c18bca0ce233a281537b70a2a32291cb739b824ab1c5363"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Precomposition",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Precomposition.lean",
+      "sha256": "c98e5ca407cd705248594df361cc93440f4aa23c7f3df0dd564eb1ef6d892639",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Precomposition.lean",
+        "sha256": "c98e5ca407cd705248594df361cc93440f4aa23c7f3df0dd564eb1ef6d892639"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Restriction",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Restriction.lean",
+      "sha256": "85dad5bfce6e575eb99d35552fb6f201b2bb78cd19a97ecb777770bba0e1b25b",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Restriction.lean",
+        "sha256": "85dad5bfce6e575eb99d35552fb6f201b2bb78cd19a97ecb777770bba0e1b25b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.TendstoExponentTop",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/TendstoExponentTop.lean",
+      "sha256": "77332cdd3b015ef9c57326579d87788b58732f40533dffda29cc3c78a20f57cf",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/TendstoExponentTop.lean",
+        "sha256": "77332cdd3b015ef9c57326579d87788b58732f40533dffda29cc3c78a20f57cf"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.Lp.Translation",
+      "path": "Proof/TauCeti/MeasureTheory/Function/Lp/Translation.lean",
+      "sha256": "93738a145985f6e3ff699c5870c2631b289abbe824f37139af1bda4eefbe8223",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/Lp/Translation.lean",
+        "sha256": "93738a145985f6e3ff699c5870c2631b289abbe824f37139af1bda4eefbe8223"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.LpSeminorm.AddMeasure",
+      "path": "Proof/TauCeti/MeasureTheory/Function/LpSeminorm/AddMeasure.lean",
+      "sha256": "f7fb68153a7e651ad08706cdf368c67ba5f88f8b5e48cf1985b050a07012613d",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/LpSeminorm/AddMeasure.lean",
+        "sha256": "f7fb68153a7e651ad08706cdf368c67ba5f88f8b5e48cf1985b050a07012613d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.LpSeminorm.Comp",
+      "path": "Proof/TauCeti/MeasureTheory/Function/LpSeminorm/Comp.lean",
+      "sha256": "f937a95d4b4e9c8e6afa000a4fc3139f0a01f77a20f69696cba4836012474788",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/LpSeminorm/Comp.lean",
+        "sha256": "f937a95d4b4e9c8e6afa000a4fc3139f0a01f77a20f69696cba4836012474788"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.LpSeminorm.CompareExp",
+      "path": "Proof/TauCeti/MeasureTheory/Function/LpSeminorm/CompareExp.lean",
+      "sha256": "63c47bced1176766b5c43c7768711d2f27faa9b0a4ed870c5e7978e67f406a6a",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/LpSeminorm/CompareExp.lean",
+        "sha256": "63c47bced1176766b5c43c7768711d2f27faa9b0a4ed870c5e7978e67f406a6a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.LpSeminorm.Lintegral",
+      "path": "Proof/TauCeti/MeasureTheory/Function/LpSeminorm/Lintegral.lean",
+      "sha256": "635737a6d39f65251ede351a7bc6122ac0452429f68b5e4b3d710671e981deb0",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/LpSeminorm/Lintegral.lean",
+        "sha256": "635737a6d39f65251ede351a7bc6122ac0452429f68b5e4b3d710671e981deb0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Function.StronglyMeasurable.SpanningSets",
+      "path": "Proof/TauCeti/MeasureTheory/Function/StronglyMeasurable/SpanningSets.lean",
+      "sha256": "5f8e0b512fc0d455ec9d00ba94e812cce17624a96019c20c15dc19d67f324d25",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Function/StronglyMeasurable/SpanningSets.lean",
+        "sha256": "5f8e0b512fc0d455ec9d00ba94e812cce17624a96019c20c15dc19d67f324d25"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Group.Arithmetic",
+      "path": "Proof/TauCeti/MeasureTheory/Group/Arithmetic.lean",
+      "sha256": "dba79c75584b8c488c1bdf16c6e75d17894fea0e45380a950bc266445562d816",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Group/Arithmetic.lean",
+        "sha256": "dba79c75584b8c488c1bdf16c6e75d17894fea0e45380a950bc266445562d816"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Group.Integral",
+      "path": "Proof/TauCeti/MeasureTheory/Group/Integral.lean",
+      "sha256": "ce7b6a682c2a660bab2fb4613b00310cf859da8d5a7d82400bb8438873f5d5a9",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Group/Integral.lean",
+        "sha256": "ce7b6a682c2a660bab2fb4613b00310cf859da8d5a7d82400bb8438873f5d5a9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Group.Measure",
+      "path": "Proof/TauCeti/MeasureTheory/Group/Measure.lean",
+      "sha256": "09d46884cb9d40f21ee75f5f84b4a8f8198b99512918c80ec7249eb91fd6e5ac",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Group/Measure.lean",
+        "sha256": "09d46884cb9d40f21ee75f5f84b4a8f8198b99512918c80ec7249eb91fd6e5ac"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Average",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Average.lean",
+      "sha256": "58e874db4648c6927ad8bd58d88889e23f6c78431f17ea346496070cf32c3e7c",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Average.lean",
+        "sha256": "58e874db4648c6927ad8bd58d88889e23f6c78431f17ea346496070cf32c3e7c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Bochner.Basic",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Bochner/Basic.lean",
+      "sha256": "6c32bd92b6ea7bba68c7e879d22e9fd552bd01dbdaf7bf1f48fdfdbf18b5daff",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Bochner/Basic.lean",
+        "sha256": "6c32bd92b6ea7bba68c7e879d22e9fd552bd01dbdaf7bf1f48fdfdbf18b5daff"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.CalderonZygmund.Decomposition",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/CalderonZygmund/Decomposition.lean",
+      "sha256": "fc841465d0c3c56ea1355a0697b68dc6af07ceb3bbbd729ea42d96f298434083",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/CalderonZygmund/Decomposition.lean",
+        "sha256": "fc841465d0c3c56ea1355a0697b68dc6af07ceb3bbbd729ea42d96f298434083"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.CalderonZygmund.InnerProductSpace",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/CalderonZygmund/InnerProductSpace.lean",
+      "sha256": "1932f4a9236f7ec7aa1827f6ae2b2b3181512a92e9498523541ffb849d8e8c23",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/CalderonZygmund/InnerProductSpace.lean",
+        "sha256": "1932f4a9236f7ec7aa1827f6ae2b2b3181512a92e9498523541ffb849d8e8c23"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.CalderonZygmund.StandardKernel",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/CalderonZygmund/StandardKernel.lean",
+      "sha256": "2d8d991243df70695e976c81c5d389a9aff3d0088a4429e8b3622f6ae39e0b87",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/CalderonZygmund/StandardKernel.lean",
+        "sha256": "2d8d991243df70695e976c81c5d389a9aff3d0088a4429e8b3622f6ae39e0b87"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.CalderonZygmund.StrongType",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/CalderonZygmund/StrongType.lean",
+      "sha256": "485074888ddd17bf0ccd86855b3e7757062bf7e206b9bc32e7d63e861572de03",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/CalderonZygmund/StrongType.lean",
+        "sha256": "485074888ddd17bf0ccd86855b3e7757062bf7e206b9bc32e7d63e861572de03"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.CalderonZygmund.WeakType",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/CalderonZygmund/WeakType.lean",
+      "sha256": "a1c6e49b213044aa9592f02a63199888b7bb62bc653332a68c63fa8869b085ba",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/CalderonZygmund/WeakType.lean",
+        "sha256": "a1c6e49b213044aa9592f02a63199888b7bb62bc653332a68c63fa8869b085ba"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.DistRpow",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/DistRpow.lean",
+      "sha256": "772b75d5c086bd91ebf5f48a38cdeb3e540858fb029de030fe771a2f56b42474",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/DistRpow.lean",
+        "sha256": "772b75d5c086bd91ebf5f48a38cdeb3e540858fb029de030fe771a2f56b42474"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.DivergenceTheorem.ProdHalfSpace",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/DivergenceTheorem/ProdHalfSpace.lean",
+      "sha256": "eb31e57a8c7ba6ebdfba40bbb40e01d5770bb54fb49dba9618a45959dd82938d",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/DivergenceTheorem/ProdHalfSpace.lean",
+        "sha256": "eb31e57a8c7ba6ebdfba40bbb40e01d5770bb54fb49dba9618a45959dd82938d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.DominatedConvergence",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/DominatedConvergence.lean",
+      "sha256": "1974eaf8b634b2c3f88d3d6e1c8dddcaf65f01c4e044fd9bde2364c18c626bf3",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/DominatedConvergence.lean",
+        "sha256": "1974eaf8b634b2c3f88d3d6e1c8dddcaf65f01c4e044fd9bde2364c18c626bf3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.IntegralEqImproper",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/IntegralEqImproper.lean",
+      "sha256": "6f2ef481527abcf013cdb4eb1e574acd9f1b7a354b077f72cf52b4e2edfa9a74",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/IntegralEqImproper.lean",
+        "sha256": "6f2ef481527abcf013cdb4eb1e574acd9f1b7a354b077f72cf52b4e2edfa9a74"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.IntervalIntegral.Basic",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+      "sha256": "9fba1c04a77a15830ecb7c12aa6942df0c4cfa02b916a57c0fa7f1162331daab",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/IntervalIntegral/Basic.lean",
+        "sha256": "9fba1c04a77a15830ecb7c12aa6942df0c4cfa02b916a57c0fa7f1162331daab"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Lebesgue.DominatedConvergence",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean",
+      "sha256": "2564cb01bc917c86ad30f8da2bd1cbe76852ce6aa7f32605717e17bae1855834",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Lebesgue/DominatedConvergence.lean",
+        "sha256": "2564cb01bc917c86ad30f8da2bd1cbe76852ce6aa7f32605717e17bae1855834"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Lebesgue.Truncation",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Lebesgue/Truncation.lean",
+      "sha256": "aea702c88a9d8d9c3f4b1856c69fabc925904b61a78e2856e7268201c5146803",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Lebesgue/Truncation.lean",
+        "sha256": "aea702c88a9d8d9c3f4b1856c69fabc925904b61a78e2856e7268201c5146803"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Marcinkiewicz.Basic",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Marcinkiewicz/Basic.lean",
+      "sha256": "ac3bf9b17523e9f4d4916e60860af304eb24e2c60711dbe74abf80d21d7be92c",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Marcinkiewicz/Basic.lean",
+        "sha256": "ac3bf9b17523e9f4d4916e60860af304eb24e2c60711dbe74abf80d21d7be92c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Marcinkiewicz.General",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Marcinkiewicz/General.lean",
+      "sha256": "9dd750b6195fb2a86e3bda0fafae817ff64d0334a3914995b3f115640adb0a14",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Marcinkiewicz/General.lean",
+        "sha256": "9dd750b6195fb2a86e3bda0fafae817ff64d0334a3914995b3f115640adb0a14"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Marcinkiewicz.OffDiagonal",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Marcinkiewicz/OffDiagonal.lean",
+      "sha256": "a93e43075f24b8f80db03c0a8b3782e7533591d3d4273086a14d33baea08aee8",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Marcinkiewicz/OffDiagonal.lean",
+        "sha256": "a93e43075f24b8f80db03c0a8b3782e7533591d3d4273086a14d33baea08aee8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Marcinkiewicz.Superlevel",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Marcinkiewicz/Superlevel.lean",
+      "sha256": "46ecacc088ec01308ef97a88c3d925a59d9f3c6c5c358a103851451e01de8c57",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Marcinkiewicz/Superlevel.lean",
+        "sha256": "46ecacc088ec01308ef97a88c3d925a59d9f3c6c5c358a103851451e01de8c57"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.MeanInequalities",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/MeanInequalities.lean",
+      "sha256": "64dfca3e3ecc943dbf233e69277b6717d43eaaa1ef068d2807e72bf3ce2c7edc",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/MeanInequalities.lean",
+        "sha256": "64dfca3e3ecc943dbf233e69277b6717d43eaaa1ef068d2807e72bf3ce2c7edc"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.MinkowskiIntegral",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/MinkowskiIntegral.lean",
+      "sha256": "fb53447b0efa497afcbd388f9507f6aecb8a26095f6914249b50f39fa050522c",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/MinkowskiIntegral.lean",
+        "sha256": "fb53447b0efa497afcbd388f9507f6aecb8a26095f6914249b50f39fa050522c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.NormRpow",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/NormRpow.lean",
+      "sha256": "f2eb6f810cad3b14f5ea9d58e666f4236c9325823ff498a14c674121add42094",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/NormRpow.lean",
+        "sha256": "f2eb6f810cad3b14f5ea9d58e666f4236c9325823ff498a14c674121add42094"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.OddSymmetric",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/OddSymmetric.lean",
+      "sha256": "09c76dffccb295759ae66c1365385ce8652713f18f905a5298a27dde04d25975",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/OddSymmetric.lean",
+        "sha256": "09c76dffccb295759ae66c1365385ce8652713f18f905a5298a27dde04d25975"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.PiSystem",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/PiSystem.lean",
+      "sha256": "430c2e3f29085b074a6ad2b05aa4ff82dd682d7ab995ddf15f716d3eb5328414",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/PiSystem.lean",
+        "sha256": "430c2e3f29085b074a6ad2b05aa4ff82dd682d7ab995ddf15f716d3eb5328414"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.Prod",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/Prod.lean",
+      "sha256": "1c06ccd03eba361fb9407cdcab141220c2c163fe4c76c17e7c4add30700454fd",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/Prod.lean",
+        "sha256": "1c06ccd03eba361fb9407cdcab141220c2c163fe4c76c17e7c4add30700454fd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.SchurTest",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/SchurTest.lean",
+      "sha256": "0c5cfcc395fb7b3768fe571b723d5261e912ffb813072a3ad03ac4eea6a1ebbd",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/SchurTest.lean",
+        "sha256": "0c5cfcc395fb7b3768fe571b723d5261e912ffb813072a3ad03ac4eea6a1ebbd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Integral.SubMeanValue",
+      "path": "Proof/TauCeti/MeasureTheory/Integral/SubMeanValue.lean",
+      "sha256": "a2376c229f5ef7bd8480e07630cf2f27e7df52253b9e66c9ea474d11e1cb7e08",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Integral/SubMeanValue.lean",
+        "sha256": "a2376c229f5ef7bd8480e07630cf2f27e7df52253b9e66c9ea474d11e1cb7e08"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.MeasurableSpace.Pi",
+      "path": "Proof/TauCeti/MeasureTheory/MeasurableSpace/Pi.lean",
+      "sha256": "c118743142dc4858b8490cb30c29a062d92faf86ed82138c1ac354e1261c46ef",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/MeasurableSpace/Pi.lean",
+        "sha256": "c118743142dc4858b8490cb30c29a062d92faf86ed82138c1ac354e1261c46ef"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.AEMeasurable",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/AEMeasurable.lean",
+      "sha256": "50ace196edb0613f2e40d33981222f301b947f1353cf5df28a15e3f0d5eed97d",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/AEMeasurable.lean",
+        "sha256": "50ace196edb0613f2e40d33981222f301b947f1353cf5df28a15e3f0d5eed97d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.AbsolutelyContinuous",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/AbsolutelyContinuous.lean",
+      "sha256": "2166c1482e4646810c67659ea8f899ca82760588d1f82d9f5880d8b9a85545ea",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/AbsolutelyContinuous.lean",
+        "sha256": "2166c1482e4646810c67659ea8f899ca82760588d1f82d9f5880d8b9a85545ea"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Haar.EuclideanSpace",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Haar/EuclideanSpace.lean",
+      "sha256": "a4e53c32c1ceef2fc646b98c6e642c54de4bf56b3f70e16d1977e06d64516d6d",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Haar/EuclideanSpace.lean",
+        "sha256": "a4e53c32c1ceef2fc646b98c6e642c54de4bf56b3f70e16d1977e06d64516d6d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Haar.InnerProductSpace",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+      "sha256": "d17b838dcdf7a922954a58bc075c3df4090d2800cde2e8091757d75b3571036a",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Haar/InnerProductSpace.lean",
+        "sha256": "d17b838dcdf7a922954a58bc075c3df4090d2800cde2e8091757d75b3571036a"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Haar.NormedSpace",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Haar/NormedSpace.lean",
+      "sha256": "05e3df15281ef21fc6db62c2bc4d0b6494282c0b99a9a7cec7df9392f23ab791",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Haar/NormedSpace.lean",
+        "sha256": "05e3df15281ef21fc6db62c2bc4d0b6494282c0b99a9a7cec7df9392f23ab791"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Haar.Restrict",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Haar/Restrict.lean",
+      "sha256": "e0664fa6112b60e0f8d8fcad08933454e896ca33589934dc6acedbe78f1033c0",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Haar/Restrict.lean",
+        "sha256": "e0664fa6112b60e0f8d8fcad08933454e896ca33589934dc6acedbe78f1033c0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Haar.Unique",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Haar/Unique.lean",
+      "sha256": "49855fb9f530be972335af21d80b693caee5df2c1ee37c5a8519576fb2a1b7be",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Haar/Unique.lean",
+        "sha256": "49855fb9f530be972335af21d80b693caee5df2c1ee37c5a8519576fb2a1b7be"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Lebesgue.DyadicCube",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Lebesgue/DyadicCube.lean",
+      "sha256": "6997f925f59dec52d653809958de7e7bcc5166b6d29126ca3ef6a08d378c0e5d",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Lebesgue/DyadicCube.lean",
+        "sha256": "6997f925f59dec52d653809958de7e7bcc5166b6d29126ca3ef6a08d378c0e5d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.OpenPos",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/OpenPos.lean",
+      "sha256": "8b7f30eab4f9de54befd3493beb35c77bc9d211ebbdac0e59d32477328f85221",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/OpenPos.lean",
+        "sha256": "8b7f30eab4f9de54befd3493beb35c77bc9d211ebbdac0e59d32477328f85221"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.Prod",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/Prod.lean",
+      "sha256": "f84f5125b8d285d2311655fa1ed3193b038b9df5f14ae2b2f93b569abf3054dd",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/Prod.lean",
+        "sha256": "f84f5125b8d285d2311655fa1ed3193b038b9df5f14ae2b2f93b569abf3054dd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.MeasureTheory.Measure.QuasiMeasurePreserving",
+      "path": "Proof/TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+      "sha256": "f6aef1b72e5270bb23faba832fcaf935a500efdb97c8227ac4af9df6d4eb4a15",
+      "upstream": {
+        "path": "TauCeti/MeasureTheory/Measure/QuasiMeasurePreserving.lean",
+        "sha256": "f6aef1b72e5270bb23faba832fcaf935a500efdb97c8227ac4af9df6d4eb4a15"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.RingTheory.Norm.RCLike",
+      "path": "Proof/TauCeti/RingTheory/Norm/RCLike.lean",
+      "sha256": "1e7589a3dd23b13114f3485298aab5322c2bbbdd1902066fa791296fadd762dd",
+      "upstream": {
+        "path": "TauCeti/RingTheory/Norm/RCLike.lean",
+        "sha256": "1e7589a3dd23b13114f3485298aab5322c2bbbdd1902066fa791296fadd762dd"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.IsOpenUnits",
+      "path": "Proof/TauCeti/Topology/Algebra/IsOpenUnits.lean",
+      "sha256": "dec77c143f287459419d10d863869aa41070877a01d7038f02af733d489db4a3",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/IsOpenUnits.lean",
+        "sha256": "dec77c143f287459419d10d863869aa41070877a01d7038f02af733d489db4a3"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.BilinearForm",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/BilinearForm.lean",
+      "sha256": "36ff360da7eaf918cbc1df9d9b3517ba7b78d6f9a081d54918e60515f2c38d82",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/BilinearForm.lean",
+        "sha256": "36ff360da7eaf918cbc1df9d9b3517ba7b78d6f9a081d54918e60515f2c38d82"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.Complement",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/Complement.lean",
+      "sha256": "6d4b2517ad71f8dcc9fde7e7f324ee03dea4bb2145f9f37fda1288d6992f6f80",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/Complement.lean",
+        "sha256": "6d4b2517ad71f8dcc9fde7e7f324ee03dea4bb2145f9f37fda1288d6992f6f80"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.Determinant",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/Determinant.lean",
+      "sha256": "259966c2b2e4d3f7cdee6c09b146eee39c8d5bde10d997110af28babc8840853",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/Determinant.lean",
+        "sha256": "259966c2b2e4d3f7cdee6c09b146eee39c8d5bde10d997110af28babc8840853"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.Equiv.Pi",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/Equiv/Pi.lean",
+      "sha256": "4c663157df47c8319dce7b0c88ffc846678ace020c01ca8caed1609024930fe4",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/Equiv/Pi.lean",
+        "sha256": "4c663157df47c8319dce7b0c88ffc846678ace020c01ca8caed1609024930fe4"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.Equiv.SMul",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/Equiv/SMul.lean",
+      "sha256": "f7ad5a964cbfc6ea2b5997f142bc41dcb66d5af12c74510876e73d3dbf3dc5fb",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/Equiv/SMul.lean",
+        "sha256": "f7ad5a964cbfc6ea2b5997f142bc41dcb66d5af12c74510876e73d3dbf3dc5fb"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.FiniteDimension",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/FiniteDimension.lean",
+      "sha256": "5487d72be3660a5301c8337c5ab8512870ea623e196d5fdc17fe3be5939c19a7",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/FiniteDimension.lean",
+        "sha256": "5487d72be3660a5301c8337c5ab8512870ea623e196d5fdc17fe3be5939c19a7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.ModuleTopology",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/ModuleTopology.lean",
+      "sha256": "4c41d9b264570aec0ff957e7f32d78520111f916fae5a85a206ec8cb91e7b8c8",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/ModuleTopology.lean",
+        "sha256": "4c41d9b264570aec0ff957e7f32d78520111f916fae5a85a206ec8cb91e7b8c8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Module.Trace",
+      "path": "Proof/TauCeti/Topology/Algebra/Module/Trace.lean",
+      "sha256": "0ffb34e193692ae28c466e396e35e2fcdfed88bfd9c26fc9b0acb38987ceb9f8",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Module/Trace.lean",
+        "sha256": "0ffb34e193692ae28c466e396e35e2fcdfed88bfd9c26fc9b0acb38987ceb9f8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Order.Field",
+      "path": "Proof/TauCeti/Topology/Algebra/Order/Field.lean",
+      "sha256": "89fb81dfe0db7f95daf4866d6c048dea8d834be0cd034f853135c80595d0b993",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Order/Field.lean",
+        "sha256": "89fb81dfe0db7f95daf4866d6c048dea8d834be0cd034f853135c80595d0b993"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.QuadraticForm.Continuity",
+      "path": "Proof/TauCeti/Topology/Algebra/QuadraticForm/Continuity.lean",
+      "sha256": "d22245019592c9f3fa92f377e14bc139fab4555dce8f93838bfb3cee2b3a873b",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/QuadraticForm/Continuity.lean",
+        "sha256": "d22245019592c9f3fa92f377e14bc139fab4555dce8f93838bfb3cee2b3a873b"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Algebra.Support",
+      "path": "Proof/TauCeti/Topology/Algebra/Support.lean",
+      "sha256": "117e58d43950b210ede0dd1708802949f43a0de24686ea242e76ed9fda9a798c",
+      "upstream": {
+        "path": "TauCeti/Topology/Algebra/Support.lean",
+        "sha256": "117e58d43950b210ede0dd1708802949f43a0de24686ea242e76ed9fda9a798c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Compactness.Compact",
+      "path": "Proof/TauCeti/Topology/Compactness/Compact.lean",
+      "sha256": "7477d7714b6b1eb0ce820e9aef8a557da96a0a2000159f64649e5e042775b638",
+      "upstream": {
+        "path": "TauCeti/Topology/Compactness/Compact.lean",
+        "sha256": "7477d7714b6b1eb0ce820e9aef8a557da96a0a2000159f64649e5e042775b638"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Compactness.Normed",
+      "path": "Proof/TauCeti/Topology/Compactness/Normed.lean",
+      "sha256": "5dc71340ef63ed6aa763a204fabbad7c83c32b97995b2dee270d35ea2172f250",
+      "upstream": {
+        "path": "TauCeti/Topology/Compactness/Normed.lean",
+        "sha256": "5dc71340ef63ed6aa763a204fabbad7c83c32b97995b2dee270d35ea2172f250"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.EMetricSpace.Lipschitz",
+      "path": "Proof/TauCeti/Topology/EMetricSpace/Lipschitz.lean",
+      "sha256": "72ceb871f6ca8dfef28b92438dce4b004d145b4cb35de2c09503bd1a195ed92c",
+      "upstream": {
+        "path": "TauCeti/Topology/EMetricSpace/Lipschitz.lean",
+        "sha256": "72ceb871f6ca8dfef28b92438dce4b004d145b4cb35de2c09503bd1a195ed92c"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Instances.ENNReal",
+      "path": "Proof/TauCeti/Topology/Instances/ENNReal.lean",
+      "sha256": "0150f9ffa1ca337375720fa4dca8cc2560b9c43db76d6ad203b5fc5836626c9e",
+      "upstream": {
+        "path": "TauCeti/Topology/Instances/ENNReal.lean",
+        "sha256": "0150f9ffa1ca337375720fa4dca8cc2560b9c43db76d6ad203b5fc5836626c9e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Instances.Matrix",
+      "path": "Proof/TauCeti/Topology/Instances/Matrix.lean",
+      "sha256": "93bd6dedd5577ffe6b5e98ad461b0ef4f7ccae056ddd244e1bafa11b09779bd1",
+      "upstream": {
+        "path": "TauCeti/Topology/Instances/Matrix.lean",
+        "sha256": "93bd6dedd5577ffe6b5e98ad461b0ef4f7ccae056ddd244e1bafa11b09779bd1"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Instances.Real.TSupport",
+      "path": "Proof/TauCeti/Topology/Instances/Real/TSupport.lean",
+      "sha256": "2af4d466d2974977c3bc11fb98680a27beb452cb034e2cbed672cfc13597291e",
+      "upstream": {
+        "path": "TauCeti/Topology/Instances/Real/TSupport.lean",
+        "sha256": "2af4d466d2974977c3bc11fb98680a27beb452cb034e2cbed672cfc13597291e"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.MetricSpace.Holder",
+      "path": "Proof/TauCeti/Topology/MetricSpace/Holder.lean",
+      "sha256": "a78ae5d5e99b19ae8c4b517f2a9dfe07dbbc2475b205fa7e6e2a1aa5d78590a0",
+      "upstream": {
+        "path": "TauCeti/Topology/MetricSpace/Holder.lean",
+        "sha256": "a78ae5d5e99b19ae8c4b517f2a9dfe07dbbc2475b205fa7e6e2a1aa5d78590a0"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.MetricSpace.Lipschitz.Basic",
+      "path": "Proof/TauCeti/Topology/MetricSpace/Lipschitz/Basic.lean",
+      "sha256": "f2b0cb6e4a9cc8fa5b386c0e6c97884ba19542e2eb17698e42dd9995d6c7b6c7",
+      "upstream": {
+        "path": "TauCeti/Topology/MetricSpace/Lipschitz/Basic.lean",
+        "sha256": "f2b0cb6e4a9cc8fa5b386c0e6c97884ba19542e2eb17698e42dd9995d6c7b6c7"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Order.Compact",
+      "path": "Proof/TauCeti/Topology/Order/Compact.lean",
+      "sha256": "e366b3fc65329cdf34f8aa7675f25a721576ed18c7d988b2f216820e84ff3ed9",
+      "upstream": {
+        "path": "TauCeti/Topology/Order/Compact.lean",
+        "sha256": "e366b3fc65329cdf34f8aa7675f25a721576ed18c7d988b2f216820e84ff3ed9"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.PiCurry",
+      "path": "Proof/TauCeti/Topology/PiCurry.lean",
+      "sha256": "b2058fb9b64716eddae65e22daa0bbab7f9f5b1f1031f9f33b855fe93a799b21",
+      "upstream": {
+        "path": "TauCeti/Topology/PiCurry.lean",
+        "sha256": "b2058fb9b64716eddae65e22daa0bbab7f9f5b1f1031f9f33b855fe93a799b21"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.Separation.InvFunOn",
+      "path": "Proof/TauCeti/Topology/Separation/InvFunOn.lean",
+      "sha256": "3a0e36589ccf3db4217331b6d02e124336e06140da999ec020d18354d7524bb8",
+      "upstream": {
+        "path": "TauCeti/Topology/Separation/InvFunOn.lean",
+        "sha256": "3a0e36589ccf3db4217331b6d02e124336e06140da999ec020d18354d7524bb8"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    },
+    {
+      "module": "TauCeti.Topology.UniformSpace.UniformConvergence.Comp",
+      "path": "Proof/TauCeti/Topology/UniformSpace/UniformConvergence/Comp.lean",
+      "sha256": "855e94fb9ba2f146b43385c4000cef6da0054bfea6c4a2003e69288b51ae873d",
+      "upstream": {
+        "path": "TauCeti/Topology/UniformSpace/UniformConvergence/Comp.lean",
+        "sha256": "855e94fb9ba2f146b43385c4000cef6da0054bfea6c4a2003e69288b51ae873d"
+      },
+      "license": "Apache-2.0",
+      "state": "original"
+    }
+  ],
+  "modifications": [
+    {
+      "module": "TauCeti.Analysis.InnerProductSpace.Trace.OpNorm",
+      "change": "Use Mathlib.LinearAlgebra.FreeModule.PID and the trace_comp_comm' form in the pinned mathlib."
+    }
+  ]
+}

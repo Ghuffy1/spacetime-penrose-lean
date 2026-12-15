@@ -1,0 +1,67 @@
+{
+  "repository": "https://github.com/alejandro-soto-franco/EllipticPDE",
+  "commit": "c47acceaf985f59e1cf3257ffea077a73ea99dae",
+  "modified": [
+    {
+      "module": "EllipticPdes.Regularity.Local.WeakSolution",
+      "change": "Replace three broad imports and prepend six existing upstream declarations. Import whole WeakFormDense for H01 test graph and pairing/density helpers. Original local weak-solution declarations and proofs retained.",
+      "imports": [
+        "EllipticPdes.Regularity.LeibnizWkInfty",
+        "EllipticPdes.Sobolev.GraphLattice",
+        "EllipticPdes.Sobolev.GraphEuclidean",
+        "EllipticPdes.Embedding.WeakGradient",
+        "EllipticPdes.Regularity.WeakFormDense"
+      ],
+      "extracts": [
+        {
+          "sourceModule": "EllipticPdes.Extension.GlobalApproximation",
+          "firstLine": 165,
+          "lastLine": 192,
+          "sourceBlobSha256": "a27f77e1878e98cc55cc8075f7abba0c965bb42e97a3cbc1e66ca0d65b2144c4"
+        },
+        {
+          "sourceModule": "EllipticPdes.Extension.GraphOperator",
+          "firstLine": 63,
+          "lastLine": 81,
+          "sourceBlobSha256": "15b74810873b2e86e86a56d4a894ad1a2f7474df84438c2fdb52471144cc9a45"
+        },
+        {
+          "sourceModule": "EllipticPdes.Sobolev.H01Lattice",
+          "firstLine": 63,
+          "lastLine": 118,
+          "sourceBlobSha256": "dadb50606a38f065d3d2c04c657aeac24d8532fddd5961c7bbc5925a8b4a590c"
+        },
+        {
+          "sourceModule": "EllipticPdes.Regularity.Localise.Datum",
+          "firstLine": 143,
+          "lastLine": 155,
+          "sourceBlobSha256": "20bfa1e81e15e6ec262388ed2ac3fac0655be2fe524a7c43eeb3316828025949"
+        }
+      ]
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.InteriorH2Lip",
+      "change": "Adapt Local.InteriorH2 theorem to IsLipCoeff using toIsWkInftyCoeff.coeffWeakGrad."
+    },
+    {
+      "module": "EllipticPdes.Regularity.Local.Reduction",
+      "change": "Prepend isTestFn_partialD from ExtendCutoff, with no added import.",
+      "extracts": [
+        {
+          "sourceModule": "EllipticPdes.Regularity.ExtendCutoff",
+          "firstLine": 71,
+          "lastLine": 75,
+          "sourceBlobSha256": "55d3a1d20ded9e39bf85c501580bac418609f004a2ce6ceeb8d808e60bb2fe0e"
+        }
+      ]
+    },
+    {
+      "module": "EllipticPdes.Embedding.Morrey",
+      "change": "Supply the intersection inclusion explicitly in the Morrey estimate."
+    },
+    {
+      "module": "EllipticPdes.Regularity.ExtendCutoff",
+      "change": "Import Local.Reduction and reuse its test function derivative in place of a duplicate."
+    }
+  ]
+}
