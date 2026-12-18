@@ -1,13 +1,21 @@
-Private first-party materials
+Spacetime Penrose inequality in Lean
+First-party source code and documentation
 
 Copyright (c) 2026 Ghuffy1, JENW1N, H0W4RD-dev, and lkruer.
 
-The new first-party materials in this repository are prepared for private
-review. The contributors reserve their rights in those materials subject
-to applicable law. No additional public license is granted here.
+Permission is granted to download and make local copies of the original
+source code and documentation in this repository to read, build, run,
+and independently verify the proof. Retain this notice in those copies.
 
-This notice does not alter any existing license. In particular, the
-published paper in manuscript/ remains available under Creative Commons
-Attribution 4.0 International. The third-party Lean sources and adaptations
-identified in THIRD_PARTY.md retain their respective notices and licenses.
-See third_party/ for the applicable Apache 2.0 and MIT license texts.
+All other rights are reserved, subject to applicable law. This notice
+does not restrict rights granted by the GitHub Terms of Service, including
+the ability to view and fork a public repository on GitHub.
+
+Separate licenses
+
+The paper in manuscript/ is distributed under the Creative Commons
+Attribution 4.0 International license. See manuscript/README.md.
+
+Third-party sources and adaptations retain their existing notices and
+licenses. See THIRD_PARTY.md and third_party/ for attribution and the
+applicable Apache 2.0 and MIT license texts.
