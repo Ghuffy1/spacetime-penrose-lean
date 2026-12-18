@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "For private review, identify this Lean formalization by its complete Git commit and cite the accompanying manuscript separately."
+message: "Identify this Lean formalization by its complete Git commit and cite the accompanying manuscript separately."
 type: software
 title: "Spacetime Penrose inequality and Schwarzschild rigidity in Lean"
 version: "1.0.0"

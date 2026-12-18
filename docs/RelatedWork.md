@@ -2,6 +2,14 @@
 
 The comparison concerns the particular [MathDB statement](https://mathdb.com/p/kc8debc7c193/spacetime-penrose-inequality). Its sharp bound uses **invariant mass** and the **infimum over enclosures**. The original boundary can contain both marginal signs. Rigidity is about the original data including $k$. None of these distinctions is visible from a paper title alone.
 
+## The earlier mixed-sign bound
+
+A separate paper from the same series is essential for comparison. OpenAI, [The spacetime Penrose inequality with charge and original-data rigidity](https://github.com/openai/math/blob/adc7f1241b42e322a6451854ab7e4b4c146bf78a/preprints/The-spacetime-Penrose-inequality-with-charge-and-original-data-rigidity-October-5-2026/paper.pdf), Theorem 2.3 and the sentence following (2.10), p. 5, allow independent choices of weak expansion on the components in the oriented exterior setting. Setting both electromagnetic fields to zero gives $\sqrt{A_{\min}/(4\pi)}\le 2m$. Thus the sharp mixed-sign numerical inequality in that setting already appears in the literature.
+
+Definition 2.4 and Theorem 2.5, pp. 5–6, use a connected horizon realizing the minimum. In the present problem the horizon could initially have several components and its area need not realize the infimum. Deriving these properties at equality is part of the [rigidity argument](../Proof/Horizon.lean#L38-L82). The charged paper is distinct from reference [8] in the [Zenodo manuscript](../manuscript/README.md).
+
+The [fixed-filling manuscript, revision 191](https://github.com/cosmosgeek0/Penrose/tree/322b3955129943f50c68d2284d68d9009fe3bb5c), also proposes the combined result. Its [scope statement](https://github.com/cosmosgeek0/Penrose/blob/322b3955129943f50c68d2284d68d9009fe3bb5c/README.md#L36-L38) and [formal declaration](https://github.com/cosmosgeek0/Penrose/blob/322b3955129943f50c68d2284d68d9009fe3bb5c/PenroseEstimates.lean#L100321-L100409) distinguish the mathematical claim from conclusions proved under additional hypotheses. Correctness and priority of the respective mathematical arguments require independent review.
+
 ## The five OpenAI manuscripts on the problem page
 
 These are significant antecedents of the [accompanying paper](../manuscript/README.md). The links fix a single revision of the public manuscripts. Page numbers are the printed numbers. The table reports the claims at the indicated locations, without certifying the proofs.
@@ -27,4 +35,4 @@ The public [Lean scope note for problem 260](https://github.com/openai/math/blob
 * [Ellithy](https://arxiv.org/abs/2605.18730) uses a quasi-final-state hypothesis. [Dong](https://arxiv.org/abs/2607.20741) treats a connected past horizon with a two-convexity condition. [Bray, Dolmen, Khuri and Schmidt](https://arxiv.org/abs/2610.20559) assume a particular maximal parametrization. [Work on dominant-energy fill-ins](https://arxiv.org/abs/2611.33076) uses the spacetime Penrose inequality as a premise for one application.
 * The static-vacuum classification by Reiris Ithurralde ([Part I](https://arxiv.org/abs/1806.00818), [Part II](https://arxiv.org/abs/1806.00819)) is background for the paper's equality argument. The [formal proof](../PROOF.md) develops its own rigidity argument.
 
-The scope compared here is simultaneous control of the two boundary signs, the sharp enclosing-area constant and the equality case on the original manifold without an a priori area-minimizing horizon. The listed statements do not by themselves yield that combination. This comparison cannot establish exhaustive priority. See [source attribution](../THIRD_PARTY.md) for the mathematical libraries used in Lean.
+The scope compared here is simultaneous control of the two boundary signs, the sharp enclosing-area constant and the equality case on the original manifold without an a priori area-minimizing horizon. The numerical result alone cannot support a claim of priority for that combination. The overlapping manuscript needs its own assessment. See [source attribution](../THIRD_PARTY.md) for the mathematical libraries used in Lean.

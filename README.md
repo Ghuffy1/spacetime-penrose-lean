@@ -26,13 +26,18 @@ lake --version
 lake env lean --version
 lake exe cache get
 lake build
+lake env lean Submission.lean
 lake env lean Verify.lean
 git status --porcelain
 ```
 
 The cache command is optional. It fetches mathlib build artifacts. The project proofs build from source. Keep [lake-manifest.json](lake-manifest.json) unchanged. The toolchain is `leanprover/lean4:v4.36.0-rc2`, and mathlib is pinned at [e1545ebed97594477bbd88b2fe948ffce56e5af2](https://github.com/leanprover-community/mathlib4/tree/e1545ebed97594477bbd88b2fe948ffce56e5af2). The [Lake configuration](lakefile.toml) uses `Proof/` as the source root. The three default modules cover the proof and the examples. This is a large build. To limit simultaneous work, set `LEAN_NUM_THREADS` in the shell before running Lake.
 
+[Submission.lean](Submission.lean) proves `JSPPenrose.mathdb_405787` for either interpretation of outermostness. It imports the built project and prints its theorem type and axiom dependencies. It uses the definitions in this repository. Any proposed benchmark statement with other definitions or a different toolchain needs a separate comparison.
+
 [Verify.lean](Verify.lean) imports the three modules and prints the full theorem types and transitive axiom dependencies. The expected axiom set for each is `propext`, `Classical.choice` and `Quot.sound`. Check the exit status of each command and inspect the printed assumptions. An axiom check by itself cannot establish correspondence with the mathematical question.
+
+The [author verification record](https://github.com/Ghuffy1/spacetime-penrose-lean/blob/01ea86a5db4a9570cacaf2c9c980e9106d5737f5/verification/README.md) covers the [original proof commit](https://github.com/Ghuffy1/spacetime-penrose-lean/tree/d39e85b975dc80da6053871289b00781d0e7ae39). The sources under `Proof/`, dependency pins, build configuration and `Verify.lean` are unchanged. To reproduce the historical supplemental checks, use a separate checkout of `d39e85b975dc80da6053871289b00781d0e7ae39` and the verification files at `01ea86a5db4a9570cacaf2c9c980e9106d5737f5`. The supplemental driver checks that exact source revision. The command above for `Submission.lean` checks the added entry point on the current revision.
 
 ## Theorem index
 
@@ -51,5 +56,5 @@ All names below belong to the namespace `JSPPenrose`.
 
 * [Statement and hypotheses](STATEMENT.md) with detailed checks of [initial data and charges](docs/InitialData.md), [areas and signs](docs/Area.md) and [both induced tensors](docs/Rigidity.md)
 * [Guide to the formal proof](PROOF.md) and [relation to earlier work](docs/RelatedWork.md)
-* [Corresponding paper](manuscript/spacetime-penrose-mixed-horizons.pdf) with [version, citation and license](manuscript/README.md)
+* [Corresponding paper](manuscript/spacetime-penrose-mixed-horizons.pdf) with [version, citation and license](manuscript/README.md) and [notes on the manuscript and formal argument](docs/ManuscriptNotes.md)
 * [Contributors and assistance](AUTHORS.md), [citation metadata](CITATION.cff), [terms](LICENSE) and [third-party sources](THIRD_PARTY.md)
